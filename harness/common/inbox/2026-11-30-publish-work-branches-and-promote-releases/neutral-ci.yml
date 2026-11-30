@@ -1,0 +1,56 @@
+name: Neutral route checks
+on:
+  pull_request:
+    branches: [deploy, main]
+    paths-ignore: ['.fixture/missing-check']
+permissions:
+  contents: read
+jobs:
+  fixture:
+    runs-on: ubuntu-24.04
+    outputs:
+      result: ${{ steps.marker.outputs.result }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - id: marker
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        shell: bash
+        run: |
+          test "$HEAD_REPO" = "$GITHUB_REPOSITORY"
+          if [[ "$BASE_REF" == main ]]; then test "$HEAD_REF" = deploy; fi
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          printf 'head=%s base=%s tested=%s\n' "$HEAD_SHA" "$BASE_SHA" "$GITHUB_SHA"
+          result=success
+          if [[ -f .fixture/outcome ]]; then result=$(<.fixture/outcome); fi
+          case "$result" in success|failure|skipped) ;; *) exit 1;; esac
+          printf 'result=%s\n' "$result" >>"$GITHUB_OUTPUT"
+  project:
+    runs-on: ubuntu-24.04
+    needs: fixture
+    if: ${{ needs.fixture.outputs.result != 'skipped' }}
+    steps:
+      - env:
+          OUTCOME: ${{ needs.fixture.outputs.result }}
+        run: test "$OUTCOME" = success
+  required:
+    name: Required neutral checks
+    runs-on: ubuntu-24.04
+    if: ${{ always() }}
+    needs: [fixture, project]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - env:
+          FIXTURE_RESULT: ${{ needs.fixture.result }}
+          PROJECT_RESULT: ${{ needs.project.result }}
+          TESTED_SHA: ${{ github.sha }}
+        shell: bash
+        run: bash neutral-ci-gate.sh "$TESTED_SHA" "$(git rev-parse HEAD)" "$FIXTURE_RESULT" "$PROJECT_RESULT"

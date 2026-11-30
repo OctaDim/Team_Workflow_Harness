@@ -158,5 +158,99 @@ class ReleaseRouteTest(unittest.TestCase):
         self.assertTrue((checkout / "local").is_file())
 
 
+    @staticmethod
+    def required_check(expected, tested, outcomes):
+        gate = Path(__file__).with_name("neutral-ci-gate.sh")
+        return subprocess.run(
+            ("bash", str(gate), expected, tested, *outcomes),
+            text=True, capture_output=True, check=False,
+        )
+
+    def publish_work(self, branch, tested, outcomes, *, approval=None):
+        outgoing = self.head(self.repo, branch)
+        result = self.required_check(outgoing, tested, outcomes)
+        if result.returncode == 0 or approval == (branch, outgoing):
+            self.git(self.repo, "push", "origin", f"{outgoing}:refs/heads/{branch}")
+        return result
+
+    def test_publication_requires_current_success_or_exact_exception(self):
+        branch = "work/fixture"
+        self.git(self.repo, "switch", "-c", branch, "deploy")
+        first = self.commit(self.repo, "feature", "Prepare fixture")
+        remote_ref = f"refs/heads/{branch}"
+        result = self.publish_work(branch, first, ("success", "success"))
+        self.assertEqual(result.returncode, 0)
+        self.assertEqual(self.head(self.remote, remote_ref), first)
+
+        second = self.commit(self.repo, "update", "Update fixture")
+        cases = (
+            ("failure", second, ("success", "failure"), "failure"),
+            ("skip", second, ("success", "skipped"), "skipped"),
+            ("unverified", second, ("success", ""), "missing"),
+            ("stale", first, ("success", "success"), None),
+        )
+        for name, tested, outcomes, marker in cases:
+            with self.subTest(name=name):
+                result = self.publish_work(branch, tested, outcomes)
+                self.assertNotEqual(result.returncode, 0)
+                self.assertEqual(self.head(self.remote, remote_ref), first)
+                if marker:
+                    self.assertIn(f"Mandatory outcome: {marker}", result.stdout)
+                else:
+                    self.assertIn(first, result.stderr)
+                    self.assertIn(second, result.stderr)
+
+        failed = ("success", "skipped")
+        self.publish_work(branch, second, failed, approval=(branch, first))
+        self.assertEqual(self.head(self.remote, remote_ref), first)
+        self.publish_work(branch, second, failed, approval=(branch, second))
+        self.assertEqual(self.head(self.remote, remote_ref), second)
+        self.assertNotEqual(self.required_check(second, second, failed).returncode, 0)
+        self.assertEqual(self.head(self.remote, "deploy"), self.initial)
+
+    def test_required_gate_accepts_only_current_success(self):
+        checked = self.initial
+        self.assertEqual(self.required_check(checked, checked, ("success", "success")).returncode, 0)
+        for outcome in ("failure", "skipped", "cancelled", "neutral", "", "pending"):
+            with self.subTest(outcome=outcome):
+                result = self.required_check(checked, checked, ("success", outcome))
+                self.assertEqual(result.returncode, 1)
+                self.assertIn(f"Mandatory outcome: {outcome or 'missing'}", result.stdout)
+        self.assertEqual(self.required_check(checked, "0" * 40, ("success", "success")).returncode, 1)
+
+    def test_release_list_refuses_missing_or_unrelated_boundary(self):
+        commits = self.feature("work/incoming", ("incoming",))
+        target = self.integrate("work/incoming", commits)
+        with self.assertRaises(subprocess.CalledProcessError):
+            self.release_list("0" * 40, target, self.initial)
+        self.git(self.repo, "switch", "-c", "unrelated", self.initial)
+        unrelated = self.commit(self.repo, "unrelated", "Unrelated fixture")
+        with self.assertRaises(subprocess.CalledProcessError):
+            self.release_list(unrelated, target, self.initial)
+
+    def test_manual_pr_sync_waits_for_a_later_authorized_session(self):
+        checkout = self.root / "later-session"
+        self.git(self.root, "clone", str(self.remote), str(checkout))
+        before = self.head(checkout, "main")
+
+        # This record models a user-opened PR when no agent is present.
+        receipt = {"number": 7, "target": "main", "merge_sha": None}
+        commits = self.feature("work/release", ("release",))
+        deploy = self.integrate("work/release", commits)
+        merged = self.squash(deploy)
+        self.assertIsNone(receipt["merge_sha"])
+        self.assertEqual(self.head(checkout, "main"), before)
+        self.assertEqual(self.head(self.remote, "main"), merged)
+
+        # Later, the authorized session observes a confirmed merge.
+        receipt["merge_sha"] = merged
+        self.git(checkout, "fetch", "origin")
+        target = self.head(checkout, "origin/main")
+        self.git(checkout, "merge-base", "--is-ancestor", receipt["merge_sha"], target)
+        self.assertEqual(self.head(checkout, "main"), before)
+        self.git(checkout, "merge", "--ff-only", target)
+        self.assertEqual(self.head(checkout, "main"), target)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
