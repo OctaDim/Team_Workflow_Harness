@@ -52,3 +52,10 @@ Status: blocked
 Result: Подготовлен кандидат [SKILL.md](candidate/comm-design-independent-services/SKILL.md). Проверки структуры, Plugin Eval и сценарии Codex прошли в указанном объёме. Статусы и границы проверки зафиксированы в [2026-12-07-validation.md](2026-12-07-validation.md).
 Reason: Для публикации этой версии требуется отдельное решение с учётом непроверенных сценариев.
 Updated: 2026-12-07 (Europe/Minsk)
+
+### 2026-12-07. Публикация
+
+Status: completed
+Result: Опубликован [SKILL.md](../../skills/comm-design-independent-services/SKILL.md). Каноническая версия и рабочие папки Codex и Claude Code побайтно сверены. Стартовая проверка прошла, опубликованный скилл обнаружен в свежем каталоге Codex. Итоговый статус проверки — непроверено.
+Reason: Пользователь одобрил публикацию версии, указанной в [publication-approval.json](publication-approval.json). Итоги и границы проверки сохранены в [2026-12-07-independent-project-services-publication.md](../../testing/evidence/2026-12-07-independent-project-services-publication.md).
+Updated: 2026-12-07 (Europe/Minsk)
