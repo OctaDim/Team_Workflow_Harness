@@ -82,3 +82,23 @@ Result: Подготовлены [candidate-rule.md](candidate-rule.md) и [cand
 Reason: Plugin Eval выявил у предложенного владельца 2131 токен отложенных ресурсов при пределе 1200. Запрошено решение о выделении отдельного контекстного скилла с сохранением ранней границы в действующем правиле. Канонические файлы не опубликованы.
 
 Updated: 2026-12-06
+
+## Выделение владельца процедуры
+
+Status: in progress
+
+Result: Начата вторая редакция с отдельным контекстным скиллом `comm-agree-decisions` и прежним владельцем ранней границы полномочий.
+
+Reason: Пользователь явно утвердил выделение скилла после разбора результата первой редакции.
+
+Updated: 2026-12-06
+
+## Результат выполнения второй редакции
+
+Status: blocked
+
+Result: Стадия выполнения завершена. Кандидат содержит [comm-user-owned-entrypoints.md](revision-2/comm-user-owned-entrypoints.md), [SKILL.md](revision-2/comm-agree-decisions/SKILL.md), [decision-register.md](revision-2/comm-agree-decisions/decision-register.md) и человеческое пояснение в папке скилла. Codex проверен по 13 критериям в двух режимах, в том числе в двухходовом согласовании с записью на диске. Plugin Eval — A/95, 0 ошибок. Claude и общий результат — непроверенные. [2026-12-06-agree-decisions-r2-validation.md](../../testing/evidence/2026-12-06-agree-decisions-r2-validation.md)
+
+Reason: Решение о размещении принято; прежнее превышение бюджета устранено. Ожидается отдельное разрешение пользователя на публикацию четырёх файлов точной версии, хеши и ограничения приведены в отчёте. [2026-12-06-agree-decisions-owner.md](../../decisions/2026-12-06-agree-decisions-owner.md)
+
+Updated: 2026-12-06
