@@ -37,3 +37,10 @@ Status: in progress
 Result: Стадия выполнения завершена. Кандидат сохранён в прежней редакции. Quick Validate прошёл, Plugin Eval — A/100, полный pytest — 219 пройдено. В Codex проверены оба режима установки и 25 из 25 ожидаемых решений в каждом. Claude Code — непроверено, итоговый статус — непроверено. [2026-12-08-validation.md](2026-12-08-validation.md)
 Reason: Кандидат и результаты подготовлены к отдельному согласованию публикации точной редакции.
 Updated: 2026-12-08 (Europe/Minsk)
+
+## Публикация от 2026-12-08
+
+Status: completed
+Result: `comm-design-background-tasks` опубликован в common. Канонические файлы и рабочие копии Codex и Claude Code совпали с манифестом. Штатный запуск и регистрация скилла в свежем Codex подтверждены. Полный pytest после публикации — 219 из 219. Codex — проверено в обоих режимах, Claude Code — непроверено, итоговый статус — непроверено. [2026-12-08-background-tasks-publication.md](../../testing/evidence/2026-12-08-background-tasks-publication.md)
+Reason: Получено отдельное разрешение на публикацию проверенной редакции. [publication-approval.json](publication-approval.json)
+Updated: 2026-12-08 (Europe/Minsk)
