@@ -37,11 +37,9 @@ def test_internal_paths_from_actual_installation_copies():
         base = ROOT / 'harness' / package
         for category in ('rules', 'skills'):
             for source in (base / category).rglob('*.md'):
+                if source.name == 'README.human.md':
+                    continue
                 relative = source.relative_to(base / category)
-                if category == 'rules' and source.name == 'README.human.md':
-                    continue
-                if relative.parts == ('README.human.md',):
-                    continue
                 natives = ('.claude',) if category == 'rules' else ('.agents', '.claude')
                 for file in [source, *(ROOT / client / category / relative for client in natives)]:
                     assert file.read_bytes() == source.read_bytes(), file

@@ -10,4 +10,4 @@ description: Use when designing or restructuring a multi-service application, se
 3. Для MVP собери папки в монорепозитории и дай одну команду запуска всего взаимосвязанного набора. Сохрани отдельные точки запуска сервисов.
 4. Перед проверкой запуска прочитай `harness/common/skills/comm-verify-application-startup/SKILL.md`. Проверь сквозной сценарий после общей команды и после переноса сервиса на отдельную машину. Отметь фактический результат и причины пропущенных проверок.
 
-Для примера схемы сервисов и переноса прочитай [architecture-example.md](references/architecture-example.md).
+Для примера схемы сервисов и переноса прочитай файл `harness/common/skills/comm-design-independent-services/references/architecture-example.md`.
