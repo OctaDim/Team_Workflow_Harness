@@ -23,4 +23,6 @@ Inputs: contract, scope, revision/environment, checks.
 6. Before finishing run the entire relevant set and assess coverage using
    `comm-run-project-checks`.
 
+При создании или изменении Python-кода прочитай файл `harness/common/skills/comm-run-project-checks/references/python-static-checks.md` перед проверкой первого завершённого изменения. Применяй указанную процедуру в ходе разработки.
+
 Done: evidence supports the contract; disclose gaps. Harness procedures stay separate.
