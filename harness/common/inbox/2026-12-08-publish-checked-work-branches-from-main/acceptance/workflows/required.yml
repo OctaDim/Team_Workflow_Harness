@@ -1,0 +1,64 @@
+name: Neutral main checks
+on:
+  pull_request:
+    branches: [main]
+  merge_group:
+
+permissions:
+  contents: read
+
+jobs:
+  scenario:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.select.outputs.mode }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - id: select
+        run: |
+          mode=success
+          if [[ -f .pilot-outcome ]]; then
+            read -r mode < .pilot-outcome
+          fi
+          case "$mode" in
+            success|failure|skipped|missing) printf 'mode=%s\n' "$mode" >> "$GITHUB_OUTPUT" ;;
+            *) exit 1 ;;
+          esac
+  suite:
+    needs: scenario
+    if: ${{ needs.scenario.outputs.mode != 'skipped' }}
+    runs-on: ubuntu-latest
+    outputs:
+      checked_sha: ${{ steps.checked.outputs.sha }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
+        with:
+          version: latest-known
+          require-checksums: true
+          enable-cache: false
+      - env:
+          OUTCOME: ${{ needs.scenario.outputs.mode }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$OUTCOME" != failure
+          bash acceptance/check-suite.sh
+      - id: checked
+        if: ${{ needs.scenario.outputs.mode != 'missing' }}
+        run: printf 'sha=%s\n' "$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+  required:
+    name: checked-main-required
+    if: ${{ always() }}
+    needs: suite
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - env:
+          RESULTS: ${{ toJSON(needs) }}
+        run: printf '%s' "$RESULTS" | python3 acceptance/route_checks.py gate "$GITHUB_SHA" suite

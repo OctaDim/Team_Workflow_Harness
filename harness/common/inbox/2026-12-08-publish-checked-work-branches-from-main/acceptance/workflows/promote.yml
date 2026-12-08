@@ -1,0 +1,71 @@
+name: Neutral manual promotion
+on:
+  workflow_dispatch:
+    inputs:
+      release_run_id:
+        description: Run ID of the tagged release with successful staging
+        type: string
+        required: true
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  promote:
+    if: ${{ github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    environment: pilot-production
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - id: source
+        env:
+          RELEASE_RUN: ${{ inputs.release_run_id }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$RELEASE_RUN" =~ ^[1-9][0-9]*$ ]]
+          api="repos/$GITHUB_REPOSITORY/actions/runs/$RELEASE_RUN"
+          run=$(gh api "$api")
+          attempt=$(jq -er '
+            select(.path == ".github/workflows/release.yml" and
+              .event == "push" and .status == "completed") | .run_attempt
+          ' <<< "$run")
+          sha=$(jq -er '.head_sha | select(test("^([0-9a-f]{40}|[0-9a-f]{64})$"))' <<< "$run")
+          jobs=$(gh api "$api/attempts/$attempt/jobs")
+          jq -e 'any(.jobs[]; .name == "Staging verification" and .conclusion == "success")' \
+            <<< "$jobs" > /dev/null
+          printf 'attempt=%s\nsha=%s\n' "$attempt" "$sha" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.release_run_id }}
+          name: staging-receipt-${{ steps.source.outputs.attempt }}
+          path: receipt
+      - id: evidence
+        env:
+          RELEASE_RUN: ${{ inputs.release_run_id }}
+          ATTEMPT: ${{ steps.source.outputs.attempt }}
+          SHA: ${{ steps.source.outputs.sha }}
+        run: |
+          record=receipt/staging-receipt.json
+          jq -e --arg run "$RELEASE_RUN" --arg attempt "$ATTEMPT" --arg sha "$SHA" \
+            '.run == $run and .attempt == $attempt and .sha == $sha' "$record" > /dev/null
+          id=$(jq -er '.artifact_id | select(test("^[1-9][0-9]*$"))' "$record")
+          digest=$(jq -er '.digest | select(test("^[0-9a-f]{64}$"))' "$record")
+          printf 'id=%s\ndigest=%s\n' "$id" "$digest" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.release_run_id }}
+          artifact-ids: ${{ steps.evidence.outputs.id }}
+          path: artifact
+      - env:
+          SHA: ${{ steps.source.outputs.sha }}
+          DIGEST: ${{ steps.evidence.outputs.digest }}
+          ARTIFACT_ID: ${{ steps.evidence.outputs.id }}
+        run: |
+          python3 acceptance/route_checks.py artifact artifact/payload.txt "$SHA" "$DIGEST"
+          printf 'Delivered synthetic payload %s, artifact %s, digest %s\n' \
+            "$SHA" "$ARTIFACT_ID" "$DIGEST" >> "$GITHUB_STEP_SUMMARY"

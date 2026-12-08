@@ -1,0 +1,112 @@
+name: Neutral tagged release
+on:
+  push:
+    tags: ['staging-*', 'deploy-*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.tag.outputs.sha }}
+      route: ${{ steps.tag.outputs.route }}
+      digest: ${{ steps.payload.outputs.digest }}
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - id: tag
+        run: |
+          verified=$(python3 acceptance/route_checks.py tag "$GITHUB_REF_NAME" \
+            refs/remotes/origin/main "$GITHUB_SHA")
+          sha=$(jq -er '.sha' <<< "$verified")
+          route=$(jq -er '.route' <<< "$verified")
+          printf 'sha=%s\nroute=%s\n' "$sha" "$route" >> "$GITHUB_OUTPUT"
+          test "$(git rev-parse HEAD)" = "$sha"
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
+        with:
+          version: latest-known
+          require-checksums: true
+          enable-cache: false
+      - run: bash acceptance/check-suite.sh
+      - id: payload
+        env:
+          SHA: ${{ steps.tag.outputs.sha }}
+        run: |
+          printf 'synthetic-release-source=%s\n' "$SHA" > payload.txt
+          digest=$(sha256sum payload.txt | cut -d ' ' -f 1)
+          python3 acceptance/route_checks.py artifact payload.txt "$SHA" "$digest"
+          printf 'digest=%s\n' "$digest" >> "$GITHUB_OUTPUT"
+      - id: upload
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: neutral-release-${{ github.run_attempt }}
+          path: payload.txt
+          if-no-files-found: error
+  staging:
+    name: Staging verification
+    needs: build
+    runs-on: ubuntu-latest
+    environment: pilot-staging
+    outputs:
+      confirmed_id: ${{ steps.receipt.outputs.artifact_id }}
+      confirmed_digest: ${{ steps.receipt.outputs.digest }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ needs.build.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.build.outputs.artifact_id }}
+          path: artifact
+      - id: receipt
+        env:
+          SHA: ${{ needs.build.outputs.sha }}
+          DIGEST: ${{ needs.build.outputs.digest }}
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+        run: |
+          test -n "$ARTIFACT_ID"
+          python3 acceptance/route_checks.py artifact artifact/payload.txt "$SHA" "$DIGEST"
+          if [[ -f .pilot-staging-fails ]]; then exit 1; fi
+          jq -n --arg sha "$SHA" --arg digest "$DIGEST" --arg artifact "$ARTIFACT_ID" \
+            --arg run "$GITHUB_RUN_ID" --arg attempt "$GITHUB_RUN_ATTEMPT" \
+            '{sha:$sha,digest:$digest,artifact_id:$artifact,run:$run,attempt:$attempt}' \
+            > staging-receipt.json
+          printf 'artifact_id=%s\ndigest=%s\n' "$ARTIFACT_ID" "$DIGEST" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: staging-receipt-${{ github.run_attempt }}
+          path: staging-receipt.json
+          if-no-files-found: error
+  promotion:
+    if: ${{ needs.build.outputs.route == 'deploy' }}
+    needs: [build, staging]
+    runs-on: ubuntu-latest
+    environment: pilot-production
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ needs.build.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: ${{ needs.build.outputs.artifact_id }}
+          path: artifact
+      - env:
+          SHA: ${{ needs.build.outputs.sha }}
+          DIGEST: ${{ needs.build.outputs.digest }}
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+          STAGED_DIGEST: ${{ needs.staging.outputs.confirmed_digest }}
+          STAGED_ID: ${{ needs.staging.outputs.confirmed_id }}
+        run: |
+          test -n "$ARTIFACT_ID"
+          test "$ARTIFACT_ID" = "$STAGED_ID"
+          test "$DIGEST" = "$STAGED_DIGEST"
+          python3 acceptance/route_checks.py artifact artifact/payload.txt "$SHA" "$DIGEST"
+          printf 'Delivered synthetic payload %s, artifact %s, digest %s\n' \
+            "$SHA" "$ARTIFACT_ID" "$DIGEST" >> "$GITHUB_STEP_SUMMARY"

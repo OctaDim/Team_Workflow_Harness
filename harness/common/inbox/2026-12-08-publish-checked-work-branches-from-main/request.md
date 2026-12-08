@@ -112,9 +112,16 @@
 - № 4. Кандидат по [рабочей ветке и push](comm-publish-checked-work-branches/SKILL.md).
 - № 5. [Заявка об открытии проверенного PR](../2026-12-08-open-checked-pull-requests-to-main/request.md) и [кандидат по PR](../2026-12-08-open-checked-pull-requests-to-main/comm-open-checked-main-pr/SKILL.md).
 
+## Результат реализации
+
+- [comm-publish-checked-work-branches](candidate/harness/common/skills/comm-publish-checked-work-branches/SKILL.md) задаёт общую проверку перед push и открытием PR.
+- [comm-process-pull-request](candidate/harness/common/skills/comm-process-pull-request/SKILL.md) применяет её на явно согласованном маршруте в `main`.
+- [comm-update-git-branch](candidate/harness/common/skills/comm-update-git-branch/SKILL.md) описывает отдельное обновление локальной `main`.
+- [comm-release-main-by-tag](candidate/harness/common/skills/comm-release-main-by-tag/SKILL.md) задаёт проверку тега и условия продвижения артефакта.
+
 ## Execution
 
-Status: new
-Result: not executed
-Reason: Подготовлены требования к объединённому маршруту. Выполнение и публикация требуют отдельных разрешений.
+Status: blocked
+Result: Пользователь утвердил [спецификацию](specification.md), базу `cb8340b` и [план реализации](plan.md). В отдельной ветке подготовлен кандидат. [Локальная приёмка](verification-report.md) выполнена.
+Reason: Ожидается согласование создания [нейтрального GitHub-стенда](acceptance/stand.md). Затем предстоят отдельно согласуемые настройки, пробные запуски и решение о публикации.
 Updated: 2026-12-09 (Europe/Minsk)
