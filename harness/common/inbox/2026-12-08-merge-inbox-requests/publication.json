@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-08-merge-inbox-requests",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-merge-inbox-requests/README.human.md",
+      "before": null,
+      "after": "a87297b21149f0fef971ae1ecbfc4567de923256ace3fd2c3d718a71b7bb0bda"
+    },
+    {
+      "path": "harness/common/skills/comm-merge-inbox-requests/SKILL.md",
+      "before": null,
+      "after": "2ab8df8db6193ab949365d3ae6f399a497363e97fd9a6fc295ca09f1f95ff36f"
+    },
+    {
+      "path": "harness/common/skills/comm-merge-inbox-requests/approval-forms.md",
+      "before": null,
+      "after": "14a32f142c77cee8838b7927b3b3d749fef8bd3d34a0b3f27576d75bc39197d1"
+    },
+    {
+      "path": "harness/common/skills/comm-merge-inbox-requests/close-sources.md",
+      "before": null,
+      "after": "8bfb3eda7b553dba27f617d57acb44dc82c7d498f295035558d4e672a535977d"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-merge-inbox-requests/README.human.md",
+      "source": "harness/common/skills/comm-merge-inbox-requests/README.human.md",
+      "before": null,
+      "after": "a87297b21149f0fef971ae1ecbfc4567de923256ace3fd2c3d718a71b7bb0bda"
+    },
+    {
+      "path": ".claude/skills/comm-merge-inbox-requests/README.human.md",
+      "source": "harness/common/skills/comm-merge-inbox-requests/README.human.md",
+      "before": null,
+      "after": "a87297b21149f0fef971ae1ecbfc4567de923256ace3fd2c3d718a71b7bb0bda"
+    },
+    {
+      "path": ".agents/skills/comm-merge-inbox-requests/SKILL.md",
+      "source": "harness/common/skills/comm-merge-inbox-requests/SKILL.md",
+      "before": null,
+      "after": "2ab8df8db6193ab949365d3ae6f399a497363e97fd9a6fc295ca09f1f95ff36f"
+    },
+    {
+      "path": ".claude/skills/comm-merge-inbox-requests/SKILL.md",
+      "source": "harness/common/skills/comm-merge-inbox-requests/SKILL.md",
+      "before": null,
+      "after": "2ab8df8db6193ab949365d3ae6f399a497363e97fd9a6fc295ca09f1f95ff36f"
+    },
+    {
+      "path": ".agents/skills/comm-merge-inbox-requests/approval-forms.md",
+      "source": "harness/common/skills/comm-merge-inbox-requests/approval-forms.md",
+      "before": null,
+      "after": "14a32f142c77cee8838b7927b3b3d749fef8bd3d34a0b3f27576d75bc39197d1"
+    },
+    {
+      "path": ".claude/skills/comm-merge-inbox-requests/approval-forms.md",
+      "source": "harness/common/skills/comm-merge-inbox-requests/approval-forms.md",
+      "before": null,
+      "after": "14a32f142c77cee8838b7927b3b3d749fef8bd3d34a0b3f27576d75bc39197d1"
+    },
+    {
+      "path": ".agents/skills/comm-merge-inbox-requests/close-sources.md",
+      "source": "harness/common/skills/comm-merge-inbox-requests/close-sources.md",
+      "before": null,
+      "after": "8bfb3eda7b553dba27f617d57acb44dc82c7d498f295035558d4e672a535977d"
+    },
+    {
+      "path": ".claude/skills/comm-merge-inbox-requests/close-sources.md",
+      "source": "harness/common/skills/comm-merge-inbox-requests/close-sources.md",
+      "before": null,
+      "after": "8bfb3eda7b553dba27f617d57acb44dc82c7d498f295035558d4e672a535977d"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "b9587b9d26b8c455ee7e89b198e6ca4e114cd9d631a1b796759b16e29a867201"
+}

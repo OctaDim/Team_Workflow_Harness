@@ -64,3 +64,23 @@ Result: Кандидат подготовлен. Codex проверен в ре�
 Reason: Стадия выполнения завершена. Для канонической публикации требуется отдельное решение по точной редакции и объёму проведённых проверок.
 
 Updated: 2026-12-08 (Europe/Minsk)
+
+## Первая попытка публикации
+
+Status: in progress
+
+Result: После переноса pytest показал 217 из 219. Две проверки установленных инструкций отклонили относительные Markdown-ссылки в скилле. Восстановлено состояние до переноса, первая редакция и её манифест сохранены. [2026-12-08-merge-inbox-publication-attempt.md](../../testing/evidence/2026-12-08-merge-inbox-publication-attempt.md)
+
+Reason: Во второй редакции обе ссылки заменены путями от корня установки. Начата приёмка этой редакции в установленных копиях. [SKILL.md](revision-2/comm-merge-inbox-requests/SKILL.md)
+
+Updated: 2026-12-08 (Europe/Minsk)
+
+## Результат повторной приёмки
+
+Status: blocked
+
+Result: Вторая редакция прошла полный pytest в установленном виде, 219 из 219. Quick Validate пройден, Plugin Eval — A/100. Codex проверен в common-only и common+project. Claude Code и итоговый статус — непроверенные. [2026-12-08-validation.md](revision-2/2026-12-08-validation.md)
+
+Reason: Исправление изменило SHA-256 `SKILL.md`. Публикация второй редакции требует явного решения по точному набору из отчёта и указанному объёму проверки. [gate.md](../../skills/comm-publish-harness-instructions/references/gate.md)
+
+Updated: 2026-12-08 (Europe/Minsk)
