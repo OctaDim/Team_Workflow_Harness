@@ -84,3 +84,13 @@ Result: Вторая редакция прошла полный pytest в уст
 Reason: Исправление изменило SHA-256 `SKILL.md`. Публикация второй редакции требует явного решения по точному набору из отчёта и указанному объёму проверки. [gate.md](../../skills/comm-publish-harness-instructions/references/gate.md)
 
 Updated: 2026-12-08 (Europe/Minsk)
+
+## Публикация второй редакции
+
+Status: completed
+
+Result: Вторая редакция опубликована в общем harness. Канонические файлы и обе рабочие копии совпали с манифестом. Штатный стартап и обнаружение в свежем Codex прошли. Полный pytest на рабочей установке — 219 из 219. Codex проверен в обоих режимах. Claude Code и итоговый статус — непроверенные. [SKILL.md](../../skills/comm-merge-inbox-requests/SKILL.md), [2026-12-08-merge-inbox-publication.md](../../testing/evidence/2026-12-08-merge-inbox-publication.md)
+
+Reason: Пользователь подтвердил публикацию точной второй редакции с указанным объёмом проверки. Постоянные результаты сохранены. [publication-approval.json](revision-2/publication-approval.json)
+
+Updated: 2026-12-08 (Europe/Minsk)
