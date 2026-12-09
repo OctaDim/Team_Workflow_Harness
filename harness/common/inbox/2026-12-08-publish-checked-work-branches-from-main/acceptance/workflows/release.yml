@@ -64,9 +64,14 @@ jobs:
         with:
           ref: ${{ needs.build.outputs.sha }}
           persist-credentials: false
+      - name: Require the build artifact ID
+        env:
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+        run: '[[ "$ARTIFACT_ID" =~ ^[1-9][0-9]*$ ]]'
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
         with:
           artifact-ids: ${{ needs.build.outputs.artifact_id }}
+          merge-multiple: true
           path: artifact
       - id: receipt
         env:
@@ -75,9 +80,9 @@ jobs:
           DIGEST: ${{ needs.build.outputs.digest }}
           ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
         run: |
-          test -n "$ARTIFACT_ID"
           python3 acceptance/route_checks.py artifact artifact/payload.txt "$SHA" "$DIGEST"
           if [[ -f .pilot-staging-fails ]] && [[ "$(<.pilot-staging-fails)" == "v$VERSION" ]]; then
+            printf 'Synthetic staging failure for release version v%s.\n' "$VERSION" >&2
             exit 1
           fi
           jq -n --arg sha "$SHA" --arg digest "$DIGEST" --arg artifact "$ARTIFACT_ID" \
@@ -103,6 +108,7 @@ jobs:
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
         with:
           artifact-ids: ${{ needs.build.outputs.artifact_id }}
+          merge-multiple: true
           path: artifact
       - env:
           SHA: ${{ needs.build.outputs.sha }}

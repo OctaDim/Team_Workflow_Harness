@@ -35,3 +35,27 @@ Workflow явно получает удалённую `main` и исходные
 Codex выявил зависимость маркера от перевода строки и пробел в проверке пространства тегов. Маркер сравнивается с версией, полученной из проверенного тега. Проверка сценария удаляет локальную копию тега-конфликта и получает исходный объект отдельным fetch. Дополнительно подтверждено, что `refs/tags` остаётся без локальной копии после fetch. Четыре shell-проверки маркера, YAML, Ruff, mypy, 28 целевых и 219 общих тестов прошли. Проверка Claude и итоговый статус остаются непроверенными.
 
 На `8aeff6cdbdce9741b0ea1ee95e349e20a2ab6793` обязательный CI успешен. Следующий шаг — отдельно согласованное squash-слияние [PR #1](https://github.com/OctaDim/harness-checked-main-route-pilot/pull/1) в `main` пилота. После него исправленный релизный workflow проверяется на SHA слияния.
+
+## Слияние и повтор релизной матрицы
+
+2026-12-09 (Europe/Minsk). [PR № 1](https://github.com/OctaDim/harness-checked-main-route-pilot/pull/1) слит методом squash на проверенном head `8aeff6cdbdce9741b0ea1ee95e349e20a2ab6793`. Новый коммит `main` — `5aefb78483d0388815f8e13349bed15758073a03`. Его единственный родитель — `3d4b0c7d2f5266d7bd4400994932761acc1b32f1`. Дерево совпало с проверенным head. В чистой локальной копии `main` обновлена fast-forward с `3d4b0c7d2f5266d7bd4400994932761acc1b32f1` до `5aefb78483d0388815f8e13349bed15758073a03`. Команды Ruff и mypy и 28 тестов прошли на итоговом SHA.
+
+| Сценарий | Фактический исход |
+|---|---|
+| [Корректный staging v5](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48266322776) и [корректный deploy v6](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48266360222) | Сверка тега, полный прогон и сборка прошли. Staging остановился на чтении распакованного файла. Автоматическое продвижение пропущено. |
+| [Нет SHA в аннотации](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48266399361), [SHA отличается](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48266476656) | Валидатор показал ожидаемое и фактическое значение. Сборка не началась. |
+| [Коммит вне истории main](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48266437613) | Валидатор указал оба SHA. Сборка не началась. |
+| [Повтор номера v7](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48266550290) | Валидатор указал конфликтующий тег второго типа. Сборка не началась. |
+| [Deploy v10](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48266515175) и [ручное продвижение](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48266618256) | Staging остановился до проверки синтетического маркера, автоматическое продвижение пропущено, ручное продвижение остановилось до загрузки артефакта. Сценарий отказа именно по маркеру ещё предстоит. |
+
+## Исправление распаковки артефактов
+
+Из успешного шага сборки скачан синтетический артефакт `16264109093`. Файл `payload.txt` содержит ровно SHA целевого коммита с согласованным префиксом. SHA-256 файла — `f9a22cfc7dd2309ec959891e59f09fec01de03c34f54bd817abdf238bcac8138`.
+
+Журнал staging показал отсутствие `artifact/payload.txt`. Закреплённый action при выборе по `artifact-ids` использует вложенный каталог с именем артефакта; параметр `merge-multiple` меняет расположение файлов. [Исходный код закреплённого action](https://github.com/actions/download-artifact/blob/d3f86a106a0bac45b974a628896c90dbdf5c8093/src/download-artifact.ts#L158-L166)
+
+В `release.yml` и `promote.yml` вывод по точному ID теперь распаковывается непосредственно в согласованный каталог. Перед staging проверяется, что исходный ID числовой. Сверки SHA, содержимого, digest и подтверждения staging сохранены. После положительных сценариев `v11` и `v12` для управляемого отказа staging зарезервирован `v13`.
+
+Ruff, mypy, 28 локальных тестов, синтаксис YAML и shell-проверки прошли. Codex сверил три места загрузки, проверки ID, digest и успешного staging, замечаний к исправлению не осталось. Проверка Claude и итоговый статус — непроверенные. [PR № 6](https://github.com/OctaDim/harness-checked-main-route-pilot/pull/6), head `6d5b609a763c7f01c3eeeb085893d778fa9d3d3d`.
+
+Обязательный [check GitHub](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48267249171/job/148176028649) прошёл на указанном head. Общий pytest повторно подтвердил 219 тестов.

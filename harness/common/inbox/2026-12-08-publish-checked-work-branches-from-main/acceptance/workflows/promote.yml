@@ -60,6 +60,7 @@ jobs:
           github-token: ${{ github.token }}
           run-id: ${{ inputs.release_run_id }}
           artifact-ids: ${{ steps.evidence.outputs.id }}
+          merge-multiple: true
           path: artifact
       - env:
           SHA: ${{ steps.source.outputs.sha }}
