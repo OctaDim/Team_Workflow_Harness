@@ -45,7 +45,9 @@ def next_version(tags: list[str]) -> int:
     return max(versions, default=0) + 1
 
 
-def validate_tag(repo: Path, tag: str, main_ref: str, event_oid: str) -> dict[str, str]:
+def validate_tag(
+    repo: Path, tag: str, main_ref: str, event_oid: str, tag_prefix: str = "refs/tags"
+) -> dict[str, str]:
     match = TAG.fullmatch(tag)
     if match is None:
         raise CheckError("Expected staging/deploy date, version and full SHA in tag name")
@@ -53,7 +55,10 @@ def validate_tag(repo: Path, tag: str, main_ref: str, event_oid: str) -> dict[st
         date.fromisoformat(match["date"])
     except ValueError as error:
         raise CheckError(f"Invalid release date in {tag}") from error
-    ref = f"refs/tags/{tag}"
+    if not tag_prefix.startswith("refs/"):
+        raise CheckError("Expected a full ref namespace for release tags")
+    ref = f"{tag_prefix}/{tag}"
+    git(repo, "check-ref-format", ref)
     tag_oid = git(repo, "rev-parse", "--verify", "--end-of-options", ref)
     if git(repo, "cat-file", "-t", tag_oid) != "tag":
         raise CheckError(f"{tag} must be an annotated tag")
@@ -77,12 +82,13 @@ def validate_tag(repo: Path, tag: str, main_ref: str, event_oid: str) -> dict[st
         git(repo, "merge-base", "--is-ancestor", target, main_sha)
     except CheckError as error:
         raise CheckError(f"Target {target} is not confirmed in main {main_sha}") from error
-    names = git(repo, "for-each-ref", "--format=%(refname:strip=2)", "refs/tags")
-    for name in names.splitlines():
+    refs = git(repo, "for-each-ref", "--format=%(refname)", f"{tag_prefix}/")
+    for full_name in refs.splitlines():
+        name = full_name.removeprefix(f"{tag_prefix}/")
         other = TAG.fullmatch(name)
         if name != tag and other is not None and other["version"] == match["version"]:
             raise CheckError(f"Release version v{match['version']} is shared with {name}")
-    return {"sha": target, "route": match["route"], "main": main_sha}
+    return {"sha": target, "route": match["route"], "main": main_sha, "version": match["version"]}
 
 
 def require_success(outcomes: dict, tests: list[str], sha: str) -> None:
@@ -185,6 +191,7 @@ def main() -> int:
     tag.add_argument("name")
     tag.add_argument("main_ref")
     tag.add_argument("event_oid")
+    tag.add_argument("--tag-prefix", default="refs/tags")
     gate = modes.add_parser("gate")
     gate.add_argument("sha")
     gate.add_argument("checks", nargs="+")
@@ -195,7 +202,8 @@ def main() -> int:
     args = parser.parse_args()
     try:
         if args.mode == "tag":
-            print(json.dumps(validate_tag(Path.cwd(), args.name, args.main_ref, args.event_oid)))
+            result = validate_tag(Path.cwd(), args.name, args.main_ref, args.event_oid, args.tag_prefix)
+            print(json.dumps(result))
         elif args.mode == "gate":
             import sys
 
