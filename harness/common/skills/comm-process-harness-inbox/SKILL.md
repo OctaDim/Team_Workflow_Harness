@@ -1,11 +1,11 @@
 ---
 name: comm-process-harness-inbox
-description: Use when creating, executing, resuming or closing harness inbox requests, or reporting candidate readiness.
+description: Use when listing, creating, executing, resuming or closing harness inbox requests, or reporting candidate readiness.
 ---
 
 # Process one request
 
-Identify the request, status, chronology, contents and authorized stages. Перед регистрацией, выполнением, продолжением, изменением или сменой статуса заявки прочитай файл `harness/common/skills/comm-process-harness-inbox/references/workflow.md`.
+Identify the request, status, chronology, contents and authorized stages. Перед выводом списка, регистрацией, выполнением, продолжением, изменением или сменой статуса заявки прочитай файл `harness/common/skills/comm-process-harness-inbox/references/workflow.md`.
 Creation alone grants no execution.
 
 1. Select and order by workflow. Skip completed unless asked to repeat. Follow

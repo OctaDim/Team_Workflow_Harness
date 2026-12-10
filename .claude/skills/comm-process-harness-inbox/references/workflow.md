@@ -32,6 +32,12 @@ the first selected request without queue approval for older unselected ones.
 Use oldest first for a general request or unordered range. Clarify ambiguous
 selection or chronology.
 
+## Listing requests
+
+Show a request's exact verified working branch beside its entry only when it
+differs from the known checkout branch. Use the request's branch record or
+other verified evidence. Preserve selection, order and numbering.
+
 ## Applicability
 
 Before first execution, resumption or amendment, compare requirements, approved
