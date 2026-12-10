@@ -123,5 +123,5 @@
 
 Status: blocked
 Result: Пользователь утвердил [спецификацию](specification.md), базу `cb8340b` и [план реализации](plan.md). В отдельной ветке подготовлен кандидат. [Локальная приёмка](verification-report.md) выполнена.
-Reason: [GitHub-стенд](github-pilot-report.md) подтвердил squash и проверки тегов. Для повторной проверки staging и продвижения требуется разрешение на squash-слияние пробного PR № 6.
+Reason: [Сквозная приёмка на GitHub](github-pilot-report.md) завершена. Ожидается явное решение о публикации [точной редакции четырёх скиллов](publication-version.md) с указанными ограничениями проверок.
 Updated: 2026-12-09 (Europe/Minsk)

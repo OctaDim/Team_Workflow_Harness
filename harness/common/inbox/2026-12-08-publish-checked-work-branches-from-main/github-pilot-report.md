@@ -59,3 +59,23 @@ Codex выявил зависимость маркера от перевода �
 Ruff, mypy, 28 локальных тестов, синтаксис YAML и shell-проверки прошли. Codex сверил три места загрузки, проверки ID, digest и успешного staging, замечаний к исправлению не осталось. Проверка Claude и итоговый статус — непроверенные. [PR № 6](https://github.com/OctaDim/harness-checked-main-route-pilot/pull/6), head `6d5b609a763c7f01c3eeeb085893d778fa9d3d3d`.
 
 Обязательный [check GitHub](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48267249171/job/148176028649) прошёл на указанном head. Общий pytest повторно подтвердил 219 тестов.
+
+## Сквозной повтор после исправления распаковки
+
+2026-12-09 (Europe/Minsk). [PR № 6](https://github.com/OctaDim/harness-checked-main-route-pilot/pull/6) слит через squash на head `6d5b609a763c7f01c3eeeb085893d778fa9d3d3d` после [обязательного CI](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48267249171/job/148176028649). Результат — один коммит `303d2fc0d5275d818bd3a09e1e6318e38931d749` с родителем `5aefb78483d0388815f8e13349bed15758073a03` и деревом проверенного head. В чистой проверочной копии локальная `main` обновлена fast-forward с `5aefb78483d0388815f8e13349bed15758073a03` до `303d2fc0d5275d818bd3a09e1e6318e38931d749`. Ruff, mypy и 28 локальных сценариев пройдены на этом SHA.
+
+| Сценарий | Свидетельство | Результат |
+|---|---|---|
+| `staging-*` v11 | [Прогон](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48268081404) | Проверенный артефакт доставлен в staging. Автоматическое продвижение пропущено. |
+| `deploy-*` v12 | [Прогон](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48268117179) | После staging в тестовую цель продвинут тот же артефакт с теми же ID и SHA-256. |
+| `deploy-*` v13 с маркером | [Прогон](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48268154460) | Build прошёл. Staging показал управляемый сбой, продвижение пропущено. |
+| Отсутствует SHA в аннотации | [Прогон](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48268191268) | Сборка остановлена: аннотация не содержит ожидаемого SHA. |
+| SHA аннотации отличается | [Прогон](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48268225122) | Сборка остановлена после сравнения ожидаемого и фактического SHA. |
+| Цель тега вне истории main | [Прогон](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48268264000) | Сборка остановлена с указанием обоих SHA. |
+| Номер занят другим типом тега | [Прогон](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48268299801) | Сборка остановлена с именем конфликтующего тега. |
+| Ручное продвижение с успешным staging | [Прогон](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48268184726) | Доставлен исходный артефакт v11. SHA, ID и SHA-256 совпали с квитанцией staging. |
+| Ручное продвижение после падения staging | [Прогон](https://github.com/OctaDim/harness-checked-main-route-pilot/actions/runs/48268292600) | Остановлено до обоих шагов скачивания. |
+
+Артефакт v11 — `16266150851`. Артефакт v12 — `16265053610`. У обоих проверен SHA-256 содержимого `c3a2cfc17c771e4b1fa1a9fa99924c25855d17a93bdf8f42771fd2eaefe4bdca`. Для v12 staging и автоматическое продвижение использовали ID v12. Ручное продвижение использовало ID из квитанции v11. Сверены записи GitHub, фактические байты синтетических файлов и журналы этапов продвижения.
+
+Сквозные сценарии проверены на публичном синтетическом стенде. Для каждого прикладного проекта отдельно согласуются инфраструктура, среды и обязательные команды. Дальнейший шаг — решение о публикации [точной редакции четырёх скиллов](publication-version.md).
