@@ -112,9 +112,16 @@
 - № 4. Кандидат по [рабочей ветке и push](comm-publish-checked-work-branches/SKILL.md).
 - № 5. [Заявка об открытии проверенного PR](../2026-12-08-open-checked-pull-requests-to-main/request.md) и [кандидат по PR](../2026-12-08-open-checked-pull-requests-to-main/comm-open-checked-main-pr/SKILL.md).
 
+## Результат реализации
+
+- [comm-publish-checked-work-branches](candidate/harness/common/skills/comm-publish-checked-work-branches/SKILL.md) задаёт общую проверку перед push и открытием PR.
+- [comm-process-pull-request](candidate/harness/common/skills/comm-process-pull-request/SKILL.md) применяет её на явно согласованном маршруте в `main`.
+- [comm-update-git-branch](candidate/harness/common/skills/comm-update-git-branch/SKILL.md) описывает отдельное обновление локальной `main`.
+- [comm-release-main-by-tag](candidate/harness/common/skills/comm-release-main-by-tag/SKILL.md) задаёт проверку тега и условия продвижения артефакта.
+
 ## Execution
 
-Status: new
-Result: not executed
-Reason: Подготовлены требования к объединённому маршруту. Выполнение и публикация требуют отдельных разрешений.
-Updated: 2026-12-09 (Europe/Minsk)
+Status: completed
+Result: Четыре скилла опубликованы в каноне Common Harness и синхронизированы с рабочими копиями Codex и Claude в ветке заявки. Сверены 63 пути. [Постоянный отчёт о публикации](../../testing/evidence/2026-12-10-checked-main-release-route.md).
+Reason: Сквозная приёмка на GitHub завершена. Опубликован точный комплект после явного разрешения пользователя. Codex прошёл наблюдаемые сценарии. Claude и автоматическая доставка полных текстов в скрытый контекст Codex остаются непроверенными. Итоговый статус — непроверенный.
+Updated: 2026-12-10 (Europe/Minsk)
