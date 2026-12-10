@@ -1,0 +1,29 @@
+{
+  "request": "harness/common/inbox/2026-12-10-stage-inbox-request-artifacts/request.md",
+  "decision": "publish",
+  "reference": "This chat, 2026-12-10. Reply «публикуй» to the question approving the exact version in the validation report with the stated verification gaps.",
+  "candidate": "harness/common/inbox/2026-12-10-stage-inbox-request-artifacts/proposal/comm-commit-task-stages/references/work-safety.md",
+  "targets": [
+    {
+      "path": "harness/common/skills/comm-commit-task-stages/references/work-safety.md",
+      "before": "107c3392c4b6a5d13de43b27a73486e98fd3e125742a00c818a4730ce1267148",
+      "after": "581c300a1c28c8d824d1d33602ebed67e2f5dbca40acc9577a8ba0a102b93dc4"
+    },
+    {
+      "path": ".agents/skills/comm-commit-task-stages/references/work-safety.md",
+      "before": "107c3392c4b6a5d13de43b27a73486e98fd3e125742a00c818a4730ce1267148",
+      "after": "581c300a1c28c8d824d1d33602ebed67e2f5dbca40acc9577a8ba0a102b93dc4"
+    },
+    {
+      "path": ".claude/skills/comm-commit-task-stages/references/work-safety.md",
+      "before": "107c3392c4b6a5d13de43b27a73486e98fd3e125742a00c818a4730ce1267148",
+      "after": "581c300a1c28c8d824d1d33602ebed67e2f5dbca40acc9577a8ba0a102b93dc4"
+    }
+  ],
+  "validation": {
+    "path": "harness/common/inbox/2026-12-10-stage-inbox-request-artifacts/2026-12-10-validation.md",
+    "sha256": "840aaa345856b3b6a6164adaca54f698ed3e23b117d2aae12a7dd26f213d54ed"
+  },
+  "publication_report": "harness/common/testing/evidence/2026-12-10-stage-inbox-request-artifacts-publication.md",
+  "verification": "unverified"
+}

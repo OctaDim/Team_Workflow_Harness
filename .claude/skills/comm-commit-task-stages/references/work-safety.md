@@ -32,8 +32,18 @@ ambiguous mappings. Visit each resolved path once, including in cycles.
 
 Read dependencies from the future tree, including unchanged parent blobs.
 Worktree-only and unrelated index entries cannot satisfy a dependency.
-Report each missing path, its reference chain and reason. Request all scope
-additions together. Missing required files block the commit.
+Report unresolved required paths with reference chains and reasons. Request
+all additions outside authorized scope together. An unresolved required
+dependency blocks the commit.
+
+When committing the creation of an INBOX request, enumerate its full
+Git-bound artifact set, including authorized linked materials and required
+dependencies. Keep matching parent blobs as dependencies. After all
+applicable checks pass and authority covers the exact set, automatically
+stage the selected unstaged versions and untracked files by explicit path.
+Commit that set together. Preserve unrelated edits and index entries.
+Apply publication-data and evidence protection before staging. Missing
+staging alone does not require renewed approval.
 
 Immediately before committing, rebuild and traverse the tree the exact
 command will write. Recheck after any change to parent, paths or versions.
