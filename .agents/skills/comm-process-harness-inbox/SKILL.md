@@ -8,8 +8,8 @@ description: Use when creating, executing, resuming or closing harness inbox req
 Identify the request, status, chronology, contents and authorized stages. Перед регистрацией, выполнением или сменой статуса заявки прочитай файл `harness/common/skills/comm-process-harness-inbox/references/workflow.md`.
 Creation alone grants no execution.
 
-1. Reconcile results and resume remaining work. Process oldest first. Skip
-   completed requests unless asked to repeat.
+1. Resolve the selection and order using the workflow. Reconcile results and
+   resume remaining work. Skip completed requests unless asked to repeat.
 2. Retain the full dated request and candidate. Stop for missing permission
    or conflict. Execute only authorized work.
 3. Before reporting readiness, check all mandatory scenarios for this version.

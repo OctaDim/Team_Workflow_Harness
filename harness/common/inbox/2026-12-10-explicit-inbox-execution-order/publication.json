@@ -1,0 +1,61 @@
+{
+  "request": "harness/common/inbox/2026-12-10-explicit-inbox-execution-order/request.md",
+  "decision": "publish",
+  "reference": "This chat, 2026-12-10. Reply «Публикуй» approving the three exact versions in the report with unverified overall status.",
+  "targets": [
+    {
+      "path": "harness/common/rules/comm-skill-rule-ownership.md",
+      "source": "harness/common/inbox/2026-12-10-explicit-inbox-execution-order/candidate/comm-skill-rule-ownership.md",
+      "before": "31973f08100323a5baa2e2259c0dd49c63fa6768cae3733d6f202a162101a7e2",
+      "after": "8e1556b1842903e93fb2e445dcf94878d3c9d7b269ab90ac4c3766d55bc91478"
+    },
+    {
+      "path": "harness/common/skills/comm-process-harness-inbox/SKILL.md",
+      "source": "harness/common/inbox/2026-12-10-explicit-inbox-execution-order/candidate/comm-process-harness-inbox/SKILL.md",
+      "before": "77e1db58812011d8e76f75d5e227e92728a354965bc857f8e3b0887b45ba17bd",
+      "after": "ac33960d4c6040b324cd6b2c4261a6eccd430677166f32fbffc3171febeb4809"
+    },
+    {
+      "path": "harness/common/skills/comm-process-harness-inbox/references/workflow.md",
+      "source": "harness/common/inbox/2026-12-10-explicit-inbox-execution-order/candidate/comm-process-harness-inbox/references/workflow.md",
+      "before": "917888534291ebde7ab7816dfdf986f754e1792856aa82004c1a1a8a17369ced",
+      "after": "6d96ab3a75042a28a8086bfe91f9a4cf63e6eea0b2784df068e97d456ef43da5"
+    },
+    {
+      "path": ".claude/rules/comm-skill-rule-ownership.md",
+      "source": "harness/common/rules/comm-skill-rule-ownership.md",
+      "before": "31973f08100323a5baa2e2259c0dd49c63fa6768cae3733d6f202a162101a7e2",
+      "after": "8e1556b1842903e93fb2e445dcf94878d3c9d7b269ab90ac4c3766d55bc91478"
+    },
+    {
+      "path": ".agents/skills/comm-process-harness-inbox/SKILL.md",
+      "source": "harness/common/skills/comm-process-harness-inbox/SKILL.md",
+      "before": "77e1db58812011d8e76f75d5e227e92728a354965bc857f8e3b0887b45ba17bd",
+      "after": "ac33960d4c6040b324cd6b2c4261a6eccd430677166f32fbffc3171febeb4809"
+    },
+    {
+      "path": ".claude/skills/comm-process-harness-inbox/SKILL.md",
+      "source": "harness/common/skills/comm-process-harness-inbox/SKILL.md",
+      "before": "77e1db58812011d8e76f75d5e227e92728a354965bc857f8e3b0887b45ba17bd",
+      "after": "ac33960d4c6040b324cd6b2c4261a6eccd430677166f32fbffc3171febeb4809"
+    },
+    {
+      "path": ".agents/skills/comm-process-harness-inbox/references/workflow.md",
+      "source": "harness/common/skills/comm-process-harness-inbox/references/workflow.md",
+      "before": "917888534291ebde7ab7816dfdf986f754e1792856aa82004c1a1a8a17369ced",
+      "after": "6d96ab3a75042a28a8086bfe91f9a4cf63e6eea0b2784df068e97d456ef43da5"
+    },
+    {
+      "path": ".claude/skills/comm-process-harness-inbox/references/workflow.md",
+      "source": "harness/common/skills/comm-process-harness-inbox/references/workflow.md",
+      "before": "917888534291ebde7ab7816dfdf986f754e1792856aa82004c1a1a8a17369ced",
+      "after": "6d96ab3a75042a28a8086bfe91f9a4cf63e6eea0b2784df068e97d456ef43da5"
+    }
+  ],
+  "validation": {
+    "path": "harness/common/inbox/2026-12-10-explicit-inbox-execution-order/2026-12-10-validation.md",
+    "sha256": "cffbe1e90c95afaffedfdd5c3a50325446f2893141cd8a87b1c091d6ed0474e7"
+  },
+  "publication_report": "harness/common/testing/evidence/2026-12-10-explicit-inbox-execution-order-publication.md",
+  "verification": "unverified"
+}

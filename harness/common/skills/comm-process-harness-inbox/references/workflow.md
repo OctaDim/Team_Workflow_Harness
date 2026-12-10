@@ -1,57 +1,60 @@
 # Route, stages and state
 
-Classify purpose/operation before routing:
-- All common changes, including reports/memory, use common/inbox.
-- Project mechanism changes (structure, agent rules/procedures, executable
-  mechanism checks, governing configuration) use project/inbox.
-- Authorized creation/update of application ideas, research, decisions, specs,
-  plans, handoffs and check results goes directly to permanent project categories,
-  without another request; an authorized save is this ordinary route.
-  preserve candidate/accepted, planned/implemented and failed/unrun/passed status.
-  It does not authorize migration or cleanup of existing materials.
-  Before any evidence operation use comm-protect-harness-evidence: new work evidence
-  and additions to a current unfinished report are direct; completed corrections
-  are new dated linked addenda, raw logs/snapshots immutable. Report state, not age
-  or work/ placement, determines whether a report is still current.
-Purpose governs, not folder/name/"test": app API contracts are work records;
-agent procedures remain mechanism even in docs.
-Inspect contents/descendants before parent operations. Mixed mechanism stays
-protected; clarify unknown purpose before mutation. Explicit skills retain this boundary.
-Approved request creation and permanent results of its authorized execution
-are the inbox route. Bypass conditions below govern protected changes,
-not ordinary app saves.
+Use common/inbox for all common changes, including reports and memory. Use
+project/inbox for project mechanism (structure, behavior, procedures, checks,
+governing configuration). Save authorized application ideas, research, decisions,
+specs, plans, handoffs and check results directly in permanent project categories
+with factual statuses. Moving or cleaning existing material needs authorization.
+Judge parent operations by their contents. Mixed mechanism is protected; clarify
+unknown purpose. Skills do not change these boundaries.
 
-Direct bypass requires named material, paths and operation, a separate agent question about bypass, and an unequivocal positive reply after it. Check the conversation. Ask if the question is missing; wait for a clear answer, respect refusal. Initial confirmation, skill invocation, deadlines and operation permission cannot supply that reply. Reuse the pair within unchanged scope. Expansion requires another pair. Only explicit user revocation changes the ordering. Checks, publication approval, protected inputs and template decisions still apply.
+For evidence use comm-protect-harness-evidence. Current reports and new work
+evidence may be saved through their authorized route. Correct completed reports
+with dated addenda; preserve raw logs and snapshots.
 
-Only startup may create an absent neutral project from the agreed skeleton without INBOX. Preserve an existing project and shared template.
+Direct bypass requires an explicit request naming material, paths and operation,
+then a separate question from the agent and an unequivocal positive reply.
+Check the dialogue. Initial consent, skill invocation, a deadline or operation
+permission cannot replace that reply. Reuse it for the unchanged scope; ask
+again if scope grows. Respect refusals. Only explicit user revocation changes
+this sequence. Checks, publication, protected inputs and template decisions apply.
 
-Prepare and test the Канидат INBOX in this request. Keep the last publication canonical. Report each client/mode and gaps. Obtain explicit approval for the exact versions, including any gaps, in this request. Publish to canonical first, synchronize working copies only from canonical, verify bytes, then update status. Direct INBOX-to-working copying is forbidden even on request.
+Only startup may create an absent neutral project from the agreed skeleton
+without INBOX. Preserve existing project and shared template.
 
-Creation, execution (including tests), publication and bypass have separate permissions. One message can grant several; reuse granted stages. Paths, deadlines, an option number or an error grant no missing stage. When separate agreement is required, ask and wait before creation or testing.
+Creation, execution (including tests), publication and bypass require separate
+permissions. Reuse stages granted together. A path, number, deadline or error
+alone grants no stage. Wait for missing authorization.
 
-When authorized, run targeted checks for changed behavior and full project checks
-when compatibility needs them. Creation grants no candidate execution or all
-historical editions. Перед запуском тестов прочитай файл `harness/common/skills/comm-install-harness/references/testing.md`.
-Report scope/exit/limits: target success is not full, collection not execution.
+Create harness/<package>/inbox/YYYY-MM-DD-meaning/ on the actual creation date.
+Disambiguate collisions by meaning. Record need time, circumstances, cause,
+problem and result. Include full skill folders/resources or complete rule files
+for instruction requests without an approved direct route.
 
-Create harness/<package>/inbox/YYYY-MM-DD-meaning/ using actual creation date;
-disambiguate collisions by meaning. Record need time, circumstances, cause,
-problem and result; never invent dates. Instruction requests without confirmed
-direct route include full skill folders/resources or complete rule files.
+An execution instruction for unambiguously identified individual requests
+authorizes their execution. Use the stated order or the order listed. Start at
+the first selected request without queue approval for older unselected ones.
+Use oldest first for a general request or unordered range. Clarify ambiguous
+selection or chronology.
 
-Each request (legacy single-file in its file) has Execution: Status, Result,
-Reason, update date. Status new/in progress/completed/blocked/rejected; before
-work “not executed”, at start “in progress”. After work/stop record artifacts,
-remaining scope/reason; preserve prior results/links. Group accounting is insufficient.
-Completed → skip unless repeat requested; in progress → reconcile/resume;
-blocked → audit obstacle and continue only if removed; rejected → explicit resume;
-missing status → inspect actual evidence, do not infer completed/new, record uncertainty.
+Record each request's Execution status (new, in progress, completed, blocked or
+rejected), result, reason and update date. Record “not executed” before starting
+and “in progress” at start. After work or stop, record artifacts and remaining
+scope/reason; preserve earlier entries and links. A group record cannot replace
+individual entries. Skip completed unless asked to repeat. Reconcile in-progress
+work; audit blocked requests, continuing only if the obstacle is removed.
+Rejected requests need explicit resumption. If status is missing, inspect
+evidence and record uncertainty. Finish each selected request and its required
+publication or obtain explicit closure before starting the next. A candidate,
+blocker or work in progress still needs closure.
 
-Sequential earliest→latest; unclear chronology requires decision, not invented
-dates. Do not start next until result and required publication complete or user
-explicitly decides closure. Blocked/in progress/prepared candidate is not closure.
-Missing authorization/branch/conflict → precise question and wait, no dependent
-work. При блокировке разрешениями или автоматической проверкой прочитай файл `harness/common/skills/comm-resolve-permission-blockers/SKILL.md`; known technical
-errors within granted scope can be fixed without choosing for the user.
-Permanent result stands without inbox; its link is provenance. Accounting or
-unverified publication never upgrades agent statuses.
+Prepare and test the Канидат INBOX in the current request. Run authorized
+targeted checks and full checks when compatibility requires them. Перед запуском тестов прочитай файл `harness/common/skills/comm-install-harness/references/testing.md`.
+Report scope, exit status and gaps per client and mode. Collection is not a run. Keep the last publication canonical. In this request
+obtain explicit approval for exact versions and any gaps. Publish to canonical
+first, synchronize working copies only from canonical and verify bytes before
+updating status. Permanent results stand outside INBOX. Accounting or
+unverified publication never upgrades client status.
+
+If authorization, branch or conflict blocks work, ask precisely and wait.
+При блокировке разрешениями или автоматической проверкой прочитай файл `harness/common/skills/comm-resolve-permission-blockers/SKILL.md`. Fix known technical errors within existing authority.
