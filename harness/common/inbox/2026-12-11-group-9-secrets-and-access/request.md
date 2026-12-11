@@ -187,3 +187,13 @@ Result: Подготовлены правило и четыре скилла с 
 Reason: Условие публикации требует прохождения всех проверок. Нативная проверка Claude Code остаётся непроверенной.
 
 Updated: 2026-12-11T19:14+03:00 (Europe/Minsk)
+
+## Execution
+
+Status: completed
+
+Result: Опубликован точный набор из манифеста. Канонические файлы, рабочие копии и весь набор правил сверены. Свежий запуск Codex прошёл в common-only и common+project. Claude Code — непроверенный в обоих режимах. Итоговый статус проверки — непроверенный. [2026-12-11-group-9-secrets-and-access-publication.md](../../testing/evidence/2026-12-11-group-9-secrets-and-access-publication.md)
+
+Reason: Пользователь явно разрешил публикацию версии из `a5a0cdc` после получения отчёта с пропуском проверки Claude Code. [publication-approval.json](publication-approval.json)
+
+Updated: 2026-12-11T22:14+03:00 (Europe/Minsk)
