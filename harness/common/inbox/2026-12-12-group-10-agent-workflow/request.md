@@ -187,3 +187,13 @@ Result: Подготовлены пять контекстных скиллов 
 Reason: Условие публикации требует прохождения всех проверок. Нативная проверка Claude Code остаётся непроверенной.
 
 Updated: 2026-12-12T03:53+03:00 (Europe/Minsk)
+
+## Execution
+
+Status: completed
+
+Result: Опубликован согласованный набор. Канонические файлы, рабочие копии и полный набор правил сверены. Свежий запуск Codex прошёл в common-only и common+project. Claude Code — непроверенный в обоих режимах. Итоговый статус проверки — непроверенный. [2026-12-12-group-10-agent-workflow-publication.md](../../testing/evidence/2026-12-12-group-10-agent-workflow-publication.md)
+
+Reason: Пользователь явно разрешил публикацию версии из `8116301` после отчёта с пропуском Claude Code. [publication-approval.json](publication-approval.json)
+
+Updated: 2026-12-12T03:57+03:00 (Europe/Minsk)
