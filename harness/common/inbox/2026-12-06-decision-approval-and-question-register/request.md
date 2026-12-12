@@ -193,3 +193,14 @@ Result: Проверены пять критериев по Compound Engineering
 Reason: Требуется отдельное разрешение на публикацию проверенного набора.
 
 Updated: 2026-12-13T01:31+03:00 (Europe/Minsk)
+
+
+## Execution
+
+Status: completed
+
+Result: Опубликован согласованный набор для работы по штатным документам маршрута. Сверены источники, рабочие копии и 13 правил. Свежий запуск Codex прошёл на Compound Engineering, Superpowers и OpenSpec в common-only и common+project. Claude Code — непроверенный в обоих режимах. Итоговый статус проверки — непроверенный. [Свидетельство публикации](../../testing/evidence/2026-12-13-route-decision-publication.md)
+
+Reason: Пользователь разрешил публикацию проверенного набора после сообщения о пропуске Claude Code. [publication-approval.json](publication-approval.json)
+
+Updated: 2026-12-13T02:45+03:00 (Europe/Minsk)
