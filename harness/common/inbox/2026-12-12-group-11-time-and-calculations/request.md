@@ -201,3 +201,13 @@ Result: Три контекстных скилла покрывают все в�
 Reason: Завершена проверка согласованной редакции в Codex. Пользователь разрешил публикацию при непроверенном Claude Code.
 
 Updated: 2026-12-12T20:48+03:00 (Europe/Minsk)
+
+## Execution
+
+Status: completed
+
+Result: Опубликован согласованный набор. Канонические файлы, рабочие копии и полный набор правил сверены. Свежий запуск Codex прошёл в common-only и common+project. Claude Code — непроверенный в обоих режимах. Итоговый статус проверки — непроверенный. [2026-12-12-group-11-time-and-calculations-publication.md](../../testing/evidence/2026-12-12-group-11-time-and-calculations-publication.md)
+
+Reason: Пользователь явно разрешил публикацию версии из `2d2ee92` после отчёта с пропуском Claude Code. [publication-approval.json](publication-approval.json)
+
+Updated: 2026-12-12T20:51+03:00 (Europe/Minsk)
