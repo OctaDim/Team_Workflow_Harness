@@ -73,3 +73,13 @@ Result: Подготовлена граница полномочий в дейс
 Reason: Для публикации требуется отдельное разрешение на эту редакцию с непроверенным Claude Code.
 
 Updated: 2026-12-13T00:05+03:00 (Europe/Minsk)
+
+## Execution
+
+Status: completed
+
+Result: Опубликован согласованный набор. Канонические файлы, рабочие копии и полный набор правил сверены. Свежий запуск Codex прошёл в common-only и common+project. Claude Code — непроверенный в обоих режимах. Итоговый статус проверки — непроверенный. [2026-12-13-agree-architecture-stack-and-project-decisions-publication.md](../../testing/evidence/2026-12-13-agree-architecture-stack-and-project-decisions-publication.md)
+
+Reason: Пользователь явно разрешил публикацию версии из `a16d3ad` после отчёта с пропуском Claude Code. [publication-approval.json](publication-approval.json)
+
+Updated: 2026-12-13T00:16+03:00 (Europe/Minsk)

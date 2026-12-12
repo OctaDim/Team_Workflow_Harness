@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-12-agree-architecture-stack-and-project-decisions",
+  "canonical": [
+    {
+      "path": "harness/common/rules/comm-user-owned-entrypoints.md",
+      "before": "4512a6685f78aa9e90600185ea3e59df67f0faab08f685caf9c65de0505219db",
+      "after": "2363160b4ac4c3a938a4efef9b08e75a5008ddda2da9f42fb87fbee98a9829ee"
+    },
+    {
+      "path": "harness/common/skills/comm-choose-effective-solution/SKILL.md",
+      "before": "4603439230cd38147be5c7664893053fcd9c58944fee3d079e5f91991dca709b",
+      "after": "f9a79de665ccb490ac31b3d2c08a55e25b52550a5c9f10dd6be10a9da2ca0431"
+    },
+    {
+      "path": "harness/common/skills/comm-choose-effective-solution/references/README.human.md",
+      "before": null,
+      "after": "7c33c1849212fa07a53e54e03af71a2da283dfe1f8043458d1f5492651b43c04"
+    },
+    {
+      "path": "harness/common/skills/comm-choose-effective-solution/references/project-decisions.md",
+      "before": null,
+      "after": "ae1c59582b9f72f8b695247b9aef58a695fce0eae02b7aaed5d0492afd829476"
+    }
+  ],
+  "working": [
+    {
+      "path": ".claude/rules/comm-user-owned-entrypoints.md",
+      "source": "harness/common/rules/comm-user-owned-entrypoints.md",
+      "before": "4512a6685f78aa9e90600185ea3e59df67f0faab08f685caf9c65de0505219db",
+      "after": "2363160b4ac4c3a938a4efef9b08e75a5008ddda2da9f42fb87fbee98a9829ee"
+    },
+    {
+      "path": ".agents/skills/comm-choose-effective-solution/SKILL.md",
+      "source": "harness/common/skills/comm-choose-effective-solution/SKILL.md",
+      "before": "4603439230cd38147be5c7664893053fcd9c58944fee3d079e5f91991dca709b",
+      "after": "f9a79de665ccb490ac31b3d2c08a55e25b52550a5c9f10dd6be10a9da2ca0431"
+    },
+    {
+      "path": ".claude/skills/comm-choose-effective-solution/SKILL.md",
+      "source": "harness/common/skills/comm-choose-effective-solution/SKILL.md",
+      "before": "4603439230cd38147be5c7664893053fcd9c58944fee3d079e5f91991dca709b",
+      "after": "f9a79de665ccb490ac31b3d2c08a55e25b52550a5c9f10dd6be10a9da2ca0431"
+    },
+    {
+      "path": ".agents/skills/comm-choose-effective-solution/references/README.human.md",
+      "source": "harness/common/skills/comm-choose-effective-solution/references/README.human.md",
+      "before": null,
+      "after": "7c33c1849212fa07a53e54e03af71a2da283dfe1f8043458d1f5492651b43c04"
+    },
+    {
+      "path": ".claude/skills/comm-choose-effective-solution/references/README.human.md",
+      "source": "harness/common/skills/comm-choose-effective-solution/references/README.human.md",
+      "before": null,
+      "after": "7c33c1849212fa07a53e54e03af71a2da283dfe1f8043458d1f5492651b43c04"
+    },
+    {
+      "path": ".agents/skills/comm-choose-effective-solution/references/project-decisions.md",
+      "source": "harness/common/skills/comm-choose-effective-solution/references/project-decisions.md",
+      "before": null,
+      "after": "ae1c59582b9f72f8b695247b9aef58a695fce0eae02b7aaed5d0492afd829476"
+    },
+    {
+      "path": ".claude/skills/comm-choose-effective-solution/references/project-decisions.md",
+      "source": "harness/common/skills/comm-choose-effective-solution/references/project-decisions.md",
+      "before": null,
+      "after": "ae1c59582b9f72f8b695247b9aef58a695fce0eae02b7aaed5d0492afd829476"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "b1416760a7676adcdb09055651c89c10cdc2f5e425827d9f603f023c27cae8aa"
+}
