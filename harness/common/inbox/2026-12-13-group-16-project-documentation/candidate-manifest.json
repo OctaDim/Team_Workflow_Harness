@@ -1,0 +1,57 @@
+{
+  "request": "2026-12-13-group-16-project-documentation",
+  "branch": "octadim/harness-union-v3",
+  "base_commit": "b5b0c19f823845e0750332e9836aac96280a565f",
+  "files": [
+    {
+      "candidate_path": "comm-maintain-project-documentation/README.human.md",
+      "canonical_baseline_sha256": null,
+      "candidate_sha256": "71ed7f69eccd520034022d2a07e37e348fdfa81d4062c89ea9a0f2234c6a6a55",
+      "destinations": [
+        "harness/common/skills/comm-maintain-project-documentation/README.human.md",
+        ".agents/skills/comm-maintain-project-documentation/README.human.md",
+        ".claude/skills/comm-maintain-project-documentation/README.human.md"
+      ]
+    },
+    {
+      "candidate_path": "comm-maintain-project-documentation/SKILL.md",
+      "canonical_baseline_sha256": null,
+      "candidate_sha256": "1c5f4ee3d394a92e0e9242dccfdd5fd4c2b90c4e4385c3cab9c60c8207cd4a79",
+      "destinations": [
+        "harness/common/skills/comm-maintain-project-documentation/SKILL.md",
+        ".agents/skills/comm-maintain-project-documentation/SKILL.md",
+        ".claude/skills/comm-maintain-project-documentation/SKILL.md"
+      ]
+    },
+    {
+      "candidate_path": "comm-maintain-project-documentation/references/README.human.md",
+      "canonical_baseline_sha256": null,
+      "candidate_sha256": "3e40ed52becc0cd69dd05e1de6df16414a50081164298651a8e5fdc7195ebcca",
+      "destinations": [
+        "harness/common/skills/comm-maintain-project-documentation/references/README.human.md",
+        ".agents/skills/comm-maintain-project-documentation/references/README.human.md",
+        ".claude/skills/comm-maintain-project-documentation/references/README.human.md"
+      ]
+    },
+    {
+      "candidate_path": "comm-maintain-project-documentation/references/prepare-delivery.md",
+      "canonical_baseline_sha256": null,
+      "candidate_sha256": "5ba815cb8b47c561cf43bc04b2403fb70c012c3095e23194453061dad9339ced",
+      "destinations": [
+        "harness/common/skills/comm-maintain-project-documentation/references/prepare-delivery.md",
+        ".agents/skills/comm-maintain-project-documentation/references/prepare-delivery.md",
+        ".claude/skills/comm-maintain-project-documentation/references/prepare-delivery.md"
+      ]
+    },
+    {
+      "candidate_path": "comm-maintain-project-documentation/references/project-readme.md",
+      "canonical_baseline_sha256": null,
+      "candidate_sha256": "a85f6b0fc6bac5f5f8989f3715856e9b8c0ea0a4f4a5998538a22eaa936bfc13",
+      "destinations": [
+        "harness/common/skills/comm-maintain-project-documentation/references/project-readme.md",
+        ".agents/skills/comm-maintain-project-documentation/references/project-readme.md",
+        ".claude/skills/comm-maintain-project-documentation/references/project-readme.md"
+      ]
+    }
+  ]
+}
