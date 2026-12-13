@@ -89,3 +89,14 @@ Result: Кандидат прошёл 12 сценариев Codex, 13 практ
 Reason: Исполнение и проверки завершены, продолжается разрешённый этап публикации.
 
 Updated: 2026-12-13T04:13+03:00 (Europe/Minsk)
+
+
+## Execution
+
+Status: completed
+
+Result: Группа 13 опубликована. Канонические файлы, рабочие копии и 14 правил сверены. Codex проверен в обеих конфигурациях. Claude Code и итоговый статус — непроверенные. [Свидетельство публикации](../../testing/evidence/2026-12-13-group-13-client-release-publication.md)
+
+Reason: Условия разрешённой публикации выполнены. [publication-approval.json](publication-approval.json)
+
+Updated: 2026-12-13T04:15+03:00 (Europe/Minsk)
