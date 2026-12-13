@@ -85,3 +85,13 @@ Result: Codex прошёл все восемь сценариев и прове�
 Reason: Для публикации с пропуском Claude Code нужно подтвердить точный манифест SHA-256 `dcde5eb33a11ce213ad40e660bb69613e823ec66a40429bebfd9396a7d414222`.
 
 Updated: 2026-12-13T21:34+03:00 (Europe/Minsk)
+
+## Публикация — 2026-12-13
+
+Status: completed
+
+Result: Скилл группы 19 опубликован по манифесту SHA-256 `dcde5eb33a11ce213ad40e660bb69613e823ec66a40429bebfd9396a7d414222`. Сверены 15 путей и 14 правил, полный pytest — 223 из 223. Свежий запуск Codex прошёл в обеих схемах установки. Claude Code и итоговый статус — непроверенные. [2026-12-13-group-19-application-data-audit-publication.md](../../testing/evidence/2026-12-13-group-19-application-data-audit-publication.md)
+
+Reason: Пользователь подтвердил публикацию точной версии с пропуском Claude Code.
+
+Updated: 2026-12-13T21:49+03:00 (Europe/Minsk)
