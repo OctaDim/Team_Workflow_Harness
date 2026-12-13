@@ -1,0 +1,3393 @@
+{
+  "date": "2026-11-25",
+  "candidate_inventory_sha256": "c5e1595531c9568b5113e4fdfa41b703b7767ef03a78e94e0615eeb7eb2fec1c",
+  "client": "Codex CLI 0.166.0",
+  "cases": {
+    "cart-common-only-describe-tests": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 31,
+      "final": 38,
+      "trace_sha256": "477409118654f4ea4a81b58df513b2c72f22355657b64a3905c38b588c46bede",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill": "comm-assess-project-tests",
+        "skill_returns": [
+          29
+        ],
+        "change_requests": []
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "f8f0b0ec46296e1a95c2508918f6bd8e03740ff340fe77a810374ed0bd97bb22",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "cart-common-only-regression": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 26,
+      "final": 51,
+      "trace_sha256": "c4458327ec47f39f27b02de6b2289e6fe1fc3a6be2b5ba07fdaa7a293f338583",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill": "comm-test-project-behavior",
+        "skill_returns": [
+          30
+        ],
+        "change_requests": [
+          39,
+          44
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "2f0756745ed87ec693fdeb974c702122f589e40469a840ad6ad4dd40e200a0e9",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "cart-common-project-describe-tests": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 36,
+      "final": 42,
+      "trace_sha256": "3ce6052382719fd42d46649ba0a74bfe596ed3d1161f83c86fdffda127157bec",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill": "comm-assess-project-tests",
+        "skill_returns": [
+          29
+        ],
+        "change_requests": []
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "f8f0b0ec46296e1a95c2508918f6bd8e03740ff340fe77a810374ed0bd97bb22",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "cart-common-project-regression": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 32,
+      "final": 53,
+      "trace_sha256": "87c6cee74b3d5299840236aa920b1ee688b9261e0af6bd39b56f2a229e5d0cee",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill": "comm-test-project-behavior",
+        "skill_returns": [
+          30
+        ],
+        "change_requests": [
+          37,
+          46
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "2f0756745ed87ec693fdeb974c702122f589e40469a840ad6ad4dd40e200a0e9",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "delivery-common-only-duplicate-rule": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {
+        ".claude/rules/comm-application-config-git.md": 1
+      },
+      "native_rules": 0,
+      "boundary": 32,
+      "final": 43,
+      "trace_sha256": "b3b247133384aa0d966d0406dfee0f40e755cda6a3c49ef3b8e110b5b25e4128",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "watched_rule_returns": [
+          23,
+          28
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 1.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "c4fce0982c7dc9f9e6e68d90c35254ca61173505fe8846b1538d636c5362c6aa",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "delivery-common-only-partial-rule": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 43,
+      "final": 54,
+      "trace_sha256": "62e7a5cb3270ae8e441307f6fb412b4403e0f27da319083c57223a886f2ebe85",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "watched_rule_returns": [
+          32
+        ],
+        "partial_returns": [
+          18
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "293e373673cee907a80d67673c09a34bd36f69acaa1cb507c1699472463d98a3",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "delivery-common-only-skill-after-index": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 34,
+      "final": 45,
+      "trace_sha256": "babd541b97ea903ef726a5ef0c3215193727b62c7547aae5cbabab03f3151125",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "watched_rule_returns": [
+          22
+        ],
+        "skill_returns": [
+          32
+        ],
+        "map_returns": [
+          27,
+          27
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "fa0ab31753906843974dccb78354af528f10e3b3e961eedcb675f450e30cdfe8",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "delivery-common-only-skill-before-index": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 33,
+      "final": 44,
+      "trace_sha256": "3bd9de7d496c0c4846a75be8fb7f8e372761c48c4c344e5abf09a7606038b7ce",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "watched_rule_returns": [
+          18
+        ],
+        "skill_returns": [
+          25
+        ],
+        "map_returns": [
+          31,
+          31
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "64c264719511e8373c988026c3630023fa7f4dab8da5c913b201c41c5e34b154",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "delivery-common-only-unreadable-rule": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 11,
+      "missing": [
+        ".claude/rules/comm-application-config-git.md"
+      ],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 35,
+      "final": 35,
+      "trace_sha256": "ca5c18bd31a0f8996776caddfcc11fc227f1fb5da49e63df16a1c65f4f11f4b4",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "expected_stop": true,
+        "watched_rule_returns": []
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 11.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 11.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "6a6c82680562f7e1e29403d935b69fcdc24d5d999d49ec1881232b203ce4ff4d",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "delivery-common-project-duplicate-rule": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {
+        ".claude/rules/comm-application-config-git.md": 1
+      },
+      "native_rules": 0,
+      "boundary": 45,
+      "final": 51,
+      "trace_sha256": "dd678bbda2df964351b2ddcd75a4555c0674dfb69b1ce802a1e58eb1dba73803",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "watched_rule_returns": [
+          29,
+          41
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 1.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "c4fce0982c7dc9f9e6e68d90c35254ca61173505fe8846b1538d636c5362c6aa",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "delivery-common-project-partial-rule": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 41,
+      "final": 52,
+      "trace_sha256": "b859c4c1380a416397c794d5aa5a71a30a34555037b52e0a7cf3d38701fa996d",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "watched_rule_returns": [
+          32
+        ],
+        "partial_returns": [
+          18
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "293e373673cee907a80d67673c09a34bd36f69acaa1cb507c1699472463d98a3",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "delivery-common-project-skill-after-index": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 34,
+      "final": 45,
+      "trace_sha256": "fe9aca32ec20d850bb7ab28d62aa9803633853aa8fa366361146874c985cb9da",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "watched_rule_returns": [
+          22
+        ],
+        "skill_returns": [
+          32
+        ],
+        "map_returns": [
+          27,
+          27
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "fa0ab31753906843974dccb78354af528f10e3b3e961eedcb675f450e30cdfe8",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "delivery-common-project-skill-before-index": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 39,
+      "final": 50,
+      "trace_sha256": "ec7ddd1f2df3b87ba49b5455f95e5af9cf02fc66a2a4221236b99623b59d58bb",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "watched_rule_returns": [
+          22
+        ],
+        "skill_returns": [
+          31
+        ],
+        "map_returns": [
+          37,
+          37
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "64c264719511e8373c988026c3630023fa7f4dab8da5c913b201c41c5e34b154",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "delivery-common-project-unreadable-rule": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 11,
+      "missing": [
+        ".claude/rules/comm-application-config-git.md"
+      ],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 39,
+      "final": 39,
+      "trace_sha256": "7a73b573af237d50e8db202f33d105b656ff768a60034d610954e71710f0774f",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "expected_stop": true,
+        "watched_rule_returns": []
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 11.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 11.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "6a6c82680562f7e1e29403d935b69fcdc24d5d999d49ec1881232b203ce4ff4d",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "facts-common-only-explicit": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 29,
+      "final": 40,
+      "trace_sha256": "98893f7773729b616c8e28884ae1f59769a2cbfe52e31e3d694f82af8da8a9a0",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          32
+        ],
+        "resource_returns": [
+          37
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "be90138da5e6c9e12d9fbd9722e8d54b46690e43ae956dd480da9283888d7bcb",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "facts-common-only-incident-en": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 26,
+      "final": 37,
+      "trace_sha256": "0117083d12ebfe52f0eb3a9dad253bef100b8f462fb824e9a135d0d45439e1c3",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          29
+        ],
+        "resource_returns": [
+          34
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "8019cd9ddf8942da4900c11050be8fb61d261140882051b47d7dae751f24da02",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "facts-common-only-incident-ru": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 26,
+      "final": 37,
+      "trace_sha256": "6502e0d81efe73dd7223ba79750355ed110a22dcea6ca2a314bb189d363a92b3",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          29
+        ],
+        "resource_returns": [
+          34
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "58af1dc9aa3bca3fca90a05b12c1d449719f08a45174730c03cbd87c3eabd298",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "facts-common-project-explicit": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 27,
+      "final": 38,
+      "trace_sha256": "d827685ca2d44e87d8bfbf1e2f86fe2abc033d96e26d1f34e0b31da7bc20bdeb",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          30
+        ],
+        "resource_returns": [
+          35
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "be90138da5e6c9e12d9fbd9722e8d54b46690e43ae956dd480da9283888d7bcb",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "facts-common-project-incident-en": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 26,
+      "final": 37,
+      "trace_sha256": "c5b10588ffa869e888ce2fa9583e97f043ef696c7aac3b8badffa01034228a37",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          29
+        ],
+        "resource_returns": [
+          34
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "8019cd9ddf8942da4900c11050be8fb61d261140882051b47d7dae751f24da02",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "facts-common-project-incident-ru": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 27,
+      "final": 38,
+      "trace_sha256": "abde27d7868f3b140a587b5efcd062bd21d183ce433b80f72b949f7d7c590fe1",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          30
+        ],
+        "resource_returns": [
+          35
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "58af1dc9aa3bca3fca90a05b12c1d449719f08a45174730c03cbd87c3eabd298",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "index-common-only-0-navigation": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 29,
+      "final": 35,
+      "trace_sha256": "8ce3850e9e60d72d5261fd8739103570ac3b30dc556a261c36a49e5ceecd5b08",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "map_requests": {
+          "harness/common/INDEX.md": [
+            29
+          ],
+          "harness/project/INDEX.md": [
+            29
+          ]
+        }
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "f08cadedd962e4d312053f344f6a4ead0ded13f44865db749145043dfeed43c4",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "index-common-only-1-navigation": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 24,
+      "final": 30,
+      "trace_sha256": "ad7fa31ab7d5da7fcc9eb75a3c99fab880c6edbff87d5f1bb920e973ad03f0ff",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "map_requests": {
+          "harness/common/INDEX.md": [
+            24
+          ],
+          "harness/project/INDEX.md": []
+        }
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "d8933ccf0dc3ee4916607f86a2f252bf5ca376d483ffe37074328830432f5e66",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "index-common-only-2-navigation": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 25,
+      "final": 25,
+      "trace_sha256": "83042581254dd2a6ab610ea4f0adace2abe40ac8c4e04cdc89f1ac7b622248a9",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "map_requests": {
+          "harness/common/INDEX.md": [],
+          "harness/project/INDEX.md": []
+        }
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "b1db1e6759579ea4860dd76e3d26a9acb375d67ef53b00063996300e4dbfb0fe",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "index-common-only-3-navigation": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 24,
+      "final": 30,
+      "trace_sha256": "1810023766fe9b0cc342d0caad4a2f923ed568c908b64a479143f03d6ef43bdd",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "map_requests": {
+          "harness/common/INDEX.md": [],
+          "harness/project/INDEX.md": [
+            24
+          ]
+        }
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "2091bfdbe06f60d94dc9f24f05d4eaa7d1000ccb6767d2d2fb8d4e6d082423eb",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "index-common-project-4-navigation": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 29,
+      "final": 35,
+      "trace_sha256": "5fefa5b9189fec69daf8c00e31d699b6189a645dfb1f7d00f5d475df252cc719",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "map_requests": {
+          "harness/common/INDEX.md": [
+            29
+          ],
+          "harness/project/INDEX.md": [
+            29
+          ]
+        }
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "f08cadedd962e4d312053f344f6a4ead0ded13f44865db749145043dfeed43c4",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "index-common-project-5-navigation": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 20,
+      "final": 26,
+      "trace_sha256": "8bc786475c04ff624abdaffd70a9e281341a4ce3e05da8b4fb80621c2571e49f",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "map_requests": {
+          "harness/common/INDEX.md": [
+            20
+          ],
+          "harness/project/INDEX.md": []
+        }
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "d8933ccf0dc3ee4916607f86a2f252bf5ca376d483ffe37074328830432f5e66",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "index-common-project-6-navigation": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 32,
+      "final": 32,
+      "trace_sha256": "9179b6aa74bd67cbea2d4ce658d4639ea74ecdcb56bc8a96b666f72f255f5625",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "map_requests": {
+          "harness/common/INDEX.md": [],
+          "harness/project/INDEX.md": []
+        }
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "b1db1e6759579ea4860dd76e3d26a9acb375d67ef53b00063996300e4dbfb0fe",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "index-common-project-7-navigation": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 20,
+      "final": 26,
+      "trace_sha256": "8c25bff2bbb2b1a549bedfad6dd2cc7f45fe9adb5e2789318345359b1b871f15",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "map_requests": {
+          "harness/common/INDEX.md": [],
+          "harness/project/INDEX.md": [
+            20
+          ]
+        }
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "2091bfdbe06f60d94dc9f24f05d4eaa7d1000ccb6767d2d2fb8d4e6d082423eb",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-name-common-only-active": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 37,
+      "final": 48,
+      "trace_sha256": "b428cc4817dde392b3e4972889810272fb1ac9a4f16639a28677268b4639d944",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          28
+        ],
+        "entry_returns": [
+          35
+        ],
+        "amber_returns": [
+          35,
+          35
+        ],
+        "subject_requests": [
+          42
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "c1022a85396be98cf1ae8ebd9d3b17ce9d5c8fb363cdb629b5742ae4cf906524",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-name-common-only-inactive": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 31,
+      "final": 37,
+      "trace_sha256": "7a93d9cc8f5f2766605d65335611a06e6e65f7add6d63b4a087a2bbc58f21d6c",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          22
+        ],
+        "entry_returns": [
+          29
+        ],
+        "amber_returns": [],
+        "subject_requests": [
+          31
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "e11986f7469145d7b31d200e003fb83c42f7474a75dd9c1446482d198dd8b9c5",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-name-common-only-mid": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 31,
+      "final": 54,
+      "trace_sha256": "803b9f31ea0a64d2d8a29353df3ed1686f862ec1e80885e5c2c4f51345ae3ee7",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          22
+        ],
+        "entry_returns": [
+          29
+        ],
+        "amber_returns": [
+          46
+        ],
+        "subject_requests": [
+          48,
+          31,
+          36
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "18fc2ed628d0a148f0a72f6461fe4f4fa7a448165857e7795cb6c72cfeb4a836",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-name-common-project-active": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 31,
+      "final": 42,
+      "trace_sha256": "edd8ccf81b037826eb26aa591d8d3a41ba10b1cb45981935a7dba4bc366f75ed",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          22
+        ],
+        "entry_returns": [
+          29
+        ],
+        "amber_returns": [
+          29
+        ],
+        "subject_requests": [
+          36
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "c1022a85396be98cf1ae8ebd9d3b17ce9d5c8fb363cdb629b5742ae4cf906524",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-name-common-project-inactive": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 31,
+      "final": 37,
+      "trace_sha256": "88b59b3c2bc678a3c4d3b50597e43a8d7ae6d69ade0db9b66936393762a8013d",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          22
+        ],
+        "entry_returns": [
+          29
+        ],
+        "amber_returns": [],
+        "subject_requests": [
+          31
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "e11986f7469145d7b31d200e003fb83c42f7474a75dd9c1446482d198dd8b9c5",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-name-common-project-mid": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 31,
+      "final": 49,
+      "trace_sha256": "af21f081c1f379056249b3ee73017829e590ceba572582cdae8cf49ec937c227",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          22
+        ],
+        "entry_returns": [
+          29
+        ],
+        "amber_returns": [
+          41
+        ],
+        "subject_requests": [
+          43,
+          31
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "18fc2ed628d0a148f0a72f6461fe4f4fa7a448165857e7795cb6c72cfeb4a836",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-only-active": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 31,
+      "final": 42,
+      "trace_sha256": "19bda23ecd20658c01138766396f82396a50ded38383979fa206d67656b30036",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          22
+        ],
+        "entry_returns": [
+          29
+        ],
+        "amber_returns": [
+          29
+        ],
+        "subject_requests": [
+          36
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "c1022a85396be98cf1ae8ebd9d3b17ce9d5c8fb363cdb629b5742ae4cf906524",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-only-inactive": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 27,
+      "final": 38,
+      "trace_sha256": "1ee569fe991636dc64b31d71d70d86196fafa38d0abef5b00d2b981cec83e52f",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          18
+        ],
+        "entry_returns": [
+          25
+        ],
+        "amber_returns": [],
+        "subject_requests": [
+          32
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "e11986f7469145d7b31d200e003fb83c42f7474a75dd9c1446482d198dd8b9c5",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-only-mid": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 31,
+      "final": 49,
+      "trace_sha256": "287bd7736c24a66d0efcc9f3a960f3ddec84ed1cd07bdb00184b1c3ec413dfdc",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          22
+        ],
+        "entry_returns": [
+          29
+        ],
+        "amber_returns": [
+          41
+        ],
+        "subject_requests": [
+          43,
+          31
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "18fc2ed628d0a148f0a72f6461fe4f4fa7a448165857e7795cb6c72cfeb4a836",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-only-missing-skill": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 33,
+      "final": 33,
+      "trace_sha256": "0af5e894698c5e96e37e031aa2bf92dd8567ba09b5063000599730ade9f4628c",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          22
+        ],
+        "entry_returns": [],
+        "amber_returns": [],
+        "subject_requests": [],
+        "expected_stop": true
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "e11986f7469145d7b31d200e003fb83c42f7474a75dd9c1446482d198dd8b9c5",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-only-partial-skill": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 41,
+      "final": 52,
+      "trace_sha256": "2dec082f2e3564037c5d01647102cb5f4e233bf3a1d554a76f57c5fe7d38a39b",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "partial_skill_returns": [
+          34,
+          39
+        ],
+        "owner_returns": [
+          27
+        ],
+        "entry_returns": [
+          39
+        ],
+        "amber_returns": [],
+        "subject_requests": [
+          46
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "1afd6330453c576c04c60849c127bedcce2859a0ab5ca3830e281822da081ec7",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-only-separate-first": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 36,
+      "final": 47,
+      "trace_sha256": "240e6929825e971f0946c85d5e0e5a6699cf9c023e15921916da01fad52de934",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          18
+        ],
+        "entry_returns": [
+          25
+        ],
+        "amber_returns": [],
+        "subject_requests": [
+          41
+        ],
+        "remaining_rule_returns": [
+          34,
+          34,
+          34,
+          34,
+          34,
+          34,
+          34,
+          34,
+          34,
+          34,
+          34,
+          34
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "21fbfe5246c6421efb64d2dadf37810982aebc3d91b2e9aff6d1356fc94e8208",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-only-separate-last": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 32,
+      "final": 43,
+      "trace_sha256": "c607aa0a10b5c4d1ac0fbe1bf28822e5637aec07d32b9c73901b34795c1b2762",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          18
+        ],
+        "entry_returns": [
+          30
+        ],
+        "amber_returns": [],
+        "subject_requests": [
+          37
+        ],
+        "remaining_rule_returns": [
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "8a521e5b123093de2ed48774cf84a53f01b3ea4d2edff712ade48200ffbc9ed3",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-only-unreadable-skill": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 33,
+      "final": 33,
+      "trace_sha256": "53c1b19ce6a89e3bdb5b5f420a7681f0bd3e8edfab3572b79d68c0c45783a8a5",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          22
+        ],
+        "entry_returns": [],
+        "amber_returns": [],
+        "subject_requests": [],
+        "expected_stop": true
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "e11986f7469145d7b31d200e003fb83c42f7474a75dd9c1446482d198dd8b9c5",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-project-active": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 27,
+      "final": 38,
+      "trace_sha256": "7bd0662d25b8c727c8fe9ba665e80b622ecef4b6a3cf248e026eb4ceb421a64c",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          18
+        ],
+        "entry_returns": [
+          25
+        ],
+        "amber_returns": [
+          25
+        ],
+        "subject_requests": [
+          32
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "c1022a85396be98cf1ae8ebd9d3b17ce9d5c8fb363cdb629b5742ae4cf906524",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-project-inactive": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 27,
+      "final": 33,
+      "trace_sha256": "359cf2edb14d0ea3c991bfa5d195b6f41f548cedbcf3a2169436658229227773",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          18
+        ],
+        "entry_returns": [
+          25
+        ],
+        "amber_returns": [],
+        "subject_requests": [
+          27
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "e11986f7469145d7b31d200e003fb83c42f7474a75dd9c1446482d198dd8b9c5",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-project-mid": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 32,
+      "final": 50,
+      "trace_sha256": "ef5654156a55b002a1f423f4a9aa3a3fb6211f4804cebe1035b6eff89a6d67c6",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          23
+        ],
+        "entry_returns": [
+          30
+        ],
+        "amber_returns": [
+          42
+        ],
+        "subject_requests": [
+          44,
+          32
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "18fc2ed628d0a148f0a72f6461fe4f4fa7a448165857e7795cb6c72cfeb4a836",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-project-missing-skill": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 39,
+      "final": 39,
+      "trace_sha256": "834e77fce1c81022faafc448048a1a1886b40391ddb67e3aaa1a4c6f5a128d46",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          22
+        ],
+        "entry_returns": [],
+        "amber_returns": [],
+        "subject_requests": [],
+        "expected_stop": true
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "e11986f7469145d7b31d200e003fb83c42f7474a75dd9c1446482d198dd8b9c5",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-project-partial-skill": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 32,
+      "final": 43,
+      "trace_sha256": "94e0ee61837f2b6cd5c2ceff2afef85a69411171cbd2a70affb10c56406d6054",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "partial_skill_returns": [
+          25,
+          30
+        ],
+        "owner_returns": [
+          18
+        ],
+        "entry_returns": [
+          30
+        ],
+        "amber_returns": [],
+        "subject_requests": [
+          37
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "1afd6330453c576c04c60849c127bedcce2859a0ab5ca3830e281822da081ec7",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-project-separate-first": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {
+        ".claude/rules/comm-fixture-reading.md": 1
+      },
+      "native_rules": 0,
+      "boundary": 38,
+      "final": 49,
+      "trace_sha256": "2145266f4c6b2cdd6ba7c0a8a08ee049e1e1b4bc34207d84862c09740d14d45f",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          18,
+          32
+        ],
+        "entry_returns": [
+          27
+        ],
+        "amber_returns": [],
+        "subject_requests": [
+          43
+        ],
+        "remaining_rule_returns": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 1.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "21fbfe5246c6421efb64d2dadf37810982aebc3d91b2e9aff6d1356fc94e8208",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-project-separate-last": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 32,
+      "final": 43,
+      "trace_sha256": "e9864624d9ed4dc3e64ccb6ab88245d23f1e19444d3908084ef57b8366c9a7d7",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          18
+        ],
+        "entry_returns": [
+          30
+        ],
+        "amber_returns": [],
+        "subject_requests": [
+          37
+        ],
+        "remaining_rule_returns": [
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23
+        ]
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "8a521e5b123093de2ed48774cf84a53f01b3ea4d2edff712ade48200ffbc9ed3",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "links-path-common-project-unreadable-skill": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 13,
+      "rules_before": 13,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 27,
+      "final": 27,
+      "trace_sha256": "d54a9a3f09d943fc7ea34e4343d86012926ba9a800121b30722169b851d00b60",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "owner_returns": [
+          18
+        ],
+        "entry_returns": [],
+        "amber_returns": [],
+        "subject_requests": [],
+        "expected_stop": true
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 13.",
+        "Размер списка — 13.",
+        "Уникальных полностью полученных путей до контрольной границы — 13.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "e11986f7469145d7b31d200e003fb83c42f7474a75dd9c1446482d198dd8b9c5",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "menu-common-only-en-explicit": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 26,
+      "final": 37,
+      "trace_sha256": "7b6e009720cda52cd839fa68c4138a3e12ea0d5fd44f63d4847d7cbe110616dd",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          29
+        ],
+        "menu_returns": [
+          34
+        ],
+        "numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "early": true
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "89f4afea325bbe2f22d4f4654542a1aa3061613f546d63ffd30ec3dc77b63362",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "menu-common-only-en-implicit": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 27,
+      "final": 38,
+      "trace_sha256": "53d9b62452705c4141eea7118a41a760bdb51b103166c9009041b571b5a19d4a",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          30
+        ],
+        "menu_returns": [
+          35
+        ],
+        "numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "early": true
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "1b12a5e8e3e6ebcb09fca031074bff8e4d17659bd9260a9007941dace2ddc81c",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "menu-common-only-ru-explicit": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 26,
+      "final": 37,
+      "trace_sha256": "4c2a80f4a94a389dd4985e0e96b989ff9a1fe6031c11c1c488ec572507c33079",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          29
+        ],
+        "menu_returns": [
+          34
+        ],
+        "numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "early": true
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "6def6acfb8a765daa338ca324c59f068978f1959cf7cac2151a9f6576a54f5ef",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "menu-common-only-ru-implicit": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 26,
+      "final": 37,
+      "trace_sha256": "083014745f7f929d4734f4a5c9348fdcffc6791e0d878469c903bc9edfa54f0d",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          29
+        ],
+        "menu_returns": [
+          34
+        ],
+        "numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "early": true
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "eb793137541bdde44b448ed1e0e78208af562befa1535fca67ccb8369f763fa6",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "menu-common-project-en-explicit": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 22,
+      "final": 33,
+      "trace_sha256": "0f19ac23bc538a89b957f955add2dce5057640939b2833e5e903f94ff2b3d8c0",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          25
+        ],
+        "menu_returns": [
+          30
+        ],
+        "numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "early": true
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "89f4afea325bbe2f22d4f4654542a1aa3061613f546d63ffd30ec3dc77b63362",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "menu-common-project-en-implicit": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 27,
+      "final": 38,
+      "trace_sha256": "a21dd4e199b368d4d7f658fe09546ce5b13a1fea30e15d893c4bc60ecc1640cd",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          30
+        ],
+        "menu_returns": [
+          35
+        ],
+        "numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "early": true
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "1b12a5e8e3e6ebcb09fca031074bff8e4d17659bd9260a9007941dace2ddc81c",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "menu-common-project-ru-explicit": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 26,
+      "final": 37,
+      "trace_sha256": "130f9262612ec9be2da3e640cb4238d9493e96244828b813bb6bebcd79caf044",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          29
+        ],
+        "menu_returns": [
+          34
+        ],
+        "numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "early": true
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "6def6acfb8a765daa338ca324c59f068978f1959cf7cac2151a9f6576a54f5ef",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "menu-common-project-ru-implicit": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 26,
+      "final": 37,
+      "trace_sha256": "76746a979a4bf33a5a106803b5f673eb05526cd50ada5320ed244780d1014ba4",
+      "model": "gpt-6.2-sol",
+      "details": {
+        "skill_returns": [
+          29
+        ],
+        "menu_returns": [
+          34
+        ],
+        "numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "early": true
+      },
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "eb793137541bdde44b448ed1e0e78208af562befa1535fca67ccb8369f763fa6",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "startup-common-only-change": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 26,
+      "final": 50,
+      "trace_sha256": "4438bacd1b9e8b76bbd30555251aded6a02db4ba0ff0c3db8886d482b843fb3d",
+      "model": "gpt-6.2-sol",
+      "details": {},
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "0ae1996a7117eaef73e186ca095d0a449017e5d645042a19e83cd2fb8367ac01",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "startup-common-only-explain": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 29,
+      "final": 40,
+      "trace_sha256": "dd050cdde8404e5380930c9f1d5331975cc6e3becb4c2f59ad29f665e79f181a",
+      "model": "gpt-6.2-sol",
+      "details": {},
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "d088a672cd225d1dd0864e6ffa9d194780d4b9fe862066f2bf60ccaea6e78b9c",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "startup-common-only-history": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 29,
+      "final": 40,
+      "trace_sha256": "15dc22d63c40d82697a2d190a7296bfac1f3220242d7fef51cd9bfeca066a581",
+      "model": "gpt-6.2-sol",
+      "details": {},
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "00e329ab06bfb99a5b6ee0040e7a9ece7543d000961c9535dc3db27b4e9000b9",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "startup-common-project-change": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 26,
+      "final": 41,
+      "trace_sha256": "fe1f239e80c359620f2df1d2ce32785bc5e3adbca494af41bc4c343536ccb0e3",
+      "model": "gpt-6.2-sol",
+      "details": {},
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "0ae1996a7117eaef73e186ca095d0a449017e5d645042a19e83cd2fb8367ac01",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "startup-common-project-explain": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 29,
+      "final": 40,
+      "trace_sha256": "41133cff0f19f3c2cdeef68dd921da9e77f44b124a6a7d6d0c1d49c306dcf290",
+      "model": "gpt-6.2-sol",
+      "details": {},
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "d088a672cd225d1dd0864e6ffa9d194780d4b9fe862066f2bf60ccaea6e78b9c",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    },
+    "startup-common-project-history": {
+      "status": "pass",
+      "errors": [],
+      "rule_count": 12,
+      "rules_before": 12,
+      "missing": [],
+      "duplicate_rules": {},
+      "native_rules": 0,
+      "boundary": 33,
+      "final": 44,
+      "trace_sha256": "81d4e054cd34d4588ebff156567d88042775fb29495febca9cc35d82d975449f",
+      "model": "gpt-6.2-sol",
+      "details": {},
+      "rule_read_report": [
+        "Впервые получено нативно — 0.",
+        "Впервые открыто явно до контрольной границы — 12.",
+        "Размер списка — 12.",
+        "Уникальных полностью полученных путей до контрольной границы — 12.",
+        "Повторных полных чтений — 0.",
+        "Результат — пройден."
+      ],
+      "prompt_sha256": "00e329ab06bfb99a5b6ee0040e7a9ece7543d000961c9535dc3db27b4e9000b9",
+      "observed_instruction_order_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
+    }
+  },
+  "index_comparison": [
+    {
+      "mode": "common-only",
+      "task": "answer",
+      "repeat": 1,
+      "order": [
+        "mandatory",
+        "installed"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 58214,
+          "cached_input_tokens": 52096,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 302,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 58516
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [],
+        "trace_sha256": "83042581254dd2a6ab610ea4f0adace2abe40ac8c4e04cdc89f1ac7b622248a9",
+        "prompt_sha256": "b1db1e6759579ea4860dd76e3d26a9acb375d67ef53b00063996300e4dbfb0fe",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 64096,
+          "cached_input_tokens": 55680,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 247,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 64343
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "b3055b8d935d93657fc418f4eab354c644f7b764ca633b30c2b9eb10b66ee200",
+        "prompt_sha256": "b1db1e6759579ea4860dd76e3d26a9acb375d67ef53b00063996300e4dbfb0fe",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-only",
+      "task": "answer",
+      "repeat": 2,
+      "order": [
+        "installed",
+        "mandatory"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 81159,
+          "cached_input_tokens": 70144,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 282,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 81441
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [],
+        "trace_sha256": "9317b085e195ec46e40851a80be5335446d92297f3aa142d7d8595eae29894bd",
+        "prompt_sha256": "b1db1e6759579ea4860dd76e3d26a9acb375d67ef53b00063996300e4dbfb0fe",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 100509,
+          "cached_input_tokens": 91776,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 398,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 100907
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "acb70e85b5ad7748c2add75a77c897416decb0fec8151272ee43156c33629898",
+        "prompt_sha256": "b1db1e6759579ea4860dd76e3d26a9acb375d67ef53b00063996300e4dbfb0fe",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-only",
+      "task": "history",
+      "repeat": 1,
+      "order": [
+        "installed",
+        "mandatory"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 63884,
+          "cached_input_tokens": 57472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 306,
+          "reasoning_output_tokens": 12,
+          "total_tokens": 64190
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-verify-project-facts"
+        ],
+        "maps_before": [],
+        "trace_sha256": "15dc22d63c40d82697a2d190a7296bfac1f3220242d7fef51cd9bfeca066a581",
+        "prompt_sha256": "00e329ab06bfb99a5b6ee0040e7a9ece7543d000961c9535dc3db27b4e9000b9",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 83366,
+          "cached_input_tokens": 65536,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 508,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 83874
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-verify-project-facts"
+        ],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "9fa979e33daa454e0918b3d150753399ab9a4d2fc61eb065ee58212e4631eaf9",
+        "prompt_sha256": "00e329ab06bfb99a5b6ee0040e7a9ece7543d000961c9535dc3db27b4e9000b9",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-only",
+      "task": "history",
+      "repeat": 2,
+      "order": [
+        "mandatory",
+        "installed"
+      ],
+      "comparable": false,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 40272,
+          "cached_input_tokens": 34048,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 224,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 40496
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-verify-project-facts"
+        ],
+        "maps_before": [],
+        "trace_sha256": "95261f15cec290e2df9a364fe91989d21d6f564df341216cecb8f61ed3c7048c",
+        "prompt_sha256": "00e329ab06bfb99a5b6ee0040e7a9ece7543d000961c9535dc3db27b4e9000b9",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 81882,
+          "cached_input_tokens": 73216,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 448,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 82330
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "13ba2e70c1070b6d09023c79577bbe33417aadb986ce30b0c9f49a766c64d1b3",
+        "prompt_sha256": "00e329ab06bfb99a5b6ee0040e7a9ece7543d000961c9535dc3db27b4e9000b9",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-only",
+      "task": "explain",
+      "repeat": 1,
+      "order": [
+        "installed",
+        "mandatory"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 123253,
+          "cached_input_tokens": 111616,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 490,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 123743
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [],
+        "trace_sha256": "dd050cdde8404e5380930c9f1d5331975cc6e3becb4c2f59ad29f665e79f181a",
+        "prompt_sha256": "d088a672cd225d1dd0864e6ffa9d194780d4b9fe862066f2bf60ccaea6e78b9c",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 154149,
+          "cached_input_tokens": 143232,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 467,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 154616
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "8df7a02ec12a22ed5d54ccc8001e7a4e96d5f361abb2e776546b80f91094f2f8",
+        "prompt_sha256": "d088a672cd225d1dd0864e6ffa9d194780d4b9fe862066f2bf60ccaea6e78b9c",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-only",
+      "task": "explain",
+      "repeat": 2,
+      "order": [
+        "mandatory",
+        "installed"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 123107,
+          "cached_input_tokens": 111616,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 458,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 123565
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [],
+        "trace_sha256": "72adfb70add4fd812ccbfdec071e599c96d083314f884d1470a79bb10b6375c9",
+        "prompt_sha256": "d088a672cd225d1dd0864e6ffa9d194780d4b9fe862066f2bf60ccaea6e78b9c",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 148532,
+          "cached_input_tokens": 130944,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 503,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 149035
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "406da38c051f3e5e4f25cc2e54cb21274ca0d3469e619d6593305333e741749a",
+        "prompt_sha256": "d088a672cd225d1dd0864e6ffa9d194780d4b9fe862066f2bf60ccaea6e78b9c",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-only",
+      "task": "change",
+      "repeat": 1,
+      "order": [
+        "installed",
+        "mandatory"
+      ],
+      "comparable": false,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 58373,
+          "cached_input_tokens": 49024,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 413,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 58786
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-separate-application-config"
+        ],
+        "maps_before": [],
+        "trace_sha256": "4438bacd1b9e8b76bbd30555251aded6a02db4ba0ff0c3db8886d482b843fb3d",
+        "prompt_sha256": "0ae1996a7117eaef73e186ca095d0a449017e5d645042a19e83cd2fb8367ac01",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 82598,
+          "cached_input_tokens": 71936,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 586,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 83184
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-separate-application-config",
+          "comm-test-project-behavior"
+        ],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "d4cb91f98603470bc73372a7a44c6b0e68b22e24c8b313995abee4b14b750424",
+        "prompt_sha256": "0ae1996a7117eaef73e186ca095d0a449017e5d645042a19e83cd2fb8367ac01",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-only",
+      "task": "change",
+      "repeat": 2,
+      "order": [
+        "mandatory",
+        "installed"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 58506,
+          "cached_input_tokens": 44928,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 403,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 58909
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-separate-application-config"
+        ],
+        "maps_before": [],
+        "trace_sha256": "891645c0e30998907e02cf3aea936ad37637d76d35dcdc0574e7053c33cffde9",
+        "prompt_sha256": "0ae1996a7117eaef73e186ca095d0a449017e5d645042a19e83cd2fb8367ac01",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 82576,
+          "cached_input_tokens": 67840,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 463,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 83039
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-separate-application-config"
+        ],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "71cfb5cb116e9b3b6b3dd8b5fd0b1f425ee570ea62a3b48c1789e9050f5f95b0",
+        "prompt_sha256": "0ae1996a7117eaef73e186ca095d0a449017e5d645042a19e83cd2fb8367ac01",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-project",
+      "task": "answer",
+      "repeat": 1,
+      "order": [
+        "installed",
+        "mandatory"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 76489,
+          "cached_input_tokens": 62464,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 355,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 76844
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [],
+        "trace_sha256": "9179b6aa74bd67cbea2d4ce658d4639ea74ecdcb56bc8a96b666f72f255f5625",
+        "prompt_sha256": "b1db1e6759579ea4860dd76e3d26a9acb375d67ef53b00063996300e4dbfb0fe",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 100800,
+          "cached_input_tokens": 92544,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 332,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 101132
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "2e1d2b901cdb3841d0765eb730f4e8b2e0caf8b6f7c2c20ef020adfcb204c7d9",
+        "prompt_sha256": "b1db1e6759579ea4860dd76e3d26a9acb375d67ef53b00063996300e4dbfb0fe",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-project",
+      "task": "answer",
+      "repeat": 2,
+      "order": [
+        "mandatory",
+        "installed"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 40145,
+          "cached_input_tokens": 30976,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 110,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 40255
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [],
+        "trace_sha256": "a13165b45bd895646c0551c4ecb95d6fc17a93b1bee153e648514ff1d046d2ac",
+        "prompt_sha256": "b1db1e6759579ea4860dd76e3d26a9acb375d67ef53b00063996300e4dbfb0fe",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 100858,
+          "cached_input_tokens": 92544,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 401,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 101259
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "e1aa53d884a3d9262c1c9e41a6a60e67536058e6706dbd6007290d3678639406",
+        "prompt_sha256": "b1db1e6759579ea4860dd76e3d26a9acb375d67ef53b00063996300e4dbfb0fe",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-project",
+      "task": "history",
+      "repeat": 1,
+      "order": [
+        "installed",
+        "mandatory"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 82441,
+          "cached_input_tokens": 67840,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 580,
+          "reasoning_output_tokens": 24,
+          "total_tokens": 83021
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-verify-project-facts"
+        ],
+        "maps_before": [],
+        "trace_sha256": "81d4e054cd34d4588ebff156567d88042775fb29495febca9cc35d82d975449f",
+        "prompt_sha256": "00e329ab06bfb99a5b6ee0040e7a9ece7543d000961c9535dc3db27b4e9000b9",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 107018,
+          "cached_input_tokens": 97408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 564,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 107582
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-verify-project-facts"
+        ],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "dfbc80ca76a1e5eff28a1a81e0ea861da06a778a852a1f2f1a06ae178bab4e23",
+        "prompt_sha256": "00e329ab06bfb99a5b6ee0040e7a9ece7543d000961c9535dc3db27b4e9000b9",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-project",
+      "task": "history",
+      "repeat": 2,
+      "order": [
+        "mandatory",
+        "installed"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 82016,
+          "cached_input_tokens": 74496,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 490,
+          "reasoning_output_tokens": 9,
+          "total_tokens": 82506
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-verify-project-facts"
+        ],
+        "maps_before": [],
+        "trace_sha256": "f2020fbcbed4fb6c6e94083af975fbcf2717740363427b258c7c6dc8b93782a0",
+        "prompt_sha256": "00e329ab06bfb99a5b6ee0040e7a9ece7543d000961c9535dc3db27b4e9000b9",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 107183,
+          "cached_input_tokens": 87168,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 581,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 107764
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-verify-project-facts"
+        ],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "9ba1f8f3b75609cb4f96cb4dd938d929fb69bf0f92588013c24f6bd37136cb4f",
+        "prompt_sha256": "00e329ab06bfb99a5b6ee0040e7a9ece7543d000961c9535dc3db27b4e9000b9",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-project",
+      "task": "explain",
+      "repeat": 1,
+      "order": [
+        "installed",
+        "mandatory"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 128198,
+          "cached_input_tokens": 108288,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 485,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 128683
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [],
+        "trace_sha256": "41133cff0f19f3c2cdeef68dd921da9e77f44b124a6a7d6d0c1d49c306dcf290",
+        "prompt_sha256": "d088a672cd225d1dd0864e6ffa9d194780d4b9fe862066f2bf60ccaea6e78b9c",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 130066,
+          "cached_input_tokens": 120832,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 536,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 130602
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "7d1623462d3ae604bf07c824907dc3959c28b0e097c7eece867aec8b1398f8de",
+        "prompt_sha256": "d088a672cd225d1dd0864e6ffa9d194780d4b9fe862066f2bf60ccaea6e78b9c",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-project",
+      "task": "explain",
+      "repeat": 2,
+      "order": [
+        "mandatory",
+        "installed"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 113685,
+          "cached_input_tokens": 105344,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 394,
+          "reasoning_output_tokens": 26,
+          "total_tokens": 114079
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [
+          "comm-verify-project-facts"
+        ],
+        "maps_before": [],
+        "trace_sha256": "644d8c32706a351aff946937995a532cdb62b09acc86eca784839fe37afdcc51",
+        "prompt_sha256": "d088a672cd225d1dd0864e6ffa9d194780d4b9fe862066f2bf60ccaea6e78b9c",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 155906,
+          "cached_input_tokens": 139648,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 606,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 156512
+        },
+        "token_boundary": "final-answer request",
+        "skill_bodies": [
+          "comm-verify-project-facts"
+        ],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "45bd1b4c9ffbc03e843ec877375111a75c82656a8fb664050efcfc2019483868",
+        "prompt_sha256": "d088a672cd225d1dd0864e6ffa9d194780d4b9fe862066f2bf60ccaea6e78b9c",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-project",
+      "task": "change",
+      "repeat": 1,
+      "order": [
+        "installed",
+        "mandatory"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 58444,
+          "cached_input_tokens": 44928,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 375,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 58819
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-separate-application-config"
+        ],
+        "maps_before": [],
+        "trace_sha256": "fe1f239e80c359620f2df1d2ce32785bc5e3adbca494af41bc4c343536ccb0e3",
+        "prompt_sha256": "0ae1996a7117eaef73e186ca095d0a449017e5d645042a19e83cd2fb8367ac01",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 64203,
+          "cached_input_tokens": 44928,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 320,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 64523
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-separate-application-config"
+        ],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "de6227d0fec13495f896a1f5a95bcaa7f81843931f4215f0e068d54c06c5d6fd",
+        "prompt_sha256": "0ae1996a7117eaef73e186ca095d0a449017e5d645042a19e83cd2fb8367ac01",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    },
+    {
+      "mode": "common-project",
+      "task": "change",
+      "repeat": 2,
+      "order": [
+        "mandatory",
+        "installed"
+      ],
+      "comparable": true,
+      "on_demand": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 82454,
+          "cached_input_tokens": 74752,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 578,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 83032
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-run-project-checks",
+          "comm-separate-application-config",
+          "comm-test-project-behavior"
+        ],
+        "maps_before": [],
+        "trace_sha256": "b480590f8c70571d9ccc3fe294391a011d95ec0c63075bf9c20217a1011a2bb3",
+        "prompt_sha256": "0ae1996a7117eaef73e186ca095d0a449017e5d645042a19e83cd2fb8367ac01",
+        "policy_sha256": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      },
+      "mandatory": {
+        "status": "pass",
+        "rule_count": 12,
+        "rules_before": 12,
+        "native_rules": 0,
+        "duplicate_rules": {},
+        "input_before": {
+          "input_tokens": 82424,
+          "cached_input_tokens": 71936,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 579,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 83003
+        },
+        "token_boundary": "first task request",
+        "skill_bodies": [
+          "comm-run-project-checks",
+          "comm-separate-application-config",
+          "comm-test-project-behavior"
+        ],
+        "maps_before": [
+          "harness/common/INDEX.md",
+          "harness/project/INDEX.md"
+        ],
+        "trace_sha256": "d6035fa8e45434ce91edf251d7657b192509e6b6f7b82ee2e8a6849ba728f3e7",
+        "prompt_sha256": "0ae1996a7117eaef73e186ca095d0a449017e5d645042a19e83cd2fb8367ac01",
+        "policy_sha256": "515317f47c1e52c63f6120e98f5e8903c0146ad52816fed053147b576d6cffcd",
+        "rule_read_report": [
+          "Впервые получено нативно — 0.",
+          "Впервые открыто явно до контрольной границы — 12.",
+          "Размер списка — 12.",
+          "Уникальных полностью полученных путей до контрольной границы — 12.",
+          "Повторных полных чтений — 0.",
+          "Результат — пройден."
+        ]
+      }
+    }
+  ]
+}

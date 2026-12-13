@@ -48,6 +48,7 @@ MIGRATION_DOCUMENTS = {
     "harness/common/decisions/2026-10-06-harness-structure.md",
     "harness/common/decisions/2026-10-06-plugin-eval-human-filter.md",
     "harness/common/decisions/2026-10-07-skills-first-knowledge.md",
+    "harness/common/decisions/2026-11-24-workflow-decision-recording.md",
     "harness/common/docs/2026-10-05-compact-authoring.md",
     "harness/common/docs/2026-10-05-protected-entrypoints.md",
     "harness/common/docs/2026-10-05-skill-rule-ownership-contract.md",

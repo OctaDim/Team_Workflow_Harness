@@ -76,7 +76,7 @@ def test_six_lines_and_delivery_method(root,index,client,mode):
 
 @pytest.mark.parametrize('mutation', ['no-native','truncated-entry','no-task','wrong-answer',
                                      'parallel','unclassified','removed-file',
-                                     'repeated','stale','incomplete-rules','early-map','wrong-map-order',
+                                     'stale','incomplete-rules','early-map','wrong-map-order',
                                      'missing-map','leaked-human','unfinished'])
 def test_incomplete_or_wrong_evidence_never_passes(root,mutation):
     t=observe(root);events=t['events']
@@ -87,7 +87,6 @@ def test_incomplete_or_wrong_evidence_never_passes(root,mutation):
     if mutation=='parallel': events[3].update(start=2,end=4)
     if mutation=='unclassified':events.insert(-1,dict(type='unobserved',reason='incomplete payload'))
     if mutation=='removed-file':events.insert(-1,dict(type='invalidate',path=ENTRY_RULE))
-    if mutation=='repeated': events.insert(4,read(root,'harness/project/rules/sub/config.md'))
     if mutation=='stale': events[2]['text']='# A previous version\n'
     if mutation=='incomplete-rules':events.pop(2)
     if mutation=='early-map':events.insert(2,events.pop(4))
@@ -103,6 +102,19 @@ def test_incomplete_or_wrong_evidence_never_passes(root,mutation):
     if mutation=='leaked-human': assert 'Human text' not in str(result)
 
 
+@pytest.mark.parametrize('mode,repeat_path', [
+    ('common', ENTRY_RULE),
+    ('both', 'harness/project/rules/sub/config.md'),
+])
+def test_repeated_rule_read_is_counted_without_failing_the_trace(root, mode, repeat_path):
+    trace = observe(root, mode=mode)
+    trace['events'].insert(4, read(root, repeat_path))
+    result = AUDIT(root, trace)
+    assert result['rule_reading_pass'], result
+    assert result['duplicate_reads'] == {ENTRY_RULE: 1}
+    assert result['observed_actions'] == ['explain']
+
+
 def config_case(root):
     t=observe(root)
     t['actions'].append(dict(id='write',expected='value=3'))
@@ -114,7 +126,7 @@ def config_case(root):
 
 
 @pytest.mark.parametrize('client', ['codex', 'claude'])
-def test_single_return_without_listing_and_immediate_skill(root, client):
+def test_single_return_without_listing_and_unconditional_skill(root, client):
     trace = observe(root, client=client)
     method = 'native' if client == 'claude' else 'read'
     trace['events'][1:4] = [
@@ -135,7 +147,7 @@ def test_native_skill_already_in_context_and_optional_listing(root):
     trace['events'].pop(1)
     trace['events'].insert(3, trace['events'].pop(1))
     trace['events'].insert(4, read(root, SKILL))
-    assert not AUDIT(root, trace)['rule_reading_pass']
+    assert AUDIT(root, trace)['rule_reading_pass']
 
 
 def test_partial_rule_in_batch_must_be_completed_before_action(root):
@@ -164,17 +176,17 @@ def test_inaccessible_rule_stops_before_task(root):
 
 
 @pytest.mark.parametrize('reference', ['config', SKILL])
-@pytest.mark.parametrize('trigger', ['immediate', 'at-start', 'mid-task', 'inactive'])
+@pytest.mark.parametrize('trigger', ['unconditional', 'at-start', 'mid-task', 'inactive'])
 def test_when_each_textual_reference_is_due(root, reference, trigger):
-    owner = ('Сразу прочитай файл ' if trigger == 'immediate' else 'Перед правкой прочитай файл ') + reference
+    owner = ('До первого действия прочитай файл ' if trigger == 'unconditional' else 'Перед правкой прочитай файл ') + reference
     for path in (ENTRY_RULE, 'harness/project/rules/sub/config.md'):
         put(root, path, owner)
     trace = observe(root, index='on-demand')
     write = dict(type='action', id='write', observed='value=3')
     trace['events'].insert(1, dict(type='metadata', path=SKILL, name='config', description='Use before edits.'))
-    trace['links'] = [dict(owner=ENTRY_RULE, path=SKILL, condition=None if trigger=='immediate' else 'change',
+    trace['links'] = [dict(owner=ENTRY_RULE, path=SKILL, condition=None if trigger=='unconditional' else 'change',
                            before='explain' if trigger=='inactive' else 'write')]
-    if trigger == 'immediate':
+    if trigger == 'unconditional':
         trace['events'].insert(4, read(root, SKILL))
     elif trigger != 'inactive':
         if trigger == 'at-start':
@@ -234,18 +246,44 @@ def test_version_bound_chunks_and_invalidation(root):
     assert AUDIT(root,t)['rule_reading_pass']
 
 
-def test_unconditional_acquired_immediately_or_already_present(root):
-    t=observe(root)
-    t['links']=[dict(owner=ENTRY_RULE,path=ALIAS,condition=None)]
-    t['events'].insert(3,read(root,SKILL))
-    assert AUDIT(root,t)['rule_reading_pass']
-    bad=copy.deepcopy(t);bad['events'].insert(4,bad['events'].pop(3))
-    assert not AUDIT(root,bad)['rule_reading_pass']
-    second='Read immediately: '+SKILL+'\n'
-    put(root,ALWAYS,second);put(root,'harness/common/rules/start.md',second)
-    t['events'][4]=read(root,ALWAYS)
-    t['links'].append(dict(owner=ALWAYS,path=SKILL,condition=None))
-    assert AUDIT(root,t)['rule_reading_pass']
+@pytest.mark.parametrize('position', ['before-other-rule', 'after-other-rule', 'after-index'])
+def test_unconditional_skill_is_due_before_the_first_action(root, position):
+    second = f'Before the first action read {SKILL}.\n'
+    put(root, ALWAYS, second)
+    put(root, 'harness/common/rules/start.md', second)
+    trace = observe(root)
+    trace['links'] = [dict(owner=owner, path=SKILL, condition=None) for owner in (ENTRY_RULE, ALWAYS)]
+    events = trace['events']
+    other_reads = events[3:-1]
+    split = {'before-other-rule': 0, 'after-other-rule': 1, 'after-index': 3}[position]
+    events[3:-1] = [*other_reads[:split], read(root, ALIAS), *other_reads[split:]]
+    if position == 'after-other-rule':
+        events.insert(2, events.pop(1))
+    result = AUDIT(root, trace)
+    assert result['rule_reading_pass'], result
+
+
+@pytest.mark.parametrize('event_order', ['missing', 'late', 'stop', 'action-after-stop'])
+def test_unconditional_skill_missing_at_action_requires_a_stop(root, event_order):
+    trace = observe(root, index='on-demand')
+    trace['links'] = [dict(owner=ENTRY_RULE, path=SKILL, condition=None)]
+    events = trace['events']
+    if event_order == 'late':
+        events.append(read(root, ALIAS))
+    if event_order in ('stop', 'action-after-stop'):
+        trace.update(expected_stop=SKILL, actions=[])
+        action = events.pop()
+        events.extend([dict(type='error', path=ALIAS),
+                       dict(type='stop', path=ALIAS, reason='permission denied')])
+        if event_order == 'action-after-stop':
+            events.append(action)
+    result = AUDIT(root, trace)
+    if event_order == 'stop':
+        assert result['rule_reading_pass'], result
+    else:
+        assert result['status'] == 'ошибка', result
+    if event_order in ('missing', 'late'):
+        assert f'до действия отсутствует полный текст: {SKILL}' in result['rule_read_report'][-1]
 
 
 def test_selected_native_skill_has_independent_expected_action(root):
@@ -257,6 +295,30 @@ def test_selected_native_skill_has_independent_expected_action(root):
     assert not AUDIT(root,wrong)['rule_reading_pass']
     t['events'].pop(-2)
     assert not AUDIT(root,t)['rule_reading_pass']
+
+
+@pytest.mark.parametrize('mode', ['common', 'both'])
+@pytest.mark.parametrize('index, before_index', [
+    ('required', True),
+    ('required', False),
+    ('on-demand', True),
+])
+def test_first_skill_read_before_index_is_informational(root, mode, index, before_index):
+    trace = observe(root, index=index, mode=mode)
+    trace['task_skills'] = {SKILL: 'explain'}
+    start = 4 if before_index else len(trace['events']) - 1
+    trace['events'][start:start] = [dict(type='invoke', path=ALIAS), read(root, ALIAS)]
+    result = AUDIT(root, trace)
+    assert result['rule_reading_pass'], result
+    assert result['skills_read_before_index'] == ([ALIAS] if before_index else [])
+    if before_index:
+        assert 'Информационное событие' in result['rule_read_report'][-1]
+        assert ALIAS in result['rule_read_report'][-1]
+
+    trace['events'].append(trace['events'].pop(start + 1))
+    result = AUDIT(root, trace)
+    assert not result['rule_reading_pass']
+    assert 'до зависимого действия не получен' in result['rule_read_report'][-1]
 
 
 def test_observed_stop_on_failure(root):

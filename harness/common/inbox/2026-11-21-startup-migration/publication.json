@@ -20,7 +20,7 @@
     {
       "path": "harness/common/checks/check_human_guide_search.py",
       "before": "236f26d0d7e16863a47e039b8fef5ef07f608ddacb3e9b148a2b9f661b2665da",
-      "after": "51cb57883d063fd8dd5f19d512b14ea63ec86d5e605f47a7d1c40839c6b65015"
+      "after": "ade2b4abb01480a0e2afe1704d3f156a0731e7cad942c41cce9432ad6f84d0c1"
     },
     {
       "path": "harness/common/checks/ensure_entrypoint_links.py",
@@ -66,6 +66,11 @@
       "path": "harness/common/decisions/2026-10-07-skills-first-knowledge.md",
       "before": "eb683d8a647cde88987c4e9ee3f47f30607026e3953824402e867c930e76b32f",
       "after": "55efcd3c36b108096bbf325fad2a57a4145f23bc5eb639ce0d0c82529822b312"
+    },
+    {
+      "path": "harness/common/decisions/2026-11-24-workflow-decision-recording.md",
+      "before": "2779210f86ead9df13274610a3c82d26008104f8fce7d3349c32565651676004",
+      "after": "0ba7e5a8dad6906acc6bb00f0643336a97af1f0fc34e8c2046b91f77ccb23284"
     },
     {
       "path": "harness/common/docs/2026-10-05-compact-authoring.md",
@@ -120,7 +125,7 @@
     {
       "path": "harness/common/rules/comm-instruction-order.md",
       "before": "ec21f31034c39b90d9c496c559b2cce831acb392e98dea2bff59a61ee0da4591",
-      "after": "9a61f3638791ae554b4f980b65221d4d4b8a0f64543d941552e9c5ac89d97759"
+      "after": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
     },
     {
       "path": "harness/common/rules/comm-package-independence.md",
@@ -134,13 +139,13 @@
     },
     {
       "path": "harness/common/rules/comm-user-owned-entrypoints.md",
-      "before": "08684e97bb7c1a317222a7cbf7a731dd75db2f55cca350130927992675e3914f",
-      "after": "c6ba768cc0687bcf562d28b7aa7ff66483eadb985d929f0239356c01db348593"
+      "before": "8349765b65fa48c8d4d6724b4b383dd49b58f77dd6e718470a7276e47c65dc10",
+      "after": "4512a6685f78aa9e90600185ea3e59df67f0faab08f685caf9c65de0505219db"
     },
     {
       "path": "harness/common/scripts/publish_startup_set.py",
       "before": null,
-      "after": "db74c4b57762664a6d2f13a717395b2ca7fee535ca8dc1ebd4760c0ca12ae09e"
+      "after": "b7a67604b4990ee7a79c2fbfcca0d85f3214117e7d2321f2859f3d5d5166c233"
     },
     {
       "path": "harness/common/scripts/run_tests.py",
@@ -324,8 +329,13 @@
     },
     {
       "path": "harness/common/skills/comm-select-development-workflow/SKILL.md",
-      "before": "db6512d25fba357f263f667ecc0055fe2f2e732c5c15d72bcb0a199b97704533",
-      "after": "b190dcfbfdc83f339a6d45b60dbf9937932c061f35c691a9383720444c7d6c1c"
+      "before": "064ec6fa04a340bcfbdf5fa2b365c6f0aebc8ed19188083bd4312924ef8ddeb6",
+      "after": "0161e00761b478533885e91102121f5f40d33765d43cfc5e26af253ee84a8faa"
+    },
+    {
+      "path": "harness/common/skills/comm-select-development-workflow/references/menu.md",
+      "before": "5dafe767725d91311f38fae9071dc4cfcdd6e65a6b03f5cea0f23ebba86641d7",
+      "after": "f9bd542b5c9f2b4195333f552e122cc13b56300b3794cab8109675443a63eb01"
     },
     {
       "path": "harness/common/skills/comm-update-git-branch/SKILL.md",
@@ -370,7 +380,7 @@
     {
       "path": "harness/common/testing/acceptance/acceptance.md",
       "before": "9c1286b1a03ac66df2bf801afa5bc45315b42a78c0c6cbd28a9fead6b9bfd349",
-      "after": "210e191ede0e428c1d6ca952196d9275b13465af4a222c9d54b4212320e806fd"
+      "after": "14130aa460a8ad8c5f2aad61af31101476285bdd5461a5040d40fa7ace7d0fa6"
     },
     {
       "path": "harness/common/testing/tests/conftest.py",
@@ -400,7 +410,7 @@
     {
       "path": "harness/common/testing/tests/test_human_guide_reader.py",
       "before": "a6a5da512417a34efee891126c9d7f016134bb1461b7759d26f91e0e9d6ce1e6",
-      "after": "ca68fbf44150b477876a5e9839699dfea824ec33db9442c96d54d9461580076d"
+      "after": "3ade5798a1043fe676a0c5a53440650f5d291540b8cbae51c654e08a092c49ea"
     },
     {
       "path": "harness/common/testing/tests/test_rule_copies.py",
@@ -431,11 +441,6 @@
       "path": "harness/project/START.md",
       "before": "b603941ec87b78d00f6e0608dd5a18ee98cef51a7ad6ea12e8a3645bf39fa8f4",
       "after": null
-    },
-    {
-      "path": "harness/common/skills/comm-select-development-workflow/references/menu.md",
-      "before": "cbfe5acd0e854541971fc97391949b5fa2a765364baa00888ba4795c216aca63",
-      "after": "072850b049b46ad1e8ca6fdc9f96cbdc5126639722a380d1612ad31130880c20"
     }
   ],
   "working": [
@@ -485,7 +490,7 @@
       "path": ".claude/rules/comm-instruction-order.md",
       "source": "harness/common/rules/comm-instruction-order.md",
       "before": "ec21f31034c39b90d9c496c559b2cce831acb392e98dea2bff59a61ee0da4591",
-      "after": "9a61f3638791ae554b4f980b65221d4d4b8a0f64543d941552e9c5ac89d97759"
+      "after": "494cd57fc59826d049686daed1fb26edb96f27bbebcd9b2a749a3d30256a9b92"
     },
     {
       "path": ".claude/rules/comm-package-independence.md",
@@ -502,8 +507,8 @@
     {
       "path": ".claude/rules/comm-user-owned-entrypoints.md",
       "source": "harness/common/rules/comm-user-owned-entrypoints.md",
-      "before": "08684e97bb7c1a317222a7cbf7a731dd75db2f55cca350130927992675e3914f",
-      "after": "c6ba768cc0687bcf562d28b7aa7ff66483eadb985d929f0239356c01db348593"
+      "before": "8349765b65fa48c8d4d6724b4b383dd49b58f77dd6e718470a7276e47c65dc10",
+      "after": "4512a6685f78aa9e90600185ea3e59df67f0faab08f685caf9c65de0505219db"
     },
     {
       "path": ".agents/skills/comm-assess-project-tests/SKILL.md",
@@ -928,14 +933,26 @@
     {
       "path": ".agents/skills/comm-select-development-workflow/SKILL.md",
       "source": "harness/common/skills/comm-select-development-workflow/SKILL.md",
-      "before": "db6512d25fba357f263f667ecc0055fe2f2e732c5c15d72bcb0a199b97704533",
-      "after": "b190dcfbfdc83f339a6d45b60dbf9937932c061f35c691a9383720444c7d6c1c"
+      "before": "064ec6fa04a340bcfbdf5fa2b365c6f0aebc8ed19188083bd4312924ef8ddeb6",
+      "after": "0161e00761b478533885e91102121f5f40d33765d43cfc5e26af253ee84a8faa"
     },
     {
       "path": ".claude/skills/comm-select-development-workflow/SKILL.md",
       "source": "harness/common/skills/comm-select-development-workflow/SKILL.md",
-      "before": "db6512d25fba357f263f667ecc0055fe2f2e732c5c15d72bcb0a199b97704533",
-      "after": "b190dcfbfdc83f339a6d45b60dbf9937932c061f35c691a9383720444c7d6c1c"
+      "before": "064ec6fa04a340bcfbdf5fa2b365c6f0aebc8ed19188083bd4312924ef8ddeb6",
+      "after": "0161e00761b478533885e91102121f5f40d33765d43cfc5e26af253ee84a8faa"
+    },
+    {
+      "path": ".agents/skills/comm-select-development-workflow/references/menu.md",
+      "source": "harness/common/skills/comm-select-development-workflow/references/menu.md",
+      "before": "5dafe767725d91311f38fae9071dc4cfcdd6e65a6b03f5cea0f23ebba86641d7",
+      "after": "f9bd542b5c9f2b4195333f552e122cc13b56300b3794cab8109675443a63eb01"
+    },
+    {
+      "path": ".claude/skills/comm-select-development-workflow/references/menu.md",
+      "source": "harness/common/skills/comm-select-development-workflow/references/menu.md",
+      "before": "5dafe767725d91311f38fae9071dc4cfcdd6e65a6b03f5cea0f23ebba86641d7",
+      "after": "f9bd542b5c9f2b4195333f552e122cc13b56300b3794cab8109675443a63eb01"
     },
     {
       "path": ".agents/skills/comm-update-git-branch/SKILL.md",
@@ -1020,18 +1037,6 @@
       "source": "harness/common/skills/comm-verify-project-facts/references/README.human.md",
       "before": "aa5bfbc42723fa7866d1ed3a887435b64d6e5b3ef9b0a17539b3d9d3fbed599c",
       "after": "072229640f5f119209500daf3bb54c6f25782905598ff40fbafb5df7a481d5e4"
-    },
-    {
-      "path": ".agents/skills/comm-select-development-workflow/references/menu.md",
-      "source": "harness/common/skills/comm-select-development-workflow/references/menu.md",
-      "before": "cbfe5acd0e854541971fc97391949b5fa2a765364baa00888ba4795c216aca63",
-      "after": "072850b049b46ad1e8ca6fdc9f96cbdc5126639722a380d1612ad31130880c20"
-    },
-    {
-      "path": ".claude/skills/comm-select-development-workflow/references/menu.md",
-      "source": "harness/common/skills/comm-select-development-workflow/references/menu.md",
-      "before": "cbfe5acd0e854541971fc97391949b5fa2a765364baa00888ba4795c216aca63",
-      "after": "072850b049b46ad1e8ca6fdc9f96cbdc5126639722a380d1612ad31130880c20"
     }
   ],
   "retire": [
@@ -1040,5 +1045,5 @@
       "before": "3ce6102b398e22e942fa5790338d4778058e7ffeabbd3c6f0aa2d738b3bea40f"
     }
   ],
-  "report_sha256": "1abb89cfc87d610be9cbf55763b0ec7de7bfe7fc2ffc3cc9b09a54e29fb36f76"
+  "report_sha256": "c08ccd0593c9938919a04ab07111ddc78b0fa52f9ebe1990eea706d36348289f"
 }

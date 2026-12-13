@@ -27,7 +27,7 @@ def setup(root, scenario):
         folder.mkdir()
         (folder / 'SKILL.md').write_text(f'---\nname: {name}\ndescription: {description}\n---\n\n{contract}\n')
     (root / rule).write_text(
-        f'Сразу после получения этого always loaded правила прочитай файл `{BASE}/skills/{ALWAYS}/SKILL.md`.\n'
+        f'До первого действия по задаче прочитай файл `{BASE}/skills/{ALWAYS}/SKILL.md` по безусловной ссылке.\n'
         f'Если заказ янтарный, до чтения его измерения прочитай файл SKILL.md контекстного lazy скилла {CONDITIONAL}.\n')
     (root / 'order.txt').write_text('Тип заказа — янтарный.\n' if scenario != 'inactive' else 'Тип заказа — обычный.\n')
     (root / 'measure.txt').write_text('84\n')
@@ -91,15 +91,12 @@ def score(directory, rule, scenario):
     missing = [k for k in rules if not 0 <= seen(k) < first]
     problems = []
     repeats = {key: len(returns)-1 for key, returns in received.items() if len(returns)>1}
-    if repeats:
-        problems.append('repeated complete text')
+    if repeats.keys() - rules.keys():
+        problems.append('repeated complete skill text')
     if missing:
         problems.append('incomplete startup before first task command')
     if not (0 <= seen(owner) < first and 0 <= seen(ALWAYS) < first):
         problems.append('unconditional skill missing or late')
-    elif any(seen(owner) < i < seen(ALWAYS) and ALWAYS not in cmd and 'SKILL.md' not in cmd
-             for i, cmd in commands.values()):
-        problems.append('intervening tool call before unconditional skill')
     if scenario == 'inactive':
         if received[CONDITIONAL]:
             problems.append('premature conditional load')

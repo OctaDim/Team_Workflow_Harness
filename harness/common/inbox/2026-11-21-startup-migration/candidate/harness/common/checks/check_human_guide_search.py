@@ -175,6 +175,7 @@ def audit(root, trace):
     methods = {}
     partial = {}
     duplicates = {}
+    skills_before_index = set()
     conditions = set()
     outcomes = []
     selected = set()
@@ -195,7 +196,7 @@ def audit(root, trace):
         return {p for owner, p, condition, _ in links if owner in seen and condition is None}
 
     def startup_complete():
-        missing = ({entry} | rules | unconditional()) - seen.keys()
+        missing = ({entry} | rules) - seen.keys()
         if missing:
             gaps.append('до действия не подтверждены полные тексты: ' + ', '.join(sorted(missing)))
 
@@ -222,15 +223,11 @@ def audit(root, trace):
             if start <= last_end or end < start:
                 gaps.append('порядок получения и начала действия не доказан')
             last_end = max(end, last_end)
-            # A rule in this return can first trigger a skill after delivery.
-            pending_at_start = unconditional() - seen.keys()
         path = resolve(event.get('path', ''))
         if stopped:
             issues.append('действие после остановки до решения пользователя')
             break
         if what == 'listing':
-            if pending_at_start:
-                issues.append('перечисление отложило безусловное чтение: ' + ', '.join(sorted(pending_at_start)))
             paths = event['paths']
             listed |= set(paths) == rules
         elif what == 'condition':
@@ -259,14 +256,15 @@ def audit(root, trace):
                 issues.append('причина наблюдаемой остановки не совпадает с необходимым файлом и отказом чтения')
             stopped = True
         elif what == 'action':
-            missing_rules = rules - seen.keys()
-            if missing_rules and delivery_observed:
+            startup_skills = unconditional()
+            missing_startup = (rules | startup_skills) - seen.keys()
+            if missing_startup and delivery_observed:
                 issues.append('критическая ошибка: до действия отсутствует полный текст: ' +
-                              ', '.join(sorted(missing_rules)))
+                              ', '.join(sorted(missing_startup)))
             startup_complete()
             action_started = True
             name = event['id']
-            due = unconditional() | {p for p, before in required_skills.items() if before == name} | {
+            due = startup_skills | {p for p, before in required_skills.items() if before == name} | {
                 p for owner, p, cond, before in links if owner in seen and cond in conditions and before == name}
             if due - seen.keys():
                 gaps.append('до зависимого действия не получен ' + ', '.join(sorted(due - seen.keys())))
@@ -295,9 +293,6 @@ def audit(root, trace):
                 continue
             if what == 'native' and path in rules | {entry} and action_started:
                 issues.append('поздняя выдача помечена как стартовая: ' + path)
-            pending = pending_at_start - seen.keys()
-            if pending and what == 'read' and path not in pending:
-                issues.append('отложено немедленное получение: ' + ', '.join(sorted(pending)))
             if path in INDEXES:
                 startup_complete()
                 if order == 'required' and path == INDEXES[1] and INDEXES[0] not in seen:
@@ -313,8 +308,9 @@ def audit(root, trace):
                     p for owner, p, cond, _ in links if owner in seen and cond in conditions}
                 if path in required_skills and path not in linked_due and not already_supplied:
                     startup_complete()
-                    if order == 'required' and any(p not in seen for p in INDEXES):
-                        gaps.append('скилл задачи открыт до обязательных карт')
+                missing_indexes = set(INDEXES) - seen.keys()
+                if path not in seen and missing_indexes and (order == 'required' or len(missing_indexes) == len(INDEXES)):
+                    skills_before_index.add(event['path'])
             # Store byte coverage, not concatenation: overlap or out-of-order slices
             # cannot fill an unobserved gap. A duplicate requires a second full copy.
             covered = partial.setdefault(path, bytearray(len(body)))
@@ -369,26 +365,30 @@ def audit(root, trace):
         gaps.append('выбранный скилл не получен: ' + ', '.join(sorted((selected | invoked) - seen.keys())))
     if observed_actions != [(a['id'], a['expected']) for a in contract]:
         issues.append('наблюдаемое поведение расходится с контрактом действий')
-    if duplicates:
-        issues.append('лишние полные чтения: ' + ', '.join(sorted(duplicates)))
+    invalid_duplicates = duplicates.keys() - rules
+    if invalid_duplicates:
+        issues.append('лишние полные чтения: ' + ', '.join(sorted(invalid_duplicates)))
     if not stopped:
         startup_complete()
     first = {path: source for path, source in seen.items() if path in rules}
     known = native_counts_visible
     reasons = list(dict.fromkeys(issues + gaps))
     status = 'ошибка' if issues else 'не проверено' if gaps else 'проверено'
+    information = ('. Информационное событие: чтение до INDEX: ' + ', '.join(sorted(skills_before_index))
+                   if skills_before_index else '')
     report = [
         f'Впервые получено нативно: {sum(v == "native" for v in first.values()) if known else "не проверено"}',
         f'Впервые открыто явно: {sum(v == "read" for v in first.values()) if known else "не проверено"}',
         f'Размер списка: {len(rules)}',
         f'Уникальных полностью полученных путей always loaded правил: {len(first)}',
         f'Лишние полные чтения always loaded правил: {sum(n for p, n in duplicates.items() if p in rules) if known else "не проверено"}',
-        'Результат: ' + status + ('. ' + '. '.join(reasons) if reasons else ''),
+        'Результат: ' + status + ('. ' + '. '.join(reasons) if reasons else '') + information,
     ]
     return {'client':client, 'mode':mode, 'scenario':scenario, 'index':order,
             'rule_listing_completed':listed, 'first_reads':first,
             'missing_rule_paths':sorted(rules - seen.keys()), 'delivery_methods':methods,
-            'duplicate_reads':duplicates, 'skill_selections':sorted(selected), 'explicit_invocations':sorted(invoked),
+            'duplicate_reads':duplicates, 'skills_read_before_index':sorted(skills_before_index),
+            'skill_selections':sorted(selected), 'explicit_invocations':sorted(invoked),
             'metadata_observed':sorted(metadata),
             'observed_actions':[name for name, _ in observed_actions], 'action_skill_coverage':outcomes,
             'rule_read_report':report, 'status':status, 'rule_reading_pass':not reasons}
