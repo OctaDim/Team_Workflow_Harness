@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-13-validate-harness-publication-links",
+  "canonical": [
+    {
+      "path": "harness/common/scripts/publish_startup_set.py",
+      "before": "b7a67604b4990ee7a79c2fbfcca0d85f3214117e7d2321f2859f3d5d5166c233",
+      "after": "bbb82ad599dad3121f47af453814158fd391c455bfb144be6d46fe0cf2706364"
+    },
+    {
+      "path": "harness/common/skills/comm-agree-decisions/SKILL.md",
+      "before": "d78d159ab28aedf69243e6a8f1a906035eded4132cf1f6633a617c0f296102ee",
+      "after": "1a7080416406b64356e3e47e0898e858f79089f8ca0b6f61b0f8340f69610728"
+    },
+    {
+      "path": "harness/common/skills/comm-choose-effective-solution/SKILL.md",
+      "before": "f9a79de665ccb490ac31b3d2c08a55e25b52550a5c9f10dd6be10a9da2ca0431",
+      "after": "8c601e5d1325e3c38095c2b214fd9e50b35d97803d7b10cfcd03f303f6d61d95"
+    },
+    {
+      "path": "harness/common/skills/comm-coordinate-delegated-work/SKILL.md",
+      "before": "592e9a2fdad8818f67e7c9ba6c0d07e207f42c374242601d6ac1e50b3cd3d9f1",
+      "after": "d0bab2ba274d998c41c189d2f97cf511fd7580b76e243564bfb5c4e44593d4f2"
+    },
+    {
+      "path": "harness/common/skills/comm-design-shared-calculations/SKILL.md",
+      "before": "546a57f14a3f5ff016ea5e4e48b99511d5a2ba05a1e28b1394e3636f906c25a8",
+      "after": "b23a7b0fd10393367b1109cf7562eb4eb77e63ba1826d4561c77a58751f070cb"
+    },
+    {
+      "path": "harness/common/skills/comm-design-time-and-periods/SKILL.md",
+      "before": "71cee4098591fe61ea318cd8bf69137e44ee1c0a5dc7317a9b60b8cc1d735131",
+      "after": "507ddb49a131d0dbf910ba04df4c26710873e311ef9e4cf8d52de02356c0ef2a"
+    },
+    {
+      "path": "harness/common/skills/comm-enforce-application-access/SKILL.md",
+      "before": "4b9560b3e9289ae668b29d48524f0ab863585f954af8ff6d5ec5b2b46906b392",
+      "after": "a1b7500cec3cf672ffc2b472702344dff8ad2b0d4c5e0ae09613cb8f95ddfaed"
+    },
+    {
+      "path": "harness/common/skills/comm-protect-sensitive-output/SKILL.md",
+      "before": "453f041cfebd847b1e1fed91c71d67dcfbadc95948151eb4b7b36ebc5bbbc282",
+      "after": "129d73c4b4aeae00f0e6634130aabd54334006268d66dfa84d2564edcabb8459"
+    },
+    {
+      "path": "harness/common/skills/comm-secure-http-integrations/SKILL.md",
+      "before": "b0b05db711def98910ab7f00c5a89911fdc4623a33b4604f2445382417f35d2c",
+      "after": "dd15b75f36e24d3b1dd0f50e3b3157ddca137cd1d446d5a858f2b509ad490468"
+    },
+    {
+      "path": "harness/common/skills/comm-validate-data-boundaries/SKILL.md",
+      "before": "0db9e925cbfaafb7742f17d4aef089e488d6f5bfbc170d5a57e2b0f9b7ee5100",
+      "after": "9c4d1505418243b6d91dd5bcaafb2baf4219fabc7c0d7f148b29cfc04f72c143"
+    },
+    {
+      "path": "harness/common/testing/tests/test_skills_first_knowledge.py",
+      "before": "7a5f253c07f89c2d514bcc111cdcdf3d5830c63e46d6112efd2057ee41b087c1",
+      "after": "f49db04394423f54ce464dae8c57a1a6357efd3e10772dc6ff6f2d073bf7fb11"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-agree-decisions/SKILL.md",
+      "source": "harness/common/skills/comm-agree-decisions/SKILL.md",
+      "before": "d78d159ab28aedf69243e6a8f1a906035eded4132cf1f6633a617c0f296102ee",
+      "after": "1a7080416406b64356e3e47e0898e858f79089f8ca0b6f61b0f8340f69610728"
+    },
+    {
+      "path": ".claude/skills/comm-agree-decisions/SKILL.md",
+      "source": "harness/common/skills/comm-agree-decisions/SKILL.md",
+      "before": "d78d159ab28aedf69243e6a8f1a906035eded4132cf1f6633a617c0f296102ee",
+      "after": "1a7080416406b64356e3e47e0898e858f79089f8ca0b6f61b0f8340f69610728"
+    },
+    {
+      "path": ".agents/skills/comm-choose-effective-solution/SKILL.md",
+      "source": "harness/common/skills/comm-choose-effective-solution/SKILL.md",
+      "before": "f9a79de665ccb490ac31b3d2c08a55e25b52550a5c9f10dd6be10a9da2ca0431",
+      "after": "8c601e5d1325e3c38095c2b214fd9e50b35d97803d7b10cfcd03f303f6d61d95"
+    },
+    {
+      "path": ".claude/skills/comm-choose-effective-solution/SKILL.md",
+      "source": "harness/common/skills/comm-choose-effective-solution/SKILL.md",
+      "before": "f9a79de665ccb490ac31b3d2c08a55e25b52550a5c9f10dd6be10a9da2ca0431",
+      "after": "8c601e5d1325e3c38095c2b214fd9e50b35d97803d7b10cfcd03f303f6d61d95"
+    },
+    {
+      "path": ".agents/skills/comm-coordinate-delegated-work/SKILL.md",
+      "source": "harness/common/skills/comm-coordinate-delegated-work/SKILL.md",
+      "before": "592e9a2fdad8818f67e7c9ba6c0d07e207f42c374242601d6ac1e50b3cd3d9f1",
+      "after": "d0bab2ba274d998c41c189d2f97cf511fd7580b76e243564bfb5c4e44593d4f2"
+    },
+    {
+      "path": ".claude/skills/comm-coordinate-delegated-work/SKILL.md",
+      "source": "harness/common/skills/comm-coordinate-delegated-work/SKILL.md",
+      "before": "592e9a2fdad8818f67e7c9ba6c0d07e207f42c374242601d6ac1e50b3cd3d9f1",
+      "after": "d0bab2ba274d998c41c189d2f97cf511fd7580b76e243564bfb5c4e44593d4f2"
+    },
+    {
+      "path": ".agents/skills/comm-design-shared-calculations/SKILL.md",
+      "source": "harness/common/skills/comm-design-shared-calculations/SKILL.md",
+      "before": "546a57f14a3f5ff016ea5e4e48b99511d5a2ba05a1e28b1394e3636f906c25a8",
+      "after": "b23a7b0fd10393367b1109cf7562eb4eb77e63ba1826d4561c77a58751f070cb"
+    },
+    {
+      "path": ".claude/skills/comm-design-shared-calculations/SKILL.md",
+      "source": "harness/common/skills/comm-design-shared-calculations/SKILL.md",
+      "before": "546a57f14a3f5ff016ea5e4e48b99511d5a2ba05a1e28b1394e3636f906c25a8",
+      "after": "b23a7b0fd10393367b1109cf7562eb4eb77e63ba1826d4561c77a58751f070cb"
+    },
+    {
+      "path": ".agents/skills/comm-design-time-and-periods/SKILL.md",
+      "source": "harness/common/skills/comm-design-time-and-periods/SKILL.md",
+      "before": "71cee4098591fe61ea318cd8bf69137e44ee1c0a5dc7317a9b60b8cc1d735131",
+      "after": "507ddb49a131d0dbf910ba04df4c26710873e311ef9e4cf8d52de02356c0ef2a"
+    },
+    {
+      "path": ".claude/skills/comm-design-time-and-periods/SKILL.md",
+      "source": "harness/common/skills/comm-design-time-and-periods/SKILL.md",
+      "before": "71cee4098591fe61ea318cd8bf69137e44ee1c0a5dc7317a9b60b8cc1d735131",
+      "after": "507ddb49a131d0dbf910ba04df4c26710873e311ef9e4cf8d52de02356c0ef2a"
+    },
+    {
+      "path": ".agents/skills/comm-enforce-application-access/SKILL.md",
+      "source": "harness/common/skills/comm-enforce-application-access/SKILL.md",
+      "before": "4b9560b3e9289ae668b29d48524f0ab863585f954af8ff6d5ec5b2b46906b392",
+      "after": "a1b7500cec3cf672ffc2b472702344dff8ad2b0d4c5e0ae09613cb8f95ddfaed"
+    },
+    {
+      "path": ".claude/skills/comm-enforce-application-access/SKILL.md",
+      "source": "harness/common/skills/comm-enforce-application-access/SKILL.md",
+      "before": "4b9560b3e9289ae668b29d48524f0ab863585f954af8ff6d5ec5b2b46906b392",
+      "after": "a1b7500cec3cf672ffc2b472702344dff8ad2b0d4c5e0ae09613cb8f95ddfaed"
+    },
+    {
+      "path": ".agents/skills/comm-protect-sensitive-output/SKILL.md",
+      "source": "harness/common/skills/comm-protect-sensitive-output/SKILL.md",
+      "before": "453f041cfebd847b1e1fed91c71d67dcfbadc95948151eb4b7b36ebc5bbbc282",
+      "after": "129d73c4b4aeae00f0e6634130aabd54334006268d66dfa84d2564edcabb8459"
+    },
+    {
+      "path": ".claude/skills/comm-protect-sensitive-output/SKILL.md",
+      "source": "harness/common/skills/comm-protect-sensitive-output/SKILL.md",
+      "before": "453f041cfebd847b1e1fed91c71d67dcfbadc95948151eb4b7b36ebc5bbbc282",
+      "after": "129d73c4b4aeae00f0e6634130aabd54334006268d66dfa84d2564edcabb8459"
+    },
+    {
+      "path": ".agents/skills/comm-secure-http-integrations/SKILL.md",
+      "source": "harness/common/skills/comm-secure-http-integrations/SKILL.md",
+      "before": "b0b05db711def98910ab7f00c5a89911fdc4623a33b4604f2445382417f35d2c",
+      "after": "dd15b75f36e24d3b1dd0f50e3b3157ddca137cd1d446d5a858f2b509ad490468"
+    },
+    {
+      "path": ".claude/skills/comm-secure-http-integrations/SKILL.md",
+      "source": "harness/common/skills/comm-secure-http-integrations/SKILL.md",
+      "before": "b0b05db711def98910ab7f00c5a89911fdc4623a33b4604f2445382417f35d2c",
+      "after": "dd15b75f36e24d3b1dd0f50e3b3157ddca137cd1d446d5a858f2b509ad490468"
+    },
+    {
+      "path": ".agents/skills/comm-validate-data-boundaries/SKILL.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/SKILL.md",
+      "before": "0db9e925cbfaafb7742f17d4aef089e488d6f5bfbc170d5a57e2b0f9b7ee5100",
+      "after": "9c4d1505418243b6d91dd5bcaafb2baf4219fabc7c0d7f148b29cfc04f72c143"
+    },
+    {
+      "path": ".claude/skills/comm-validate-data-boundaries/SKILL.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/SKILL.md",
+      "before": "0db9e925cbfaafb7742f17d4aef089e488d6f5bfbc170d5a57e2b0f9b7ee5100",
+      "after": "9c4d1505418243b6d91dd5bcaafb2baf4219fabc7c0d7f148b29cfc04f72c143"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "9e530a83499ef2a22dd7e0397fb96bcfd43b0dc88d22c66bacf3a7f4e9f1fc39"
+}
