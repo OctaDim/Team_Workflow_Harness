@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-13-group-12-input-data",
+  "canonical": [
+    {
+      "path": "harness/common/rules/comm-validate-data-boundaries.md",
+      "before": null,
+      "after": "3ce10e173bf92cb50ff5bcb6cd87ac57a0e63fd68312782e63a8699a4ea40d84"
+    },
+    {
+      "path": "harness/common/skills/comm-validate-data-boundaries/SKILL.md",
+      "before": null,
+      "after": "0db9e925cbfaafb7742f17d4aef089e488d6f5bfbc170d5a57e2b0f9b7ee5100"
+    },
+    {
+      "path": "harness/common/skills/comm-validate-data-boundaries/references/full-import.md",
+      "before": null,
+      "after": "dbe8a41fc84524ed65da8287652eaac16e37269e40c55e8a5a338fe61f4a8742"
+    },
+    {
+      "path": "harness/common/skills/comm-validate-data-boundaries/references/extracted-values.md",
+      "before": null,
+      "after": "011d9e572cee98d61086e7b2f846994dfdeecafd9168e07d38eb83a582483f60"
+    },
+    {
+      "path": "harness/common/skills/comm-validate-data-boundaries/references/comparable-runs.md",
+      "before": null,
+      "after": "324a57015c1f8958c95d36df395ca25390e6ddddad0d1b53f6b850fbe906c5e7"
+    },
+    {
+      "path": "harness/common/skills/comm-validate-data-boundaries/README.human.md",
+      "before": null,
+      "after": "445ca4422c3902b76e04c18886e9589dc4dfddc894acc46554a5b35ce188bd3c"
+    },
+    {
+      "path": "harness/common/skills/comm-validate-data-boundaries/references/README.human.md",
+      "before": null,
+      "after": "40c268bf82dbdcd2fa20c479d141780b506b9f23eaaaeb9c9d8db8db21713e50"
+    }
+  ],
+  "working": [
+    {
+      "path": ".claude/rules/comm-validate-data-boundaries.md",
+      "source": "harness/common/rules/comm-validate-data-boundaries.md",
+      "before": null,
+      "after": "3ce10e173bf92cb50ff5bcb6cd87ac57a0e63fd68312782e63a8699a4ea40d84"
+    },
+    {
+      "path": ".agents/skills/comm-validate-data-boundaries/SKILL.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/SKILL.md",
+      "before": null,
+      "after": "0db9e925cbfaafb7742f17d4aef089e488d6f5bfbc170d5a57e2b0f9b7ee5100"
+    },
+    {
+      "path": ".claude/skills/comm-validate-data-boundaries/SKILL.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/SKILL.md",
+      "before": null,
+      "after": "0db9e925cbfaafb7742f17d4aef089e488d6f5bfbc170d5a57e2b0f9b7ee5100"
+    },
+    {
+      "path": ".agents/skills/comm-validate-data-boundaries/references/full-import.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/references/full-import.md",
+      "before": null,
+      "after": "dbe8a41fc84524ed65da8287652eaac16e37269e40c55e8a5a338fe61f4a8742"
+    },
+    {
+      "path": ".claude/skills/comm-validate-data-boundaries/references/full-import.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/references/full-import.md",
+      "before": null,
+      "after": "dbe8a41fc84524ed65da8287652eaac16e37269e40c55e8a5a338fe61f4a8742"
+    },
+    {
+      "path": ".agents/skills/comm-validate-data-boundaries/references/extracted-values.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/references/extracted-values.md",
+      "before": null,
+      "after": "011d9e572cee98d61086e7b2f846994dfdeecafd9168e07d38eb83a582483f60"
+    },
+    {
+      "path": ".claude/skills/comm-validate-data-boundaries/references/extracted-values.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/references/extracted-values.md",
+      "before": null,
+      "after": "011d9e572cee98d61086e7b2f846994dfdeecafd9168e07d38eb83a582483f60"
+    },
+    {
+      "path": ".agents/skills/comm-validate-data-boundaries/references/comparable-runs.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/references/comparable-runs.md",
+      "before": null,
+      "after": "324a57015c1f8958c95d36df395ca25390e6ddddad0d1b53f6b850fbe906c5e7"
+    },
+    {
+      "path": ".claude/skills/comm-validate-data-boundaries/references/comparable-runs.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/references/comparable-runs.md",
+      "before": null,
+      "after": "324a57015c1f8958c95d36df395ca25390e6ddddad0d1b53f6b850fbe906c5e7"
+    },
+    {
+      "path": ".agents/skills/comm-validate-data-boundaries/README.human.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/README.human.md",
+      "before": null,
+      "after": "445ca4422c3902b76e04c18886e9589dc4dfddc894acc46554a5b35ce188bd3c"
+    },
+    {
+      "path": ".claude/skills/comm-validate-data-boundaries/README.human.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/README.human.md",
+      "before": null,
+      "after": "445ca4422c3902b76e04c18886e9589dc4dfddc894acc46554a5b35ce188bd3c"
+    },
+    {
+      "path": ".agents/skills/comm-validate-data-boundaries/references/README.human.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/references/README.human.md",
+      "before": null,
+      "after": "40c268bf82dbdcd2fa20c479d141780b506b9f23eaaaeb9c9d8db8db21713e50"
+    },
+    {
+      "path": ".claude/skills/comm-validate-data-boundaries/references/README.human.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/references/README.human.md",
+      "before": null,
+      "after": "40c268bf82dbdcd2fa20c479d141780b506b9f23eaaaeb9c9d8db8db21713e50"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "6239ba2a68a94b676987f6ef7122c24961eaa18faf73cdb64c6b6e128c9a5e62"
+}
