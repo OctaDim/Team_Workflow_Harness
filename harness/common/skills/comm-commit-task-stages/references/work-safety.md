@@ -16,6 +16,12 @@ For a protected-entrypoint migration, commit only the explicitly owned stage and
 
 ## Verify commit file completeness
 
+Inventory task paths with `git status --porcelain=v1 -z --untracked-files=all -- <task-paths>`. Reconcile staged, unstaged and untracked task paths with
+the explicit commit set. Include authorized `README.human.md` paths in this
+inventory and keep their bodies out of agent context. Programmatic checks
+may report paths, errors and results. Record the reason for each task path
+left outside the commit.
+
 For every commit, record the full parent SHA, explicit paths and future tree
 ID or file modes and blob IDs. Before agreeing paths or running `git add`,
 overlay their exact additions, replacements and deletions onto the parent.

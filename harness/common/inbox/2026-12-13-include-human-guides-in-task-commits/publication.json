@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-13-include-human-guides-in-task-commits",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-commit-task-stages/references/work-safety.md",
+      "before": "581c300a1c28c8d824d1d33602ebed67e2f5dbca40acc9577a8ba0a102b93dc4",
+      "after": "3b30d4d6d47d242c57ce70d0fc729d12421c17b34bcaf36ed507b6e62f7d0542"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-commit-task-stages/references/work-safety.md",
+      "source": "harness/common/skills/comm-commit-task-stages/references/work-safety.md",
+      "before": "581c300a1c28c8d824d1d33602ebed67e2f5dbca40acc9577a8ba0a102b93dc4",
+      "after": "3b30d4d6d47d242c57ce70d0fc729d12421c17b34bcaf36ed507b6e62f7d0542"
+    },
+    {
+      "path": ".claude/skills/comm-commit-task-stages/references/work-safety.md",
+      "source": "harness/common/skills/comm-commit-task-stages/references/work-safety.md",
+      "before": "581c300a1c28c8d824d1d33602ebed67e2f5dbca40acc9577a8ba0a102b93dc4",
+      "after": "3b30d4d6d47d242c57ce70d0fc729d12421c17b34bcaf36ed507b6e62f7d0542"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "38a4f4d7d636601b70e6c2b700f260fdd9d24117ec57a6d8dfab1c6215c44e2a"
+}

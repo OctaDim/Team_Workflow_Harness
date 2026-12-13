@@ -65,3 +65,14 @@ Result: Кандидат подготовлен и проверен. Codex — �
 Reason: Проверки кандидата завершены. Публикация выполняется отдельным этапом.
 
 Updated: 2026-12-13T03:48+03:00 (Europe/Minsk)
+
+
+## Execution
+
+Status: completed
+
+Result: Канонический ресурс и две рабочие копии опубликованы и совпадают. Свежие проверки Codex прошли в обоих режимах. Claude Code и итоговый статус — непроверенные. [Свидетельство публикации](../../testing/evidence/2026-12-13-task-commit-human-guides-publication.md)
+
+Reason: Условия разрешённой публикации выполнены. [publication-approval.json](publication-approval.json)
+
+Updated: 2026-12-13T03:50+03:00 (Europe/Minsk)
