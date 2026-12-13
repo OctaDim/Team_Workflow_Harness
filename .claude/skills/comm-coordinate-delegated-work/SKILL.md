@@ -13,4 +13,4 @@ description: Use when briefing or accepting subagents, scheduling work that depe
 
 Для каждой зависимой задачи определи нужные результаты. Начинай после их приёмки, когда это допускает текущий этап. Пока нужные результаты проверяются, выполняй разрешённую независимую работу. Если её нет, жди. Число помощников и порядок запуска определяет маршрут и его плагины.
 
-Перед параллельной записью или приёмкой связанных правок прочитай файл [shared-changes.md](references/shared-changes.md). Перед проверкой постановки, приёмки или ожидания прочитай файл [delegation-checks.md](references/delegation-checks.md).
+Перед параллельной записью или приёмкой связанных правок прочитай файл `harness/common/skills/comm-coordinate-delegated-work/references/shared-changes.md`. Перед проверкой постановки, приёмки или ожидания прочитай файл `harness/common/skills/comm-coordinate-delegated-work/references/delegation-checks.md`.

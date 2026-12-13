@@ -15,4 +15,4 @@ description: Use when defining units, precision and rounding, one calculation ac
 
 Для корректировки объекта зафиксируй группировку строк, условия и этап. Применяй её один раз к каждому подходящему объекту.
 
-Перед проверкой расчёта прочитай файл [verification.md](references/verification.md).
+Перед проверкой расчёта прочитай файл `harness/common/skills/comm-design-shared-calculations/references/verification.md`.

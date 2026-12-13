@@ -7,7 +7,7 @@ description: Use when choosing architecture, stack, infrastructure, a dependency
 
 Inputs: outcome, constraints, baseline, evidence and prior decisions.
 
-До сравнения архитектуры, стека, инфраструктуры и существенных решений прочитай файл [project-decisions.md](references/project-decisions.md).
+До сравнения архитектуры, стека, инфраструктуры и существенных решений прочитай файл `harness/common/skills/comm-choose-effective-solution/references/project-decisions.md`.
 
 1. Inspect applicable code, knowledge and capabilities. Research current alternatives. Prefer existing project mechanisms, standard/platform features and installed dependencies when suitable.
 2. Identify a demonstrated gap or bottleneck. Propose installation, changes or new code for a justified improvement or unmet need.

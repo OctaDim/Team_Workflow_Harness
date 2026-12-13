@@ -87,3 +87,13 @@ Result: Исправлены 16 ссылок. Оба исходных истор
 Reason: Нативные сценарии Claude Code пропущены. Для публикации требуется отдельное решение по этому пробелу и манифесту SHA-256 `525a7b2879efc4cc8b8814a28d787d38ab8dad5988d53de1f3c1d061981f28aa`.
 
 Updated: 2026-12-13T16:05+03:00 (Europe/Minsk)
+
+## Публикация — 2026-12-13
+
+Status: completed
+
+Result: Комплект SHA-256 `525a7b2879efc4cc8b8814a28d787d38ab8dad5988d53de1f3c1d061981f28aa` опубликован. Сверены 29 файлов и 14 правил. Полный pytest — 223 из 223. Свежий старт Codex прошёл в обеих схемах. Claude Code и итоговая проверка — непроверенные. [2026-12-13-validate-harness-publication-links-publication.md](../../testing/evidence/2026-12-13-validate-harness-publication-links-publication.md).
+
+Reason: Пользователь подтвердил публикацию проверенной редакции с пропуском Claude Code.
+
+Updated: 2026-12-13T16:13+03:00 (Europe/Minsk)
