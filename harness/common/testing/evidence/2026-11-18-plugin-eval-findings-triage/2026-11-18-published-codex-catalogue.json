@@ -1,0 +1,49 @@
+{
+  "exit": 0,
+  "command": [
+    "bwrap",
+    "--die-with-parent",
+    "--unshare-pid",
+    "--ro-bind",
+    "/",
+    "/",
+    "--dev-bind",
+    "/dev",
+    "/dev",
+    "--proc",
+    "/proc",
+    "--tmpfs",
+    "/home/octadim",
+    "--tmpfs",
+    "/tmp",
+    "--ro-bind",
+    "/home/octadim/MyProjects/Team_Workflow_Harness",
+    "/home/octadim/MyProjects/Team_Workflow_Harness",
+    "--bind",
+    "/tmp/harness-inbox-triage.50wlA8Ez/publication/catalogue-runtime-published",
+    "/home/octadim/.codex",
+    "--ro-bind",
+    "/home/octadim/.codex/packages",
+    "/home/octadim/.codex/packages",
+    "--chdir",
+    "/home/octadim/MyProjects/Team_Workflow_Harness",
+    "--",
+    "/home/octadim/.codex/packages/standalone/current/bin/codex",
+    "app-server",
+    "--listen",
+    "stdio://"
+  ],
+  "matched": [
+    {
+      "name": "comm-validate-harness-instructions",
+      "description": "Use when checking an existing harness instruction or candidate, interpreting findings, or establishing its verification status without publication.",
+      "path": "/home/octadim/MyProjects/Team_Workflow_Harness/.agents/skills/comm-validate-harness-instructions/SKILL.md",
+      "scope": "repo",
+      "enabled": true,
+      "pluginId": null
+    }
+  ],
+  "pass_listing": true,
+  "errors": [],
+  "stderr": "2026-11-18T11:32:32.874999Z ERROR codex_app_server: Project-local config, hooks, and exec policies are disabled in the following folders until the project is trusted, but skills still load.\n    1. /home/octadim/MyProjects/Team_Workflow_Harness/.codex\n       To load project-local config, hooks, and exec policies, add /home/octadim/MyProjects/Team_Workflow_Harness as a trusted project in /home/octadim/.codex/config.toml.\n\n"
+}
