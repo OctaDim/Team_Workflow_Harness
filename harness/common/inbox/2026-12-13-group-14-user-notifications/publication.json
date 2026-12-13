@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-13-group-14-user-notifications",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-design-user-notifications/SKILL.md",
+      "before": null,
+      "after": "f439bb5480b221f871db7d69d79b70ae0fc349c30c25d0c9d8e46b1d41072c70"
+    },
+    {
+      "path": "harness/common/skills/comm-design-user-notifications/README.human.md",
+      "before": null,
+      "after": "aa9078654e639ed3a259fada3a30ab49613b7b351487fd9066cb8fffccc5b214"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-design-user-notifications/SKILL.md",
+      "source": "harness/common/skills/comm-design-user-notifications/SKILL.md",
+      "before": null,
+      "after": "f439bb5480b221f871db7d69d79b70ae0fc349c30c25d0c9d8e46b1d41072c70"
+    },
+    {
+      "path": ".claude/skills/comm-design-user-notifications/SKILL.md",
+      "source": "harness/common/skills/comm-design-user-notifications/SKILL.md",
+      "before": null,
+      "after": "f439bb5480b221f871db7d69d79b70ae0fc349c30c25d0c9d8e46b1d41072c70"
+    },
+    {
+      "path": ".agents/skills/comm-design-user-notifications/README.human.md",
+      "source": "harness/common/skills/comm-design-user-notifications/README.human.md",
+      "before": null,
+      "after": "aa9078654e639ed3a259fada3a30ab49613b7b351487fd9066cb8fffccc5b214"
+    },
+    {
+      "path": ".claude/skills/comm-design-user-notifications/README.human.md",
+      "source": "harness/common/skills/comm-design-user-notifications/README.human.md",
+      "before": null,
+      "after": "aa9078654e639ed3a259fada3a30ab49613b7b351487fd9066cb8fffccc5b214"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "518ba02ff6e8176327416c59f8f1c3370219bf89f2874e8fe400fdb067899fcb"
+}
