@@ -67,3 +67,25 @@ Result: not executed
 Reason: Пользователь разрешил создание заявки. Следующий этап ожидает разрешения на выполнение.
 
 Updated: 2026-12-13T04:03+03:00 (Europe/Minsk)
+
+
+## Execution
+
+Status: in progress
+
+Result: Сверены действующие владельцы и исходные сценарии Codex. Подготовлен один контекстный скилл проверки клиентского выпуска. [coverage.md](coverage.md) · [candidate-manifest.json](candidate-manifest.json)
+
+Reason: Пользователь поручил выполнить активную заявку № 1.
+
+Updated: 2026-12-13T04:10+03:00 (Europe/Minsk)
+
+
+## Execution
+
+Status: in progress
+
+Result: Кандидат прошёл 12 сценариев Codex, 13 практических проб и 116 целевых тестов. Claude Code и итоговый статус — непроверенные. [2026-12-13-validation.md](2026-12-13-validation.md) · [candidate-manifest.json](candidate-manifest.json)
+
+Reason: Исполнение и проверки завершены, продолжается разрешённый этап публикации.
+
+Updated: 2026-12-13T04:13+03:00 (Europe/Minsk)
