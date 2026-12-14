@@ -7,6 +7,9 @@ description: Use when assessing release status reports, verifying a live release
 
 Inputs: authorized scope, environment, exact release artifact and trigger.
 
+Перед согласованием production-миграции прочитай файл
+`harness/common/skills/comm-verify-database-migrations/SKILL.md`.
+
 1. Before triggering a rollout, require an explicit deploy instruction. Perform
    only authorized read-only preflight. Show environment, exact SHA or immutable
    artifact ID, included changes, trigger, prerequisites and material risks.

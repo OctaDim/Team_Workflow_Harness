@@ -120,3 +120,13 @@ Result: Codex прошёл 13 критериев и проверки перех�
 Reason: Для публикации с пропуском Claude Code нужно подтвердить манифест SHA-256 `7551199c98ab43b2faea59edbbb6ffbe0763a963fe102878e3da1aa5d547f460`.
 
 Updated: 2026-12-14T05:09+03:00 (Europe/Minsk)
+
+## Публикация — 2026-12-14
+
+Status: completed
+
+Result: Инструкции по миграциям и резервным копиям опубликованы по манифесту SHA-256 `7551199c98ab43b2faea59edbbb6ffbe0763a963fe102878e3da1aa5d547f460`. Сверены 39 файлов и 14 правил, полный pytest — 223 из 223. Свежий Codex прошёл в обеих схемах. Claude Code и итоговый статус — непроверенные. [2026-12-14-group-7-database-migration-safety-publication.md](../../testing/evidence/2026-12-14-group-7-database-migration-safety-publication.md)
+
+Reason: Пользователь подтвердил публикацию точной версии с пропуском Claude Code.
+
+Updated: 2026-12-14T07:10+03:00 (Europe/Minsk)

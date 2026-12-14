@@ -12,4 +12,7 @@ Inputs: task, repository/branch, agreed dependencies and authorized update.
 3. On conflicts or semantic overlap read `harness/common/skills/comm-update-git-branch/references/conflicts.md`. Stop dependent edits if intent or authority is unclear.
 4. Recheck the target; verify combined behavior on the result via comm-test-project-behavior, comm-assess-project-tests and comm-run-project-checks for apps, or comm-validate-harness-instructions for harness.
 
+Если обновлённая ветка содержит миграции БД, перед их проверкой прочитай файл
+`harness/common/skills/comm-verify-database-migrations/SKILL.md`.
+
 Report `old=<SHA or unknown>`, `target=<SHA or unknown>`, `result=<SHA or not created>`, preserved work, checks and gaps. Authorizations for remote actions, PR, local mutation during PR and protected harness remain separate.
