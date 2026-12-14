@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-14-group-6-rollout-and-recovery",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-agree-application-settings/SKILL.md",
+      "before": "98524f35f75a6f9fbf97e12137f946d86b51ce51583c25c3358e9c0b768193e6",
+      "after": "3562c886cb4fb19e76340996328489d90cee6fe737ee7d25c6e3d818c60e1e4d"
+    },
+    {
+      "path": "harness/common/skills/comm-agree-application-settings/references/README.human.md",
+      "before": null,
+      "after": "8ebdbf9ee8dd926906e9e6f60a82b9b4bca546995491e51ba9d3f5788790217c"
+    },
+    {
+      "path": "harness/common/skills/comm-agree-application-settings/references/settings-changes.md",
+      "before": null,
+      "after": "8271f5ba588abbaec0b6a8489412543deb4ba9965ad0f3e3d92db34bd3887279"
+    },
+    {
+      "path": "harness/common/skills/comm-agree-application-settings/references/settings-sources.md",
+      "before": null,
+      "after": "7bb177e59f757c8c20004082f3e24109fa08e7a31a94fbe43c32c25e5cee6eab"
+    },
+    {
+      "path": "harness/common/skills/comm-agree-github-actions-workflow/references/proposal.md",
+      "before": "bad9334184ef62c3ac47bb7daed20c6ae3eb43d3560a8047dd5438b5a260eb2b",
+      "after": "3bb497704c62b55f2b9944aa3fb17fa10fab126888b7d8e3e4ee148ea6f92da2"
+    },
+    {
+      "path": "harness/common/skills/comm-confirm-database-design/SKILL.md",
+      "before": "413c4fec9f524baf5c841a3e6d11b8471b1e9c253612cee26b0c10008053776c",
+      "after": "2bcb1736e30618f63e0a5c0ebf6eded132a542663c1f42cb978e08ed2f0f81b5"
+    },
+    {
+      "path": "harness/common/skills/comm-confirm-database-design/references/choices.md",
+      "before": "6f8b87769a6c27fd89683fed18d404d8dbbeef4a970557dcd9ac96395e4097c4",
+      "after": "9d44c8e99d5030b5dc38ad9b5f4a2ef01a70377bfd802159fdb0f4f137ea7f98"
+    },
+    {
+      "path": "harness/common/skills/comm-design-independent-services/SKILL.md",
+      "before": "6cce9b8fffb65b07f6550a976e169dc89691258de89858058f90def324931a68",
+      "after": "8061ad25bf5208690eb3727ccffb465c23bc6a21c7b90a3df200430c9f1e20b5"
+    },
+    {
+      "path": "harness/common/skills/comm-manage-production-rollout/SKILL.md",
+      "before": "55c38755f0e3d80096579e968289fd0f13ad2a0ac007b0d51c64ea59a6733d0e",
+      "after": "2c05983a3fc1f13a743bce9d3cdf62d8fcd9f20d9cfa58a4b59d6ae82c9d5f1f"
+    },
+    {
+      "path": "harness/common/skills/comm-manage-production-rollout/references/artifact-contents.md",
+      "before": null,
+      "after": "bdd4d742e0e1c712e048fae701576feb3ab63ef71a7648daa476bc94c6308682"
+    },
+    {
+      "path": "harness/common/skills/comm-restore-application-data/SKILL.md",
+      "before": "600727e29db29c4daf36b9ab88aabd81b082a3cbbbeaaefd585a9e39dcbaecf6",
+      "after": "a18883bc1b388d381b95b16e2fb422592a9a19c26f1c61354d075910a2acc367"
+    },
+    {
+      "path": "harness/common/skills/comm-restore-application-data/references/README.human.md",
+      "before": null,
+      "after": "312ef09c6db6fa50e551f9165993ae3c2ee26beb63960fb4f7e34671b6238e70"
+    },
+    {
+      "path": "harness/common/skills/comm-restore-application-data/references/restore-checks.md",
+      "before": null,
+      "after": "250e7670fec609e09d46cfb649d05c74def1196eda8da3c2575ed04096a26c1f"
+    },
+    {
+      "path": "harness/common/skills/comm-restore-application-data/references/selective-recovery.md",
+      "before": null,
+      "after": "fcb7bae828b33f1d29e1629d477ac023c6d325e260eeff83a4262244ede97aed"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-agree-application-settings/SKILL.md",
+      "source": "harness/common/skills/comm-agree-application-settings/SKILL.md",
+      "before": "98524f35f75a6f9fbf97e12137f946d86b51ce51583c25c3358e9c0b768193e6",
+      "after": "3562c886cb4fb19e76340996328489d90cee6fe737ee7d25c6e3d818c60e1e4d"
+    },
+    {
+      "path": ".claude/skills/comm-agree-application-settings/SKILL.md",
+      "source": "harness/common/skills/comm-agree-application-settings/SKILL.md",
+      "before": "98524f35f75a6f9fbf97e12137f946d86b51ce51583c25c3358e9c0b768193e6",
+      "after": "3562c886cb4fb19e76340996328489d90cee6fe737ee7d25c6e3d818c60e1e4d"
+    },
+    {
+      "path": ".agents/skills/comm-agree-application-settings/references/README.human.md",
+      "source": "harness/common/skills/comm-agree-application-settings/references/README.human.md",
+      "before": null,
+      "after": "8ebdbf9ee8dd926906e9e6f60a82b9b4bca546995491e51ba9d3f5788790217c"
+    },
+    {
+      "path": ".claude/skills/comm-agree-application-settings/references/README.human.md",
+      "source": "harness/common/skills/comm-agree-application-settings/references/README.human.md",
+      "before": null,
+      "after": "8ebdbf9ee8dd926906e9e6f60a82b9b4bca546995491e51ba9d3f5788790217c"
+    },
+    {
+      "path": ".agents/skills/comm-agree-application-settings/references/settings-changes.md",
+      "source": "harness/common/skills/comm-agree-application-settings/references/settings-changes.md",
+      "before": null,
+      "after": "8271f5ba588abbaec0b6a8489412543deb4ba9965ad0f3e3d92db34bd3887279"
+    },
+    {
+      "path": ".claude/skills/comm-agree-application-settings/references/settings-changes.md",
+      "source": "harness/common/skills/comm-agree-application-settings/references/settings-changes.md",
+      "before": null,
+      "after": "8271f5ba588abbaec0b6a8489412543deb4ba9965ad0f3e3d92db34bd3887279"
+    },
+    {
+      "path": ".agents/skills/comm-agree-application-settings/references/settings-sources.md",
+      "source": "harness/common/skills/comm-agree-application-settings/references/settings-sources.md",
+      "before": null,
+      "after": "7bb177e59f757c8c20004082f3e24109fa08e7a31a94fbe43c32c25e5cee6eab"
+    },
+    {
+      "path": ".claude/skills/comm-agree-application-settings/references/settings-sources.md",
+      "source": "harness/common/skills/comm-agree-application-settings/references/settings-sources.md",
+      "before": null,
+      "after": "7bb177e59f757c8c20004082f3e24109fa08e7a31a94fbe43c32c25e5cee6eab"
+    },
+    {
+      "path": ".agents/skills/comm-agree-github-actions-workflow/references/proposal.md",
+      "source": "harness/common/skills/comm-agree-github-actions-workflow/references/proposal.md",
+      "before": "bad9334184ef62c3ac47bb7daed20c6ae3eb43d3560a8047dd5438b5a260eb2b",
+      "after": "3bb497704c62b55f2b9944aa3fb17fa10fab126888b7d8e3e4ee148ea6f92da2"
+    },
+    {
+      "path": ".claude/skills/comm-agree-github-actions-workflow/references/proposal.md",
+      "source": "harness/common/skills/comm-agree-github-actions-workflow/references/proposal.md",
+      "before": "bad9334184ef62c3ac47bb7daed20c6ae3eb43d3560a8047dd5438b5a260eb2b",
+      "after": "3bb497704c62b55f2b9944aa3fb17fa10fab126888b7d8e3e4ee148ea6f92da2"
+    },
+    {
+      "path": ".agents/skills/comm-confirm-database-design/SKILL.md",
+      "source": "harness/common/skills/comm-confirm-database-design/SKILL.md",
+      "before": "413c4fec9f524baf5c841a3e6d11b8471b1e9c253612cee26b0c10008053776c",
+      "after": "2bcb1736e30618f63e0a5c0ebf6eded132a542663c1f42cb978e08ed2f0f81b5"
+    },
+    {
+      "path": ".claude/skills/comm-confirm-database-design/SKILL.md",
+      "source": "harness/common/skills/comm-confirm-database-design/SKILL.md",
+      "before": "413c4fec9f524baf5c841a3e6d11b8471b1e9c253612cee26b0c10008053776c",
+      "after": "2bcb1736e30618f63e0a5c0ebf6eded132a542663c1f42cb978e08ed2f0f81b5"
+    },
+    {
+      "path": ".agents/skills/comm-confirm-database-design/references/choices.md",
+      "source": "harness/common/skills/comm-confirm-database-design/references/choices.md",
+      "before": "6f8b87769a6c27fd89683fed18d404d8dbbeef4a970557dcd9ac96395e4097c4",
+      "after": "9d44c8e99d5030b5dc38ad9b5f4a2ef01a70377bfd802159fdb0f4f137ea7f98"
+    },
+    {
+      "path": ".claude/skills/comm-confirm-database-design/references/choices.md",
+      "source": "harness/common/skills/comm-confirm-database-design/references/choices.md",
+      "before": "6f8b87769a6c27fd89683fed18d404d8dbbeef4a970557dcd9ac96395e4097c4",
+      "after": "9d44c8e99d5030b5dc38ad9b5f4a2ef01a70377bfd802159fdb0f4f137ea7f98"
+    },
+    {
+      "path": ".agents/skills/comm-design-independent-services/SKILL.md",
+      "source": "harness/common/skills/comm-design-independent-services/SKILL.md",
+      "before": "6cce9b8fffb65b07f6550a976e169dc89691258de89858058f90def324931a68",
+      "after": "8061ad25bf5208690eb3727ccffb465c23bc6a21c7b90a3df200430c9f1e20b5"
+    },
+    {
+      "path": ".claude/skills/comm-design-independent-services/SKILL.md",
+      "source": "harness/common/skills/comm-design-independent-services/SKILL.md",
+      "before": "6cce9b8fffb65b07f6550a976e169dc89691258de89858058f90def324931a68",
+      "after": "8061ad25bf5208690eb3727ccffb465c23bc6a21c7b90a3df200430c9f1e20b5"
+    },
+    {
+      "path": ".agents/skills/comm-manage-production-rollout/SKILL.md",
+      "source": "harness/common/skills/comm-manage-production-rollout/SKILL.md",
+      "before": "55c38755f0e3d80096579e968289fd0f13ad2a0ac007b0d51c64ea59a6733d0e",
+      "after": "2c05983a3fc1f13a743bce9d3cdf62d8fcd9f20d9cfa58a4b59d6ae82c9d5f1f"
+    },
+    {
+      "path": ".claude/skills/comm-manage-production-rollout/SKILL.md",
+      "source": "harness/common/skills/comm-manage-production-rollout/SKILL.md",
+      "before": "55c38755f0e3d80096579e968289fd0f13ad2a0ac007b0d51c64ea59a6733d0e",
+      "after": "2c05983a3fc1f13a743bce9d3cdf62d8fcd9f20d9cfa58a4b59d6ae82c9d5f1f"
+    },
+    {
+      "path": ".agents/skills/comm-manage-production-rollout/references/artifact-contents.md",
+      "source": "harness/common/skills/comm-manage-production-rollout/references/artifact-contents.md",
+      "before": null,
+      "after": "bdd4d742e0e1c712e048fae701576feb3ab63ef71a7648daa476bc94c6308682"
+    },
+    {
+      "path": ".claude/skills/comm-manage-production-rollout/references/artifact-contents.md",
+      "source": "harness/common/skills/comm-manage-production-rollout/references/artifact-contents.md",
+      "before": null,
+      "after": "bdd4d742e0e1c712e048fae701576feb3ab63ef71a7648daa476bc94c6308682"
+    },
+    {
+      "path": ".agents/skills/comm-restore-application-data/SKILL.md",
+      "source": "harness/common/skills/comm-restore-application-data/SKILL.md",
+      "before": "600727e29db29c4daf36b9ab88aabd81b082a3cbbbeaaefd585a9e39dcbaecf6",
+      "after": "a18883bc1b388d381b95b16e2fb422592a9a19c26f1c61354d075910a2acc367"
+    },
+    {
+      "path": ".claude/skills/comm-restore-application-data/SKILL.md",
+      "source": "harness/common/skills/comm-restore-application-data/SKILL.md",
+      "before": "600727e29db29c4daf36b9ab88aabd81b082a3cbbbeaaefd585a9e39dcbaecf6",
+      "after": "a18883bc1b388d381b95b16e2fb422592a9a19c26f1c61354d075910a2acc367"
+    },
+    {
+      "path": ".agents/skills/comm-restore-application-data/references/README.human.md",
+      "source": "harness/common/skills/comm-restore-application-data/references/README.human.md",
+      "before": null,
+      "after": "312ef09c6db6fa50e551f9165993ae3c2ee26beb63960fb4f7e34671b6238e70"
+    },
+    {
+      "path": ".claude/skills/comm-restore-application-data/references/README.human.md",
+      "source": "harness/common/skills/comm-restore-application-data/references/README.human.md",
+      "before": null,
+      "after": "312ef09c6db6fa50e551f9165993ae3c2ee26beb63960fb4f7e34671b6238e70"
+    },
+    {
+      "path": ".agents/skills/comm-restore-application-data/references/restore-checks.md",
+      "source": "harness/common/skills/comm-restore-application-data/references/restore-checks.md",
+      "before": null,
+      "after": "250e7670fec609e09d46cfb649d05c74def1196eda8da3c2575ed04096a26c1f"
+    },
+    {
+      "path": ".claude/skills/comm-restore-application-data/references/restore-checks.md",
+      "source": "harness/common/skills/comm-restore-application-data/references/restore-checks.md",
+      "before": null,
+      "after": "250e7670fec609e09d46cfb649d05c74def1196eda8da3c2575ed04096a26c1f"
+    },
+    {
+      "path": ".agents/skills/comm-restore-application-data/references/selective-recovery.md",
+      "source": "harness/common/skills/comm-restore-application-data/references/selective-recovery.md",
+      "before": null,
+      "after": "fcb7bae828b33f1d29e1629d477ac023c6d325e260eeff83a4262244ede97aed"
+    },
+    {
+      "path": ".claude/skills/comm-restore-application-data/references/selective-recovery.md",
+      "source": "harness/common/skills/comm-restore-application-data/references/selective-recovery.md",
+      "before": null,
+      "after": "fcb7bae828b33f1d29e1629d477ac023c6d325e260eeff83a4262244ede97aed"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "5867e4b9110b533ddf69bec2d5fe611dd242afae301b897dd15cd2895f5ed31d"
+}

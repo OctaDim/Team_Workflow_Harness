@@ -51,3 +51,13 @@ identifiers separately from bound values.
 - For supported schema rollback agree data compatibility. Incompatible data
   must stop rollback before schema or data changes. Test success and rejection
   in isolation. After rejection check unchanged schema, data and revision.
+
+## Automatic application data changes
+
+Implement and test automatic changes in application code by default. For an
+explicit request for a database trigger, explain that triggers make data changes
+harder to trace and recommend application code. Obtain an unambiguous choice
+before implementation and then implement the agreed approach.
+
+When verifying recovery of a database with agreed triggers, прочитай файл
+`harness/common/skills/comm-restore-application-data/references/restore-checks.md`.

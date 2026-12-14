@@ -11,3 +11,5 @@ description: Use when designing or restructuring a multi-service application, se
 4. Перед проверкой запуска прочитай `harness/common/skills/comm-verify-application-startup/SKILL.md`. Проверь сквозной сценарий после общей команды и после переноса сервиса на отдельную машину. Отметь фактический результат и причины пропущенных проверок.
 
 Для примера схемы сервисов и переноса прочитай файл `harness/common/skills/comm-design-independent-services/references/architecture-example.md`.
+
+Когда определяешь источники конфигурации или область изменяемых настроек сервиса, прочитай файл `harness/common/skills/comm-agree-application-settings/SKILL.md`.
