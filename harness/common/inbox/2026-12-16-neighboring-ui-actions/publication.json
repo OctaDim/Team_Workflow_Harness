@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-16-neighboring-ui-actions",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-preserve-visual-design/SKILL.md",
+      "before": "fa97672b1788c467ad315cfae6d885d1f59beb454c1218e14faad60d3ab7efd8",
+      "after": "0193cc58b43c5e520e3504af03c61e8998b6a9873063f3d6aec7fa34ab3008f2"
+    },
+    {
+      "path": "harness/common/skills/comm-preserve-visual-design/references/action-transitions.md",
+      "before": null,
+      "after": "082cfd9959da33e0f115e05e6c5def1b51d56d35ddecc118ab6db66b2a94fbce"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-preserve-visual-design/SKILL.md",
+      "source": "harness/common/skills/comm-preserve-visual-design/SKILL.md",
+      "before": "fa97672b1788c467ad315cfae6d885d1f59beb454c1218e14faad60d3ab7efd8",
+      "after": "0193cc58b43c5e520e3504af03c61e8998b6a9873063f3d6aec7fa34ab3008f2"
+    },
+    {
+      "path": ".claude/skills/comm-preserve-visual-design/SKILL.md",
+      "source": "harness/common/skills/comm-preserve-visual-design/SKILL.md",
+      "before": "fa97672b1788c467ad315cfae6d885d1f59beb454c1218e14faad60d3ab7efd8",
+      "after": "0193cc58b43c5e520e3504af03c61e8998b6a9873063f3d6aec7fa34ab3008f2"
+    },
+    {
+      "path": ".agents/skills/comm-preserve-visual-design/references/action-transitions.md",
+      "source": "harness/common/skills/comm-preserve-visual-design/references/action-transitions.md",
+      "before": null,
+      "after": "082cfd9959da33e0f115e05e6c5def1b51d56d35ddecc118ab6db66b2a94fbce"
+    },
+    {
+      "path": ".claude/skills/comm-preserve-visual-design/references/action-transitions.md",
+      "source": "harness/common/skills/comm-preserve-visual-design/references/action-transitions.md",
+      "before": null,
+      "after": "082cfd9959da33e0f115e05e6c5def1b51d56d35ddecc118ab6db66b2a94fbce"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "9e2c2dfae17f87fb225779a4e57bd0fcd3561e3b308a4a704d133d9890482d46"
+}

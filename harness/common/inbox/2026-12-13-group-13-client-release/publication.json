@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-13-group-13-client-release",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-verify-installable-client-release/SKILL.md",
+      "before": null,
+      "after": "87fd90ee6f959de84906568b86cf890b3fe279b46dc1a06025e3db50bd8d59be"
+    },
+    {
+      "path": "harness/common/skills/comm-verify-installable-client-release/README.human.md",
+      "before": null,
+      "after": "12fff58efdd3d2b5f0349db46a5db3f3b8cf51dc1108f36cd9caa2a9dcea1e32"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-verify-installable-client-release/SKILL.md",
+      "source": "harness/common/skills/comm-verify-installable-client-release/SKILL.md",
+      "before": null,
+      "after": "87fd90ee6f959de84906568b86cf890b3fe279b46dc1a06025e3db50bd8d59be"
+    },
+    {
+      "path": ".claude/skills/comm-verify-installable-client-release/SKILL.md",
+      "source": "harness/common/skills/comm-verify-installable-client-release/SKILL.md",
+      "before": null,
+      "after": "87fd90ee6f959de84906568b86cf890b3fe279b46dc1a06025e3db50bd8d59be"
+    },
+    {
+      "path": ".agents/skills/comm-verify-installable-client-release/README.human.md",
+      "source": "harness/common/skills/comm-verify-installable-client-release/README.human.md",
+      "before": null,
+      "after": "12fff58efdd3d2b5f0349db46a5db3f3b8cf51dc1108f36cd9caa2a9dcea1e32"
+    },
+    {
+      "path": ".claude/skills/comm-verify-installable-client-release/README.human.md",
+      "source": "harness/common/skills/comm-verify-installable-client-release/README.human.md",
+      "before": null,
+      "after": "12fff58efdd3d2b5f0349db46a5db3f3b8cf51dc1108f36cd9caa2a9dcea1e32"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "99f15a7412bfacc7cd838061ffc8cd6b17096573ade7bc6472a3ebe1d11cb9c3"
+}

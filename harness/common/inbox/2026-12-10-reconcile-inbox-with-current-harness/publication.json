@@ -1,0 +1,49 @@
+{
+  "request": "harness/common/inbox/2026-12-10-reconcile-inbox-with-current-harness/request.md",
+  "decision": "publish",
+  "reference": "This chat, 2026-12-10. Reply «да» approving the two exact versions in the report with unverified overall status.",
+  "targets": [
+    {
+      "path": "harness/common/skills/comm-process-harness-inbox/SKILL.md",
+      "source": "harness/common/inbox/2026-12-10-reconcile-inbox-with-current-harness/candidate/comm-process-harness-inbox/SKILL.md",
+      "before": "ac33960d4c6040b324cd6b2c4261a6eccd430677166f32fbffc3171febeb4809",
+      "after": "7b58217159ad44fb791862e18d24119aaa41636df1ed722666e8793188fa3ff5"
+    },
+    {
+      "path": "harness/common/skills/comm-process-harness-inbox/references/workflow.md",
+      "source": "harness/common/inbox/2026-12-10-reconcile-inbox-with-current-harness/candidate/comm-process-harness-inbox/references/workflow.md",
+      "before": "6d96ab3a75042a28a8086bfe91f9a4cf63e6eea0b2784df068e97d456ef43da5",
+      "after": "261927f6d8e87336cc0f8290a3a6f74a07a9b66bcc7b849453960521e95583f0"
+    },
+    {
+      "path": ".agents/skills/comm-process-harness-inbox/SKILL.md",
+      "source": "harness/common/skills/comm-process-harness-inbox/SKILL.md",
+      "before": "ac33960d4c6040b324cd6b2c4261a6eccd430677166f32fbffc3171febeb4809",
+      "after": "7b58217159ad44fb791862e18d24119aaa41636df1ed722666e8793188fa3ff5"
+    },
+    {
+      "path": ".claude/skills/comm-process-harness-inbox/SKILL.md",
+      "source": "harness/common/skills/comm-process-harness-inbox/SKILL.md",
+      "before": "ac33960d4c6040b324cd6b2c4261a6eccd430677166f32fbffc3171febeb4809",
+      "after": "7b58217159ad44fb791862e18d24119aaa41636df1ed722666e8793188fa3ff5"
+    },
+    {
+      "path": ".agents/skills/comm-process-harness-inbox/references/workflow.md",
+      "source": "harness/common/skills/comm-process-harness-inbox/references/workflow.md",
+      "before": "6d96ab3a75042a28a8086bfe91f9a4cf63e6eea0b2784df068e97d456ef43da5",
+      "after": "261927f6d8e87336cc0f8290a3a6f74a07a9b66bcc7b849453960521e95583f0"
+    },
+    {
+      "path": ".claude/skills/comm-process-harness-inbox/references/workflow.md",
+      "source": "harness/common/skills/comm-process-harness-inbox/references/workflow.md",
+      "before": "6d96ab3a75042a28a8086bfe91f9a4cf63e6eea0b2784df068e97d456ef43da5",
+      "after": "261927f6d8e87336cc0f8290a3a6f74a07a9b66bcc7b849453960521e95583f0"
+    }
+  ],
+  "validation": {
+    "path": "harness/common/inbox/2026-12-10-reconcile-inbox-with-current-harness/2026-12-10-validation.md",
+    "sha256": "d63da3c385519102865d3db395e46e6b95f6647395646a1a47eaa7a029d2378c"
+  },
+  "publication_report": "harness/common/testing/evidence/2026-12-10-reconcile-inbox-with-current-harness-publication.md",
+  "verification": "unverified"
+}

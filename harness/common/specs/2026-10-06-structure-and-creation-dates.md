@@ -33,6 +33,20 @@ pytest.ini, requirements.txt/requirements.lock, native skill/rule имена и 
 Каждой папке соответствует human guide с примером; тело не агентский контекст.
 
 Агентское размещение и миграция принадлежат
-[material placement](../skills/comm-install-harness/references/material-placement.md);
-выбор формы опыта — [inbox skill](../skills/comm-process-harness-inbox/SKILL.md).
+[material-placement.md](../skills/comm-preserve-harness-knowledge/references/material-placement.md);
+выбор формы опыта — [SKILL.md](../skills/comm-preserve-harness-knowledge/SKILL.md).
 Этот файл задаёт согласованный состав и семантику, не отдельный workflow.
+
+Указатели на текущих владельцев обновлены 2026-10-08; даты и исторические
+результаты выше не изменены этим переносом.
+
+
+## Evidence categories clarification, 2026-10-10
+
+New project skeletons include testing/evidence/work for application/task results
+and testing/evidence/harness for project mechanism; common evidence stays common.
+Existing project and legacy evidence are preserved; whole absence recreates
+neutral structure without removed history, partial absence is not auto-filled.
+Missing START/INDEX remains an error. Current-report additions and completed
+addenda/raw immutability belong to comm-protect-harness-evidence.
+Original creation date and prior structure decisions above remain historical.

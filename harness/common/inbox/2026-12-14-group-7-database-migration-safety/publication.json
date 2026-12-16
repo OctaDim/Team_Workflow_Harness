@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-14-group-7-database-migration-safety",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-confirm-database-design/references/choices.md",
+      "before": "7381daa5877b419fff52de0f1b20f8705d5c3c068f7d1a76d263fe81184a8d19",
+      "after": "6f8b87769a6c27fd89683fed18d404d8dbbeef4a970557dcd9ac96395e4097c4"
+    },
+    {
+      "path": "harness/common/skills/comm-manage-database-backups/README.human.md",
+      "before": null,
+      "after": "77aac5ae2fe8325916c7487101c1a605a9304dc7558db223ed1b58dcb776143a"
+    },
+    {
+      "path": "harness/common/skills/comm-manage-database-backups/SKILL.md",
+      "before": null,
+      "after": "b4408dd48433078df919d2482a160c4762b65dd6f4f9113bff18dd6fbb795acd"
+    },
+    {
+      "path": "harness/common/skills/comm-manage-database-backups/references/README.human.md",
+      "before": null,
+      "after": "db1fac6ef288c6949f44e773e4b6340d56b8870b01b72389fd9e016346bfd607"
+    },
+    {
+      "path": "harness/common/skills/comm-manage-database-backups/references/premigration-restore.md",
+      "before": null,
+      "after": "91dfd1c5a58987c5ed2b8dbf4e2199a47cfd88bafef8bd2a5bdc7380ba7f1804"
+    },
+    {
+      "path": "harness/common/skills/comm-manage-database-backups/references/retention-and-space.md",
+      "before": null,
+      "after": "4750e3e331d915aa1cdfafce584ced50327940c390741939a8cbf37c94f70584"
+    },
+    {
+      "path": "harness/common/skills/comm-manage-production-rollout/SKILL.md",
+      "before": "7b1a68bc9a52caa7f83f33bf9486df19e1bc6acbf96a7ad3448db181c04997c6",
+      "after": "55c38755f0e3d80096579e968289fd0f13ad2a0ac007b0d51c64ea59a6733d0e"
+    },
+    {
+      "path": "harness/common/skills/comm-update-git-branch/SKILL.md",
+      "before": "615bc7da4b1e6a4c6786ec660a83e7c22371c8bef8263c97133f914ba3840946",
+      "after": "085483c75ad55b747c78c9823854580a74fcda6650d9f899c733ba79adbc443b"
+    },
+    {
+      "path": "harness/common/skills/comm-verify-database-migrations/README.human.md",
+      "before": null,
+      "after": "77aac5ae2fe8325916c7487101c1a605a9304dc7558db223ed1b58dcb776143a"
+    },
+    {
+      "path": "harness/common/skills/comm-verify-database-migrations/SKILL.md",
+      "before": null,
+      "after": "7b298899e91848efa635a35160b3f1ebd44a500496be5a4ada51a0dcec45126e"
+    },
+    {
+      "path": "harness/common/skills/comm-verify-database-migrations/references/README.human.md",
+      "before": null,
+      "after": "e29bb7982c3154894e68d61283caedfca83f18e6fd1917cb1e1599f7ffde17d1"
+    },
+    {
+      "path": "harness/common/skills/comm-verify-database-migrations/references/production-migration.md",
+      "before": null,
+      "after": "4b20433ef9dfc9f5e4eefc9be8c24391a23afae17a77538b64185b62ad561962"
+    },
+    {
+      "path": "harness/common/skills/comm-verify-database-migrations/references/test-migration.md",
+      "before": null,
+      "after": "edf62988f06573061e099bcba8b1ac68cdb852f3f38662770dbc5473f56f6785"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-confirm-database-design/references/choices.md",
+      "source": "harness/common/skills/comm-confirm-database-design/references/choices.md",
+      "before": "7381daa5877b419fff52de0f1b20f8705d5c3c068f7d1a76d263fe81184a8d19",
+      "after": "6f8b87769a6c27fd89683fed18d404d8dbbeef4a970557dcd9ac96395e4097c4"
+    },
+    {
+      "path": ".claude/skills/comm-confirm-database-design/references/choices.md",
+      "source": "harness/common/skills/comm-confirm-database-design/references/choices.md",
+      "before": "7381daa5877b419fff52de0f1b20f8705d5c3c068f7d1a76d263fe81184a8d19",
+      "after": "6f8b87769a6c27fd89683fed18d404d8dbbeef4a970557dcd9ac96395e4097c4"
+    },
+    {
+      "path": ".agents/skills/comm-manage-database-backups/README.human.md",
+      "source": "harness/common/skills/comm-manage-database-backups/README.human.md",
+      "before": null,
+      "after": "77aac5ae2fe8325916c7487101c1a605a9304dc7558db223ed1b58dcb776143a"
+    },
+    {
+      "path": ".claude/skills/comm-manage-database-backups/README.human.md",
+      "source": "harness/common/skills/comm-manage-database-backups/README.human.md",
+      "before": null,
+      "after": "77aac5ae2fe8325916c7487101c1a605a9304dc7558db223ed1b58dcb776143a"
+    },
+    {
+      "path": ".agents/skills/comm-manage-database-backups/SKILL.md",
+      "source": "harness/common/skills/comm-manage-database-backups/SKILL.md",
+      "before": null,
+      "after": "b4408dd48433078df919d2482a160c4762b65dd6f4f9113bff18dd6fbb795acd"
+    },
+    {
+      "path": ".claude/skills/comm-manage-database-backups/SKILL.md",
+      "source": "harness/common/skills/comm-manage-database-backups/SKILL.md",
+      "before": null,
+      "after": "b4408dd48433078df919d2482a160c4762b65dd6f4f9113bff18dd6fbb795acd"
+    },
+    {
+      "path": ".agents/skills/comm-manage-database-backups/references/README.human.md",
+      "source": "harness/common/skills/comm-manage-database-backups/references/README.human.md",
+      "before": null,
+      "after": "db1fac6ef288c6949f44e773e4b6340d56b8870b01b72389fd9e016346bfd607"
+    },
+    {
+      "path": ".claude/skills/comm-manage-database-backups/references/README.human.md",
+      "source": "harness/common/skills/comm-manage-database-backups/references/README.human.md",
+      "before": null,
+      "after": "db1fac6ef288c6949f44e773e4b6340d56b8870b01b72389fd9e016346bfd607"
+    },
+    {
+      "path": ".agents/skills/comm-manage-database-backups/references/premigration-restore.md",
+      "source": "harness/common/skills/comm-manage-database-backups/references/premigration-restore.md",
+      "before": null,
+      "after": "91dfd1c5a58987c5ed2b8dbf4e2199a47cfd88bafef8bd2a5bdc7380ba7f1804"
+    },
+    {
+      "path": ".claude/skills/comm-manage-database-backups/references/premigration-restore.md",
+      "source": "harness/common/skills/comm-manage-database-backups/references/premigration-restore.md",
+      "before": null,
+      "after": "91dfd1c5a58987c5ed2b8dbf4e2199a47cfd88bafef8bd2a5bdc7380ba7f1804"
+    },
+    {
+      "path": ".agents/skills/comm-manage-database-backups/references/retention-and-space.md",
+      "source": "harness/common/skills/comm-manage-database-backups/references/retention-and-space.md",
+      "before": null,
+      "after": "4750e3e331d915aa1cdfafce584ced50327940c390741939a8cbf37c94f70584"
+    },
+    {
+      "path": ".claude/skills/comm-manage-database-backups/references/retention-and-space.md",
+      "source": "harness/common/skills/comm-manage-database-backups/references/retention-and-space.md",
+      "before": null,
+      "after": "4750e3e331d915aa1cdfafce584ced50327940c390741939a8cbf37c94f70584"
+    },
+    {
+      "path": ".agents/skills/comm-manage-production-rollout/SKILL.md",
+      "source": "harness/common/skills/comm-manage-production-rollout/SKILL.md",
+      "before": "7b1a68bc9a52caa7f83f33bf9486df19e1bc6acbf96a7ad3448db181c04997c6",
+      "after": "55c38755f0e3d80096579e968289fd0f13ad2a0ac007b0d51c64ea59a6733d0e"
+    },
+    {
+      "path": ".claude/skills/comm-manage-production-rollout/SKILL.md",
+      "source": "harness/common/skills/comm-manage-production-rollout/SKILL.md",
+      "before": "7b1a68bc9a52caa7f83f33bf9486df19e1bc6acbf96a7ad3448db181c04997c6",
+      "after": "55c38755f0e3d80096579e968289fd0f13ad2a0ac007b0d51c64ea59a6733d0e"
+    },
+    {
+      "path": ".agents/skills/comm-update-git-branch/SKILL.md",
+      "source": "harness/common/skills/comm-update-git-branch/SKILL.md",
+      "before": "615bc7da4b1e6a4c6786ec660a83e7c22371c8bef8263c97133f914ba3840946",
+      "after": "085483c75ad55b747c78c9823854580a74fcda6650d9f899c733ba79adbc443b"
+    },
+    {
+      "path": ".claude/skills/comm-update-git-branch/SKILL.md",
+      "source": "harness/common/skills/comm-update-git-branch/SKILL.md",
+      "before": "615bc7da4b1e6a4c6786ec660a83e7c22371c8bef8263c97133f914ba3840946",
+      "after": "085483c75ad55b747c78c9823854580a74fcda6650d9f899c733ba79adbc443b"
+    },
+    {
+      "path": ".agents/skills/comm-verify-database-migrations/README.human.md",
+      "source": "harness/common/skills/comm-verify-database-migrations/README.human.md",
+      "before": null,
+      "after": "77aac5ae2fe8325916c7487101c1a605a9304dc7558db223ed1b58dcb776143a"
+    },
+    {
+      "path": ".claude/skills/comm-verify-database-migrations/README.human.md",
+      "source": "harness/common/skills/comm-verify-database-migrations/README.human.md",
+      "before": null,
+      "after": "77aac5ae2fe8325916c7487101c1a605a9304dc7558db223ed1b58dcb776143a"
+    },
+    {
+      "path": ".agents/skills/comm-verify-database-migrations/SKILL.md",
+      "source": "harness/common/skills/comm-verify-database-migrations/SKILL.md",
+      "before": null,
+      "after": "7b298899e91848efa635a35160b3f1ebd44a500496be5a4ada51a0dcec45126e"
+    },
+    {
+      "path": ".claude/skills/comm-verify-database-migrations/SKILL.md",
+      "source": "harness/common/skills/comm-verify-database-migrations/SKILL.md",
+      "before": null,
+      "after": "7b298899e91848efa635a35160b3f1ebd44a500496be5a4ada51a0dcec45126e"
+    },
+    {
+      "path": ".agents/skills/comm-verify-database-migrations/references/README.human.md",
+      "source": "harness/common/skills/comm-verify-database-migrations/references/README.human.md",
+      "before": null,
+      "after": "e29bb7982c3154894e68d61283caedfca83f18e6fd1917cb1e1599f7ffde17d1"
+    },
+    {
+      "path": ".claude/skills/comm-verify-database-migrations/references/README.human.md",
+      "source": "harness/common/skills/comm-verify-database-migrations/references/README.human.md",
+      "before": null,
+      "after": "e29bb7982c3154894e68d61283caedfca83f18e6fd1917cb1e1599f7ffde17d1"
+    },
+    {
+      "path": ".agents/skills/comm-verify-database-migrations/references/production-migration.md",
+      "source": "harness/common/skills/comm-verify-database-migrations/references/production-migration.md",
+      "before": null,
+      "after": "4b20433ef9dfc9f5e4eefc9be8c24391a23afae17a77538b64185b62ad561962"
+    },
+    {
+      "path": ".claude/skills/comm-verify-database-migrations/references/production-migration.md",
+      "source": "harness/common/skills/comm-verify-database-migrations/references/production-migration.md",
+      "before": null,
+      "after": "4b20433ef9dfc9f5e4eefc9be8c24391a23afae17a77538b64185b62ad561962"
+    },
+    {
+      "path": ".agents/skills/comm-verify-database-migrations/references/test-migration.md",
+      "source": "harness/common/skills/comm-verify-database-migrations/references/test-migration.md",
+      "before": null,
+      "after": "edf62988f06573061e099bcba8b1ac68cdb852f3f38662770dbc5473f56f6785"
+    },
+    {
+      "path": ".claude/skills/comm-verify-database-migrations/references/test-migration.md",
+      "source": "harness/common/skills/comm-verify-database-migrations/references/test-migration.md",
+      "before": null,
+      "after": "edf62988f06573061e099bcba8b1ac68cdb852f3f38662770dbc5473f56f6785"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "314045956b91ed4409e5206ed2e57205302dc72a77a9f3537a3f1dcc587443e2"
+}

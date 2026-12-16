@@ -1,0 +1,310 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-11-group-9-secrets-and-access",
+  "canonical": [
+    {
+      "path": "harness/common/rules/comm-redact-secret-output.md",
+      "before": null,
+      "after": "88e355832e48a76b0905ef7b3d3c6400473718aaf93fea5b94ad2cce343a6862"
+    },
+    {
+      "path": "harness/common/skills/comm-enforce-application-access/README.human.md",
+      "before": null,
+      "after": "f59a9d8420f0a32a8955484ae59a3aec7ba42a0e6e18b5ba6f76f74a53d690ff"
+    },
+    {
+      "path": "harness/common/skills/comm-enforce-application-access/SKILL.md",
+      "before": null,
+      "after": "4b9560b3e9289ae668b29d48524f0ab863585f954af8ff6d5ec5b2b46906b392"
+    },
+    {
+      "path": "harness/common/skills/comm-enforce-application-access/references/README.human.md",
+      "before": null,
+      "after": "d0595bb34817781aef9b83734ab3ae6370af186c10cc1eab9800f4e6747efa2a"
+    },
+    {
+      "path": "harness/common/skills/comm-enforce-application-access/references/browser-and-denials.md",
+      "before": null,
+      "after": "a0e6a0c78d645237d85da5a705e352c7222b2aa75ec6157c2844701f6f04c9b9"
+    },
+    {
+      "path": "harness/common/skills/comm-enforce-application-access/references/data-and-documents.md",
+      "before": null,
+      "after": "6ebadd924606a48fa771faa366d7ef36758cdd3b30362a2fe89e51a14b317dc9"
+    },
+    {
+      "path": "harness/common/skills/comm-enforce-application-access/references/participants.md",
+      "before": null,
+      "after": "892bcdc5727122bf5079af1be9297f0d537a1a7827c60c909d77284eee1f673f"
+    },
+    {
+      "path": "harness/common/skills/comm-protect-sensitive-output/README.human.md",
+      "before": null,
+      "after": "89eefdb7d37d909c44dc94ed92b2c0fba9889dc3c954b07f6921040bddef50b0"
+    },
+    {
+      "path": "harness/common/skills/comm-protect-sensitive-output/SKILL.md",
+      "before": null,
+      "after": "453f041cfebd847b1e1fed91c71d67dcfbadc95948151eb4b7b36ebc5bbbc282"
+    },
+    {
+      "path": "harness/common/skills/comm-protect-sensitive-output/references/README.human.md",
+      "before": null,
+      "after": "0e272b7b94707a93c9e1f6b7c527203fb62c1034d154646f894ea22c38b6d332"
+    },
+    {
+      "path": "harness/common/skills/comm-protect-sensitive-output/references/output-checks.md",
+      "before": null,
+      "after": "5fecbbe5ee7ea93025b9bcd0aab1a8bf749c52eb05cd4f4eda038d6d368d8bb1"
+    },
+    {
+      "path": "harness/common/skills/comm-protect-sensitive-output/references/temporary-copies.md",
+      "before": null,
+      "after": "5c7f2182bb36a5c4961734177ae972780bd7d2b61e80fe2f59b595ca5ce1b8fa"
+    },
+    {
+      "path": "harness/common/skills/comm-respond-to-exposed-credentials/README.human.md",
+      "before": null,
+      "after": "2f2d43ff41ce0bfebec8f4337fd34742ce842370af2636fd128fa2d073cc848f"
+    },
+    {
+      "path": "harness/common/skills/comm-respond-to-exposed-credentials/SKILL.md",
+      "before": null,
+      "after": "a74a03b93e9fec5aa1cead1d9c67b8889ec54cd3392b48c5f7567eab40254e5b"
+    },
+    {
+      "path": "harness/common/skills/comm-secure-http-integrations/README.human.md",
+      "before": null,
+      "after": "09cd505f48417e80ea231f0dbe8f1293274477a1ee84a8ca0b40a8461d345380"
+    },
+    {
+      "path": "harness/common/skills/comm-secure-http-integrations/SKILL.md",
+      "before": null,
+      "after": "b0b05db711def98910ab7f00c5a89911fdc4623a33b4604f2445382417f35d2c"
+    },
+    {
+      "path": "harness/common/skills/comm-secure-http-integrations/references/README.human.md",
+      "before": null,
+      "after": "b02de10ba484532e43efae14c8742a21b824b4ba928e56073edeb3c4cdd7a287"
+    },
+    {
+      "path": "harness/common/skills/comm-secure-http-integrations/references/verification.md",
+      "before": null,
+      "after": "d726c303786b306b2b5d744eefa0dc230c227e2fee28da06db9a60877f1b8798"
+    }
+  ],
+  "working": [
+    {
+      "path": ".claude/rules/comm-redact-secret-output.md",
+      "source": "harness/common/rules/comm-redact-secret-output.md",
+      "before": null,
+      "after": "88e355832e48a76b0905ef7b3d3c6400473718aaf93fea5b94ad2cce343a6862"
+    },
+    {
+      "path": ".agents/skills/comm-enforce-application-access/README.human.md",
+      "source": "harness/common/skills/comm-enforce-application-access/README.human.md",
+      "before": null,
+      "after": "f59a9d8420f0a32a8955484ae59a3aec7ba42a0e6e18b5ba6f76f74a53d690ff"
+    },
+    {
+      "path": ".claude/skills/comm-enforce-application-access/README.human.md",
+      "source": "harness/common/skills/comm-enforce-application-access/README.human.md",
+      "before": null,
+      "after": "f59a9d8420f0a32a8955484ae59a3aec7ba42a0e6e18b5ba6f76f74a53d690ff"
+    },
+    {
+      "path": ".agents/skills/comm-enforce-application-access/SKILL.md",
+      "source": "harness/common/skills/comm-enforce-application-access/SKILL.md",
+      "before": null,
+      "after": "4b9560b3e9289ae668b29d48524f0ab863585f954af8ff6d5ec5b2b46906b392"
+    },
+    {
+      "path": ".claude/skills/comm-enforce-application-access/SKILL.md",
+      "source": "harness/common/skills/comm-enforce-application-access/SKILL.md",
+      "before": null,
+      "after": "4b9560b3e9289ae668b29d48524f0ab863585f954af8ff6d5ec5b2b46906b392"
+    },
+    {
+      "path": ".agents/skills/comm-enforce-application-access/references/README.human.md",
+      "source": "harness/common/skills/comm-enforce-application-access/references/README.human.md",
+      "before": null,
+      "after": "d0595bb34817781aef9b83734ab3ae6370af186c10cc1eab9800f4e6747efa2a"
+    },
+    {
+      "path": ".claude/skills/comm-enforce-application-access/references/README.human.md",
+      "source": "harness/common/skills/comm-enforce-application-access/references/README.human.md",
+      "before": null,
+      "after": "d0595bb34817781aef9b83734ab3ae6370af186c10cc1eab9800f4e6747efa2a"
+    },
+    {
+      "path": ".agents/skills/comm-enforce-application-access/references/browser-and-denials.md",
+      "source": "harness/common/skills/comm-enforce-application-access/references/browser-and-denials.md",
+      "before": null,
+      "after": "a0e6a0c78d645237d85da5a705e352c7222b2aa75ec6157c2844701f6f04c9b9"
+    },
+    {
+      "path": ".claude/skills/comm-enforce-application-access/references/browser-and-denials.md",
+      "source": "harness/common/skills/comm-enforce-application-access/references/browser-and-denials.md",
+      "before": null,
+      "after": "a0e6a0c78d645237d85da5a705e352c7222b2aa75ec6157c2844701f6f04c9b9"
+    },
+    {
+      "path": ".agents/skills/comm-enforce-application-access/references/data-and-documents.md",
+      "source": "harness/common/skills/comm-enforce-application-access/references/data-and-documents.md",
+      "before": null,
+      "after": "6ebadd924606a48fa771faa366d7ef36758cdd3b30362a2fe89e51a14b317dc9"
+    },
+    {
+      "path": ".claude/skills/comm-enforce-application-access/references/data-and-documents.md",
+      "source": "harness/common/skills/comm-enforce-application-access/references/data-and-documents.md",
+      "before": null,
+      "after": "6ebadd924606a48fa771faa366d7ef36758cdd3b30362a2fe89e51a14b317dc9"
+    },
+    {
+      "path": ".agents/skills/comm-enforce-application-access/references/participants.md",
+      "source": "harness/common/skills/comm-enforce-application-access/references/participants.md",
+      "before": null,
+      "after": "892bcdc5727122bf5079af1be9297f0d537a1a7827c60c909d77284eee1f673f"
+    },
+    {
+      "path": ".claude/skills/comm-enforce-application-access/references/participants.md",
+      "source": "harness/common/skills/comm-enforce-application-access/references/participants.md",
+      "before": null,
+      "after": "892bcdc5727122bf5079af1be9297f0d537a1a7827c60c909d77284eee1f673f"
+    },
+    {
+      "path": ".agents/skills/comm-protect-sensitive-output/README.human.md",
+      "source": "harness/common/skills/comm-protect-sensitive-output/README.human.md",
+      "before": null,
+      "after": "89eefdb7d37d909c44dc94ed92b2c0fba9889dc3c954b07f6921040bddef50b0"
+    },
+    {
+      "path": ".claude/skills/comm-protect-sensitive-output/README.human.md",
+      "source": "harness/common/skills/comm-protect-sensitive-output/README.human.md",
+      "before": null,
+      "after": "89eefdb7d37d909c44dc94ed92b2c0fba9889dc3c954b07f6921040bddef50b0"
+    },
+    {
+      "path": ".agents/skills/comm-protect-sensitive-output/SKILL.md",
+      "source": "harness/common/skills/comm-protect-sensitive-output/SKILL.md",
+      "before": null,
+      "after": "453f041cfebd847b1e1fed91c71d67dcfbadc95948151eb4b7b36ebc5bbbc282"
+    },
+    {
+      "path": ".claude/skills/comm-protect-sensitive-output/SKILL.md",
+      "source": "harness/common/skills/comm-protect-sensitive-output/SKILL.md",
+      "before": null,
+      "after": "453f041cfebd847b1e1fed91c71d67dcfbadc95948151eb4b7b36ebc5bbbc282"
+    },
+    {
+      "path": ".agents/skills/comm-protect-sensitive-output/references/README.human.md",
+      "source": "harness/common/skills/comm-protect-sensitive-output/references/README.human.md",
+      "before": null,
+      "after": "0e272b7b94707a93c9e1f6b7c527203fb62c1034d154646f894ea22c38b6d332"
+    },
+    {
+      "path": ".claude/skills/comm-protect-sensitive-output/references/README.human.md",
+      "source": "harness/common/skills/comm-protect-sensitive-output/references/README.human.md",
+      "before": null,
+      "after": "0e272b7b94707a93c9e1f6b7c527203fb62c1034d154646f894ea22c38b6d332"
+    },
+    {
+      "path": ".agents/skills/comm-protect-sensitive-output/references/output-checks.md",
+      "source": "harness/common/skills/comm-protect-sensitive-output/references/output-checks.md",
+      "before": null,
+      "after": "5fecbbe5ee7ea93025b9bcd0aab1a8bf749c52eb05cd4f4eda038d6d368d8bb1"
+    },
+    {
+      "path": ".claude/skills/comm-protect-sensitive-output/references/output-checks.md",
+      "source": "harness/common/skills/comm-protect-sensitive-output/references/output-checks.md",
+      "before": null,
+      "after": "5fecbbe5ee7ea93025b9bcd0aab1a8bf749c52eb05cd4f4eda038d6d368d8bb1"
+    },
+    {
+      "path": ".agents/skills/comm-protect-sensitive-output/references/temporary-copies.md",
+      "source": "harness/common/skills/comm-protect-sensitive-output/references/temporary-copies.md",
+      "before": null,
+      "after": "5c7f2182bb36a5c4961734177ae972780bd7d2b61e80fe2f59b595ca5ce1b8fa"
+    },
+    {
+      "path": ".claude/skills/comm-protect-sensitive-output/references/temporary-copies.md",
+      "source": "harness/common/skills/comm-protect-sensitive-output/references/temporary-copies.md",
+      "before": null,
+      "after": "5c7f2182bb36a5c4961734177ae972780bd7d2b61e80fe2f59b595ca5ce1b8fa"
+    },
+    {
+      "path": ".agents/skills/comm-respond-to-exposed-credentials/README.human.md",
+      "source": "harness/common/skills/comm-respond-to-exposed-credentials/README.human.md",
+      "before": null,
+      "after": "2f2d43ff41ce0bfebec8f4337fd34742ce842370af2636fd128fa2d073cc848f"
+    },
+    {
+      "path": ".claude/skills/comm-respond-to-exposed-credentials/README.human.md",
+      "source": "harness/common/skills/comm-respond-to-exposed-credentials/README.human.md",
+      "before": null,
+      "after": "2f2d43ff41ce0bfebec8f4337fd34742ce842370af2636fd128fa2d073cc848f"
+    },
+    {
+      "path": ".agents/skills/comm-respond-to-exposed-credentials/SKILL.md",
+      "source": "harness/common/skills/comm-respond-to-exposed-credentials/SKILL.md",
+      "before": null,
+      "after": "a74a03b93e9fec5aa1cead1d9c67b8889ec54cd3392b48c5f7567eab40254e5b"
+    },
+    {
+      "path": ".claude/skills/comm-respond-to-exposed-credentials/SKILL.md",
+      "source": "harness/common/skills/comm-respond-to-exposed-credentials/SKILL.md",
+      "before": null,
+      "after": "a74a03b93e9fec5aa1cead1d9c67b8889ec54cd3392b48c5f7567eab40254e5b"
+    },
+    {
+      "path": ".agents/skills/comm-secure-http-integrations/README.human.md",
+      "source": "harness/common/skills/comm-secure-http-integrations/README.human.md",
+      "before": null,
+      "after": "09cd505f48417e80ea231f0dbe8f1293274477a1ee84a8ca0b40a8461d345380"
+    },
+    {
+      "path": ".claude/skills/comm-secure-http-integrations/README.human.md",
+      "source": "harness/common/skills/comm-secure-http-integrations/README.human.md",
+      "before": null,
+      "after": "09cd505f48417e80ea231f0dbe8f1293274477a1ee84a8ca0b40a8461d345380"
+    },
+    {
+      "path": ".agents/skills/comm-secure-http-integrations/SKILL.md",
+      "source": "harness/common/skills/comm-secure-http-integrations/SKILL.md",
+      "before": null,
+      "after": "b0b05db711def98910ab7f00c5a89911fdc4623a33b4604f2445382417f35d2c"
+    },
+    {
+      "path": ".claude/skills/comm-secure-http-integrations/SKILL.md",
+      "source": "harness/common/skills/comm-secure-http-integrations/SKILL.md",
+      "before": null,
+      "after": "b0b05db711def98910ab7f00c5a89911fdc4623a33b4604f2445382417f35d2c"
+    },
+    {
+      "path": ".agents/skills/comm-secure-http-integrations/references/README.human.md",
+      "source": "harness/common/skills/comm-secure-http-integrations/references/README.human.md",
+      "before": null,
+      "after": "b02de10ba484532e43efae14c8742a21b824b4ba928e56073edeb3c4cdd7a287"
+    },
+    {
+      "path": ".claude/skills/comm-secure-http-integrations/references/README.human.md",
+      "source": "harness/common/skills/comm-secure-http-integrations/references/README.human.md",
+      "before": null,
+      "after": "b02de10ba484532e43efae14c8742a21b824b4ba928e56073edeb3c4cdd7a287"
+    },
+    {
+      "path": ".agents/skills/comm-secure-http-integrations/references/verification.md",
+      "source": "harness/common/skills/comm-secure-http-integrations/references/verification.md",
+      "before": null,
+      "after": "d726c303786b306b2b5d744eefa0dc230c227e2fee28da06db9a60877f1b8798"
+    },
+    {
+      "path": ".claude/skills/comm-secure-http-integrations/references/verification.md",
+      "source": "harness/common/skills/comm-secure-http-integrations/references/verification.md",
+      "before": null,
+      "after": "d726c303786b306b2b5d744eefa0dc230c227e2fee28da06db9a60877f1b8798"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "51d8ebdde8b72bac17b935865cd8ce5d458df6992e282f1c5caa0e89c0638ae6"
+}

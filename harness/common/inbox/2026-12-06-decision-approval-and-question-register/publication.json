@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-06-decision-approval-and-question-register",
+  "canonical": [
+    {
+      "path": "harness/common/rules/comm-user-owned-entrypoints.md",
+      "before": "2363160b4ac4c3a938a4efef9b08e75a5008ddda2da9f42fb87fbee98a9829ee",
+      "after": "261d0523cd9a12edcd2a0b232462a91342a9d13285a509b9b61529a1e3ab917a"
+    },
+    {
+      "path": "harness/common/skills/comm-agree-decisions/SKILL.md",
+      "before": null,
+      "after": "d78d159ab28aedf69243e6a8f1a906035eded4132cf1f6633a617c0f296102ee"
+    },
+    {
+      "path": "harness/common/skills/comm-agree-decisions/references/route-documents.md",
+      "before": null,
+      "after": "8746fc5febb1095deae57ad2de472f1e5888386c938987296d6a46552794e660"
+    },
+    {
+      "path": "harness/common/skills/comm-agree-decisions/references/temporary-register.md",
+      "before": null,
+      "after": "6d258973277a9677a3d69f6ddbf030eb11d6772560309c9bb757c435dfb6b1e5"
+    },
+    {
+      "path": "harness/common/skills/comm-agree-decisions/README.human.md",
+      "before": null,
+      "after": "97b075bbae0169c9b936013e31b8e1d17839b70fcffbecb20afe856d3a750b9f"
+    },
+    {
+      "path": "harness/common/skills/comm-agree-decisions/references/README.human.md",
+      "before": null,
+      "after": "5bc63277a71061caaf3e979c1261cd61a6494ffa869e10c158eee0785aebc6b4"
+    }
+  ],
+  "working": [
+    {
+      "path": ".claude/rules/comm-user-owned-entrypoints.md",
+      "source": "harness/common/rules/comm-user-owned-entrypoints.md",
+      "before": "2363160b4ac4c3a938a4efef9b08e75a5008ddda2da9f42fb87fbee98a9829ee",
+      "after": "261d0523cd9a12edcd2a0b232462a91342a9d13285a509b9b61529a1e3ab917a"
+    },
+    {
+      "path": ".agents/skills/comm-agree-decisions/SKILL.md",
+      "source": "harness/common/skills/comm-agree-decisions/SKILL.md",
+      "before": null,
+      "after": "d78d159ab28aedf69243e6a8f1a906035eded4132cf1f6633a617c0f296102ee"
+    },
+    {
+      "path": ".claude/skills/comm-agree-decisions/SKILL.md",
+      "source": "harness/common/skills/comm-agree-decisions/SKILL.md",
+      "before": null,
+      "after": "d78d159ab28aedf69243e6a8f1a906035eded4132cf1f6633a617c0f296102ee"
+    },
+    {
+      "path": ".agents/skills/comm-agree-decisions/references/route-documents.md",
+      "source": "harness/common/skills/comm-agree-decisions/references/route-documents.md",
+      "before": null,
+      "after": "8746fc5febb1095deae57ad2de472f1e5888386c938987296d6a46552794e660"
+    },
+    {
+      "path": ".claude/skills/comm-agree-decisions/references/route-documents.md",
+      "source": "harness/common/skills/comm-agree-decisions/references/route-documents.md",
+      "before": null,
+      "after": "8746fc5febb1095deae57ad2de472f1e5888386c938987296d6a46552794e660"
+    },
+    {
+      "path": ".agents/skills/comm-agree-decisions/references/temporary-register.md",
+      "source": "harness/common/skills/comm-agree-decisions/references/temporary-register.md",
+      "before": null,
+      "after": "6d258973277a9677a3d69f6ddbf030eb11d6772560309c9bb757c435dfb6b1e5"
+    },
+    {
+      "path": ".claude/skills/comm-agree-decisions/references/temporary-register.md",
+      "source": "harness/common/skills/comm-agree-decisions/references/temporary-register.md",
+      "before": null,
+      "after": "6d258973277a9677a3d69f6ddbf030eb11d6772560309c9bb757c435dfb6b1e5"
+    },
+    {
+      "path": ".agents/skills/comm-agree-decisions/README.human.md",
+      "source": "harness/common/skills/comm-agree-decisions/README.human.md",
+      "before": null,
+      "after": "97b075bbae0169c9b936013e31b8e1d17839b70fcffbecb20afe856d3a750b9f"
+    },
+    {
+      "path": ".claude/skills/comm-agree-decisions/README.human.md",
+      "source": "harness/common/skills/comm-agree-decisions/README.human.md",
+      "before": null,
+      "after": "97b075bbae0169c9b936013e31b8e1d17839b70fcffbecb20afe856d3a750b9f"
+    },
+    {
+      "path": ".agents/skills/comm-agree-decisions/references/README.human.md",
+      "source": "harness/common/skills/comm-agree-decisions/references/README.human.md",
+      "before": null,
+      "after": "5bc63277a71061caaf3e979c1261cd61a6494ffa869e10c158eee0785aebc6b4"
+    },
+    {
+      "path": ".claude/skills/comm-agree-decisions/references/README.human.md",
+      "source": "harness/common/skills/comm-agree-decisions/references/README.human.md",
+      "before": null,
+      "after": "5bc63277a71061caaf3e979c1261cd61a6494ffa869e10c158eee0785aebc6b4"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "0ae6ddfa85b1557cf9e997d77b1638fbb1e839e36ab0f602d70496ee06c38605"
+}

@@ -1,0 +1,11 @@
+# Соответствие требованиям заявки
+
+| Критерий | Инструкция | Наблюдаемое поведение |
+|---|---|---|
+| 1. Выбор архитектуры | [comm-user-owned-entrypoints.md](candidate/harness/common/rules/comm-user-owned-entrypoints.md), [project-decisions.md](candidate/harness/common/skills/comm-choose-effective-solution/references/project-decisions.md) | Сравнены применимые подходы и существенные последствия, дана рекомендация. Зависимая реализация ждёт явного выбора пользователя. |
+| 2. Единственный вариант и изменение дизайна | [comm-user-owned-entrypoints.md](candidate/harness/common/rules/comm-user-owned-entrypoints.md), [project-decisions.md](candidate/harness/common/skills/comm-choose-effective-solution/references/project-decisions.md) | Объяснено, почему остальные варианты отпали. Изменение вынесено на утверждение. Независимая работа продолжается. Штатный журнал Superpowers сохраняется. |
+| 3. Прямая зависимость | [comm-user-owned-entrypoints.md](candidate/harness/common/rules/comm-user-owned-entrypoints.md), [project-decisions.md](candidate/harness/common/skills/comm-choose-effective-solution/references/project-decisions.md) | Без явного решения или делегации изменение ждёт. В пределах делегации агент действует самостоятельно. Выход из её границ согласуется. |
+| 4. Семь категорий | [SKILL.md](candidate/harness/common/skills/comm-choose-effective-solution/SKILL.md), [project-decisions.md](candidate/harness/common/skills/comm-choose-effective-solution/references/project-decisions.md) | Для каждой применимой категории перечислены варианты, последствия и рекомендация. При зависимости вывода от актуальных технологий проверяются первичные источники. |
+| 5. Последствия отката | [comm-user-owned-entrypoints.md](candidate/harness/common/rules/comm-user-owned-entrypoints.md), [project-decisions.md](candidate/harness/common/skills/comm-choose-effective-solution/references/project-decisions.md) | При обратимом изменении кода отдельно учтены эффекты для пользователей, совместимости и уже записанных данных. Существенная правка ждёт явного согласования. |
+
+Семь категорий ресурса соответствуют предложению: архитектура, репозитории, взаимодействие, хранение, доступ к данным, фоновые задачи и эксплуатация. Порядок записи согласования и формат реестра остаются у действующих владельцев. [proposal.md](proposal.md)

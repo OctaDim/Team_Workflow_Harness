@@ -1,0 +1,47 @@
+{
+  "request": "2026-12-13-group-15-agent-services",
+  "branch": "octadim/harness-union-v3",
+  "base_commit": "d456b302a396fa83f6326ad9fca5158401d246c2",
+  "files": [
+    {
+      "candidate_path": "comm-design-background-tasks/README.human.md",
+      "canonical_baseline_sha256": "2de671c77d39432f3ff47999aa8876cf3ba48a8530d8a77852913b6e5323c038",
+      "candidate_sha256": "2de671c77d39432f3ff47999aa8876cf3ba48a8530d8a77852913b6e5323c038",
+      "destinations": [
+        "harness/common/skills/comm-design-background-tasks/README.human.md",
+        ".agents/skills/comm-design-background-tasks/README.human.md",
+        ".claude/skills/comm-design-background-tasks/README.human.md"
+      ]
+    },
+    {
+      "candidate_path": "comm-design-background-tasks/SKILL.md",
+      "canonical_baseline_sha256": "33bd4ddd56bc87bd692aca9458470448882a40ffa67a8ceacc42c9ab8be8a402",
+      "candidate_sha256": "3314b39c92ac86c523a90adc660aadbd8b5fc1a125003334c43b7384b408d2e6",
+      "destinations": [
+        "harness/common/skills/comm-design-background-tasks/SKILL.md",
+        ".agents/skills/comm-design-background-tasks/SKILL.md",
+        ".claude/skills/comm-design-background-tasks/SKILL.md"
+      ]
+    },
+    {
+      "candidate_path": "comm-design-background-tasks/references/README.human.md",
+      "canonical_baseline_sha256": null,
+      "candidate_sha256": "a9311e958a6105117fafafe9d77adc1d7141cd45e5066427de5f249fdc81c7d9",
+      "destinations": [
+        "harness/common/skills/comm-design-background-tasks/references/README.human.md",
+        ".agents/skills/comm-design-background-tasks/references/README.human.md",
+        ".claude/skills/comm-design-background-tasks/references/README.human.md"
+      ]
+    },
+    {
+      "candidate_path": "comm-design-background-tasks/references/agent-service-lifecycle.md",
+      "canonical_baseline_sha256": null,
+      "candidate_sha256": "3057cd3a72f92b6735f3b1cd34151d5bd2cc4a7937f68a1a141ee1daa46f3d0d",
+      "destinations": [
+        "harness/common/skills/comm-design-background-tasks/references/agent-service-lifecycle.md",
+        ".agents/skills/comm-design-background-tasks/references/agent-service-lifecycle.md",
+        ".claude/skills/comm-design-background-tasks/references/agent-service-lifecycle.md"
+      ]
+    }
+  ]
+}

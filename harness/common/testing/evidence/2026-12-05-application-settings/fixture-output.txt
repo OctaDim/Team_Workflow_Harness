@@ -1,0 +1,5 @@
+Первичный запуск двух процессов и изменения через TOML, админку и SQL подтверждены.
+После общего рестарта в обоих процессах: {"transport": {"host": "relay-b", "port": 587}, "notification": {"delay_seconds": 45, "max_attempts": 8, "digest_hours": 12}}
+Полный экспорт, изменение трёх значений и полный импорт: {"delay_seconds": 45, "digest_hours": 12, "max_attempts": 8}
+Выборочный экспорт: {"max_attempts": 8} После двух вариантов выборочного импорта: {"delay_seconds": 52, "max_attempts": 8, "digest_hours": 12}
+PASS /tmp/settings-skill-5hq8s60k/fixture/run-iho1gl7c

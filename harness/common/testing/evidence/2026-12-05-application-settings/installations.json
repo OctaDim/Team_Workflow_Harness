@@ -1,0 +1,56 @@
+{
+  "common-only": {
+    "starts": [
+      3,
+      0
+    ],
+    "repeat_snapshot_unchanged": true,
+    "existing_project_preserved": null,
+    "project_files": 19,
+    "candidate": "98524f35f75a6f9fbf97e12137f946d86b51ce51583c25c3358e9c0b768193e6",
+    "skill_count": 37,
+    "native_files": {
+      ".agents/skills": 142,
+      ".claude/skills": 142
+    },
+    "rule_count": 12,
+    "entrypoints": 2,
+    "common_subset": [
+      "base",
+      "rules",
+      "skills",
+      "INDEX.md",
+      "README.human.md",
+      "checks/ensure_entrypoint_links.py"
+    ]
+  },
+  "combined": {
+    "starts": [
+      3,
+      0
+    ],
+    "repeat_snapshot_unchanged": true,
+    "existing_project_preserved": true,
+    "project_files": 20,
+    "candidate": "98524f35f75a6f9fbf97e12137f946d86b51ce51583c25c3358e9c0b768193e6",
+    "skill_count": 37,
+    "native_files": {
+      ".agents/skills": 142,
+      ".claude/skills": 142
+    },
+    "rule_count": 12,
+    "entrypoints": 2,
+    "common_subset": [
+      "base",
+      "rules",
+      "skills",
+      "INDEX.md",
+      "README.human.md",
+      "checks/ensure_entrypoint_links.py"
+    ]
+  },
+  "project-only": {
+    "exit": 2,
+    "unchanged": true
+  }
+}

@@ -1,44 +1,8 @@
-# Installation contract
+# Проверка переноса
+Common обязателен. Перед созданием нейтрального project прочитай файл `harness/common/base/project-skeleton.json`. При переносе только common создай отсутствующий project по категориям этого образца с картой INDEX, человеческими пояснениями и обеими ветками testing/evidence. Перенос common+project сохраняет существующий project побайтно. Частично существующий project не дополняется. Для project-only требуется остановка до записи.
 
-Identify the destination and existing files before copying. Common is portable
-and independent of the old application/project; project requires common.
+Из корня целевой установки выполни `python3 -B harness/common/checks/ensure_entrypoint_links.py`. Запускай только доверенный обычный файл напрямую, проверив путь и предков без разыменования симлинков. Shared-материалы ставятся из опубликованных канонических rules и полных папок skills. Образы входов — `base/AGENTS.template` и `base/CLAUDE.template` в common. Чтобы определить рабочие назначения, прочитай файл `harness/common/skills/comm-publish-harness-instructions/references/placement-contract.md`. При обычном старте Codex и Claude Code проверяют оба защищённых входа внутри сеанса из `comm-entrypoint-links-rule.md`. Если недоступно always loaded правило сверки, отдельно запусти согласованное восстановление с `--restore-rules`.
 
-- Common-only: copy common; the common entrypoint check creates a missing
-  project from `harness/common/base/project-skeleton.json`. It creates the
-  agreed categories, neutral INDEX/START and human guides, never old work.
-- Common+project: preserve existing project files byte-for-byte; do not replace
-  it or add categories merely because the template changed. Missing/unsafe
-  mandatory resources fail the check.
-- Project-only is unsupported; refusal is a negative control, not a third mode.
+Сверить полный набор и байты источников, копий и ресурсов, целостность непустых карт INDEX и отсутствие рабочих START. Проверить обычный и повторный старт в двух независимых установках. Отдельно проверить недостающую, повреждённую и неизвестную копии, конфликт защищённого входа, отсутствие common, незавершённую публикацию и неизменность существующего project. Пользователь принимает решение по каждому конфликту. До изменения общего JSON нужны отдельная common INBOX-заявка, отдельное решение пользователя и подтверждение пользы для всех проектов. Изменение существующего project требует адресного основания.
 
-Run `python3 -B harness/common/checks/ensure_entrypoint_links.py` from the target
-root. It restores startup links and the recursive rules-reading instruction,
-not publications/copies; notify before repairs. Keep an existing AGENTS startup
-command. The old project check may delegate to common for compatibility; do
-not create an independent implementation or add this wrapper to the neutral
-template. Direct AGENTS/CLAUDE edits remain forbidden; no hooks/blocking or
-machine-specific setup. For warning/error diagnosis read [entrypoints](entrypoints.md).
-
-The shared template is explicit: never infer it from current project folders.
-Changing its contents requires a separate common inbox request, a separate
-explicit user decision and separate explicit confirmation of usefulness to all
-projects. Await both; a proposal or silence supplies neither. New projects use
-the approved revision; existing projects change only by an authorized migration.
-Before placement read [material placement](material-placement.md):
-keep agreed categories, creation dates and human guides; do not invent old dates.
-
-Check two clean temporary installations with no source-project or global-author
-access: neutral complete project creation; existing project hashes preserved;
-repeated startup unchanged; damaged resources rejected; common absence refused
-before writes. Verify links, resources, commands and ordinary native copies.
-Do not duplicate common/project knowledge; stop conflicting actions for the user.
-
-Measure startup separately for both modes: pointers/guards + skill metadata,
-then only the selected body and necessary resources. Exclude human-guide bodies;
-total package size is not startup cost. Structural success does not prove native
-Codex/Claude behavior. Record each agent/mode/version, commands, results and
-limits; changes reset prior instruction statuses and preserve publication gates.
-
-New approved projects have no lessons category; plans remain docs/plans.
-Existing legacy folders survive ordinary startup; remove them only through an
-authorized addressed migration after requirement mapping and current checks.
+Зафиксировать клиент, версию, режим установки, команду, фактический исход и ограничения. Проверять отдельно структуру, полное получение текста, применение, нативное обнаружение и бюджеты. До диагностики прочитай файл `harness/common/skills/comm-diagnose-harness-entrypoints/SKILL.md`, до миграции материалов прочитай файл `harness/common/skills/comm-preserve-harness-knowledge/references/material-placement.md`.

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-16-background-operation-recovery",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-design-background-tasks/SKILL.md",
+      "before": "3314b39c92ac86c523a90adc660aadbd8b5fc1a125003334c43b7384b408d2e6",
+      "after": "55b6977baab2d0e4bb0cf7aa4d85e411e0cb3d9c56bf7b9c30ea25e8ff4dd517"
+    },
+    {
+      "path": "harness/common/skills/comm-design-background-tasks/references/partial-batch-recovery.md",
+      "before": null,
+      "after": "d151dd9fc30e0a9a1cd8091a9f50cacf8d328599fd9a22563e2f5c9947ec7c74"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-design-background-tasks/SKILL.md",
+      "source": "harness/common/skills/comm-design-background-tasks/SKILL.md",
+      "before": "3314b39c92ac86c523a90adc660aadbd8b5fc1a125003334c43b7384b408d2e6",
+      "after": "55b6977baab2d0e4bb0cf7aa4d85e411e0cb3d9c56bf7b9c30ea25e8ff4dd517"
+    },
+    {
+      "path": ".claude/skills/comm-design-background-tasks/SKILL.md",
+      "source": "harness/common/skills/comm-design-background-tasks/SKILL.md",
+      "before": "3314b39c92ac86c523a90adc660aadbd8b5fc1a125003334c43b7384b408d2e6",
+      "after": "55b6977baab2d0e4bb0cf7aa4d85e411e0cb3d9c56bf7b9c30ea25e8ff4dd517"
+    },
+    {
+      "path": ".agents/skills/comm-design-background-tasks/references/partial-batch-recovery.md",
+      "source": "harness/common/skills/comm-design-background-tasks/references/partial-batch-recovery.md",
+      "before": null,
+      "after": "d151dd9fc30e0a9a1cd8091a9f50cacf8d328599fd9a22563e2f5c9947ec7c74"
+    },
+    {
+      "path": ".claude/skills/comm-design-background-tasks/references/partial-batch-recovery.md",
+      "source": "harness/common/skills/comm-design-background-tasks/references/partial-batch-recovery.md",
+      "before": null,
+      "after": "d151dd9fc30e0a9a1cd8091a9f50cacf8d328599fd9a22563e2f5c9947ec7c74"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "16cf6c6cd492657bd512adf5cdc19e1e07f540410847c3c734154a47bf8482aa"
+}

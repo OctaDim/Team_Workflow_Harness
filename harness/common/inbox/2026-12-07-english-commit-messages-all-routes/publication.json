@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-07-english-commit-messages-all-routes",
+  "canonical": [
+    {
+      "path": "harness/common/rules/comm-task-commit-on-completion.md",
+      "before": "5c6edf318f06b51d29a40e886a823c64519a3c2c3f89e344276fbe48c4186a58",
+      "after": "b1d84c45a4711fce9f4a3da9afce154a32a6c8a04165cbf6078dfcdc4a1c7711"
+    },
+    {
+      "path": "harness/common/skills/comm-commit-task-stages/SKILL.md",
+      "before": "8a9a0383e6265b3d303b8a2adb07c3d270941f4d2113714b3d1b5ffd14c818e5",
+      "after": "637543b1248e5d4a1ba954e391069f1e3eafe0ec2a8682c03196e2bfce9d0bfc"
+    },
+    {
+      "path": "harness/common/skills/comm-commit-task-stages/references/message-transfer.md",
+      "before": "d016cb6a685ac559d147071c3b32b1912a88e00cee8d237b80e64617436be210",
+      "after": "6a45a4f05b80488db11a3ec049d3ad7e21b7f030e9a1055832a7a1c7e1e71e15"
+    }
+  ],
+  "working": [
+    {
+      "path": ".claude/rules/comm-task-commit-on-completion.md",
+      "source": "harness/common/rules/comm-task-commit-on-completion.md",
+      "before": "5c6edf318f06b51d29a40e886a823c64519a3c2c3f89e344276fbe48c4186a58",
+      "after": "b1d84c45a4711fce9f4a3da9afce154a32a6c8a04165cbf6078dfcdc4a1c7711"
+    },
+    {
+      "path": ".agents/skills/comm-commit-task-stages/SKILL.md",
+      "source": "harness/common/skills/comm-commit-task-stages/SKILL.md",
+      "before": "8a9a0383e6265b3d303b8a2adb07c3d270941f4d2113714b3d1b5ffd14c818e5",
+      "after": "637543b1248e5d4a1ba954e391069f1e3eafe0ec2a8682c03196e2bfce9d0bfc"
+    },
+    {
+      "path": ".claude/skills/comm-commit-task-stages/SKILL.md",
+      "source": "harness/common/skills/comm-commit-task-stages/SKILL.md",
+      "before": "8a9a0383e6265b3d303b8a2adb07c3d270941f4d2113714b3d1b5ffd14c818e5",
+      "after": "637543b1248e5d4a1ba954e391069f1e3eafe0ec2a8682c03196e2bfce9d0bfc"
+    },
+    {
+      "path": ".agents/skills/comm-commit-task-stages/references/message-transfer.md",
+      "source": "harness/common/skills/comm-commit-task-stages/references/message-transfer.md",
+      "before": "d016cb6a685ac559d147071c3b32b1912a88e00cee8d237b80e64617436be210",
+      "after": "6a45a4f05b80488db11a3ec049d3ad7e21b7f030e9a1055832a7a1c7e1e71e15"
+    },
+    {
+      "path": ".claude/skills/comm-commit-task-stages/references/message-transfer.md",
+      "source": "harness/common/skills/comm-commit-task-stages/references/message-transfer.md",
+      "before": "d016cb6a685ac559d147071c3b32b1912a88e00cee8d237b80e64617436be210",
+      "after": "6a45a4f05b80488db11a3ec049d3ad7e21b7f030e9a1055832a7a1c7e1e71e15"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "7f5acefbaeec8edb30f5d3b0503a8627c6d780c3e0a1aeb1bc5678f72f4ee658"
+}

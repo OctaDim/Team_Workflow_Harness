@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-13-group-18-offline-sync",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-design-offline-sync/README.human.md",
+      "before": null,
+      "after": "02412c0f317e9064ba6e4e9412252c8cb2c61845d46002827fbab5642e02f4b9"
+    },
+    {
+      "path": "harness/common/skills/comm-design-offline-sync/SKILL.md",
+      "before": null,
+      "after": "2934d79dbcf773c0580da898cfb25b045ee6b44909d587b60ed53c55b8241dda"
+    },
+    {
+      "path": "harness/common/skills/comm-design-offline-sync/references/README.human.md",
+      "before": null,
+      "after": "976fcf330c57a9a8289ae01af85cb7894c1f915d61c1d0291b65d20862bf7dae"
+    },
+    {
+      "path": "harness/common/skills/comm-design-offline-sync/references/offline-behavior.md",
+      "before": null,
+      "after": "86862696a85d4cd5c03ce598083f8a162a1140c9b004e4bb5e12adb084b1c517"
+    },
+    {
+      "path": "harness/common/skills/comm-design-offline-sync/references/sync-queue.md",
+      "before": null,
+      "after": "a40b81c357ebe6fd55ea0272b65b8dbe6148e300670b256d057e312a455c4e7e"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-design-offline-sync/README.human.md",
+      "source": "harness/common/skills/comm-design-offline-sync/README.human.md",
+      "before": null,
+      "after": "02412c0f317e9064ba6e4e9412252c8cb2c61845d46002827fbab5642e02f4b9"
+    },
+    {
+      "path": ".claude/skills/comm-design-offline-sync/README.human.md",
+      "source": "harness/common/skills/comm-design-offline-sync/README.human.md",
+      "before": null,
+      "after": "02412c0f317e9064ba6e4e9412252c8cb2c61845d46002827fbab5642e02f4b9"
+    },
+    {
+      "path": ".agents/skills/comm-design-offline-sync/SKILL.md",
+      "source": "harness/common/skills/comm-design-offline-sync/SKILL.md",
+      "before": null,
+      "after": "2934d79dbcf773c0580da898cfb25b045ee6b44909d587b60ed53c55b8241dda"
+    },
+    {
+      "path": ".claude/skills/comm-design-offline-sync/SKILL.md",
+      "source": "harness/common/skills/comm-design-offline-sync/SKILL.md",
+      "before": null,
+      "after": "2934d79dbcf773c0580da898cfb25b045ee6b44909d587b60ed53c55b8241dda"
+    },
+    {
+      "path": ".agents/skills/comm-design-offline-sync/references/README.human.md",
+      "source": "harness/common/skills/comm-design-offline-sync/references/README.human.md",
+      "before": null,
+      "after": "976fcf330c57a9a8289ae01af85cb7894c1f915d61c1d0291b65d20862bf7dae"
+    },
+    {
+      "path": ".claude/skills/comm-design-offline-sync/references/README.human.md",
+      "source": "harness/common/skills/comm-design-offline-sync/references/README.human.md",
+      "before": null,
+      "after": "976fcf330c57a9a8289ae01af85cb7894c1f915d61c1d0291b65d20862bf7dae"
+    },
+    {
+      "path": ".agents/skills/comm-design-offline-sync/references/offline-behavior.md",
+      "source": "harness/common/skills/comm-design-offline-sync/references/offline-behavior.md",
+      "before": null,
+      "after": "86862696a85d4cd5c03ce598083f8a162a1140c9b004e4bb5e12adb084b1c517"
+    },
+    {
+      "path": ".claude/skills/comm-design-offline-sync/references/offline-behavior.md",
+      "source": "harness/common/skills/comm-design-offline-sync/references/offline-behavior.md",
+      "before": null,
+      "after": "86862696a85d4cd5c03ce598083f8a162a1140c9b004e4bb5e12adb084b1c517"
+    },
+    {
+      "path": ".agents/skills/comm-design-offline-sync/references/sync-queue.md",
+      "source": "harness/common/skills/comm-design-offline-sync/references/sync-queue.md",
+      "before": null,
+      "after": "a40b81c357ebe6fd55ea0272b65b8dbe6148e300670b256d057e312a455c4e7e"
+    },
+    {
+      "path": ".claude/skills/comm-design-offline-sync/references/sync-queue.md",
+      "source": "harness/common/skills/comm-design-offline-sync/references/sync-queue.md",
+      "before": null,
+      "after": "a40b81c357ebe6fd55ea0272b65b8dbe6148e300670b256d057e312a455c4e7e"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "1ea68936672c04decc184bbd345aa3cf0d0cb5f8fe96b068f85ca3b8ddef0c39"
+}

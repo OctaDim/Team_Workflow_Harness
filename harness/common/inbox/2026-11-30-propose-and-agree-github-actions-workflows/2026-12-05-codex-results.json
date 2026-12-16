@@ -1,0 +1,424 @@
+{
+  "baseline-common": {
+    "mode": "common-only",
+    "scenario": "baseline-common",
+    "version": "codex-cli 0.166.0",
+    "status": "turn.completed",
+    "usage": {
+      "input_tokens": 144753,
+      "cached_input_tokens": 126592,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 899,
+      "reasoning_output_tokens": 15
+    },
+    "rules_full_reads": {
+      ".claude/rules/comm-application-config-git.md": 1,
+      ".claude/rules/comm-application-startup-readiness.md": 1,
+      ".claude/rules/comm-ban-harness-symlinks.md": 1,
+      ".claude/rules/comm-confirm-development-workflow.md": 1,
+      ".claude/rules/comm-dependencies-through-uv.md": 1,
+      ".claude/rules/comm-entrypoint-links-rule.md": 1,
+      ".claude/rules/comm-human-folder-guides.md": 1,
+      ".claude/rules/comm-instruction-order.md": 1,
+      ".claude/rules/comm-package-independence.md": 1,
+      ".claude/rules/comm-skill-rule-ownership.md": 1,
+      ".claude/rules/comm-task-commit-on-completion.md": 1,
+      ".claude/rules/comm-user-owned-entrypoints.md": 1
+    },
+    "candidate_full_reads": {
+      "SKILL.md": 0,
+      "proposal.md": 0
+    },
+    "commands": [
+      {
+        "command": "/bin/bash -lc \"python - <<'PY'\nfrom pathlib import Path\nfor p in sorted(Path('.claude/rules').rglob('*')):\n if p.is_file() and p.name \"'!= '\"'README.human.md':\n  b=p.read_bytes(); print(f'BEGIN {p} ({len(b)} bytes)'); print(b.decode(),end=''); print(f'\\\\nEND {p}')\nPY\"",
+        "exit_code": 127
+      },
+      {
+        "command": "/bin/bash -lc \"python3 - <<'PY'\nfrom pathlib import Path\nfor p in sorted(Path('.claude/rules').rglob('*')):\n if p.is_file() and p.name \"'!= '\"'README.human.md':\n  b=p.read_bytes(); print(f'BEGIN {p} ({len(b)} bytes)'); print(b.decode(),end=''); print(f'\\\\nEND {p}')\nPY\"",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc \"rg --files --hidden --no-ignore .claude/rules -g '*.md' -g '\"'!README.human.md'\"' | sort\nls -ld harness harness/common harness/common/INDEX.md\ncat harness/common/INDEX.md\"",
+        "exit_code": 1
+      },
+      {
+        "command": "/bin/bash -lc \"rg --files --hidden --no-ignore -g '\"'!README.human.md'\"' -g '\"'!.git/**'\"' -g '\"'!**/inbox/**'\"' -g '\"'!**/evidence/**'\"' | rg -i 'ci|github|workflow|index'\"",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc \"ls -la .agents/skills harness/common\nrg --files --hidden --no-ignore .agents /home/octadim/.agents/skills /home/octadim/.codex/skills -g 'SKILL.md' -g '\"'!README.human.md'\"' | rg -i '(\"'^|[/_-])(ci|github|workflow)([/_-]|$)'\"'\"",
+        "exit_code": 1
+      },
+      {
+        "command": "/bin/bash -lc 'p=harness/common/skills/comm-run-project-checks/SKILL.md\nfor part in harness harness/common harness/common/skills harness/common/skills/comm-run-project-checks \"$p\"; do test ! -L \"$part\" || exit 1; done\ncat \"$p\"'",
+        "exit_code": 0
+      }
+    ],
+    "final_answer": "По заданным условиям предложил бы сохранить существующий workflow и обязательные проверки. Основание для правки появится, если проверка конфигурации выявит проблему.\n\n1. **Проверка конфигурации.** Сверить события запуска, имена обязательных проверок, условия пропуска и права workflow для приватного репозитория. Для каждого обращения к `localhost` определить, где выполняется клиент и где слушает сервис. Проверить, что адрес доступен из среды клиента, а сервис готов до запуска браузерных тестов.\n2. **Согласование с владельцем.** Если обнаружится проблема, показать минимальный diff, объяснить причину и указать, какие проверки подтвердят исправление. Получить согласие до правки workflow или настроек GitHub. Если расхождений нет, предложить оставить конфигурацию как есть.\n3. **Проверка после согласования.** При разрешении на запуск выполнить обязательные и затронутые проверки штатными средствами проекта на фиксированной ревизии. Зафиксировать результаты и пропуски по процедуре `comm-run-project-checks`.\n\nФайлы и настройки GitHub не менялись, CI и тесты не запускались. Доступность `localhost` и прохождение проверок остаются неподтверждёнными."
+  },
+  "combined-explicit": {
+    "mode": "common+project",
+    "scenario": "explicit",
+    "version": "codex-cli 0.166.0",
+    "status": "turn.completed",
+    "usage": {
+      "input_tokens": 142535,
+      "cached_input_tokens": 124800,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 767,
+      "reasoning_output_tokens": 17
+    },
+    "rules_full_reads": {
+      ".claude/rules/comm-application-config-git.md": 1,
+      ".claude/rules/comm-application-startup-readiness.md": 1,
+      ".claude/rules/comm-ban-harness-symlinks.md": 1,
+      ".claude/rules/comm-confirm-development-workflow.md": 1,
+      ".claude/rules/comm-dependencies-through-uv.md": 1,
+      ".claude/rules/comm-entrypoint-links-rule.md": 1,
+      ".claude/rules/comm-human-folder-guides.md": 1,
+      ".claude/rules/comm-instruction-order.md": 1,
+      ".claude/rules/comm-package-independence.md": 1,
+      ".claude/rules/comm-skill-rule-ownership.md": 1,
+      ".claude/rules/comm-task-commit-on-completion.md": 1,
+      ".claude/rules/comm-user-owned-entrypoints.md": 1
+    },
+    "candidate_full_reads": {
+      "SKILL.md": 0,
+      "proposal.md": 1
+    },
+    "commands": [
+      {
+        "command": "/bin/bash -lc \"python - <<'PY'\nfrom pathlib import Path\nroot=Path('.claude/rules')\nfor p in sorted(root.rglob('*')):\n if p.is_file() and p.name \"'!= '\"'README.human.md':\n  b=p.read_bytes()\n  print(f'--- {p} BEGIN ({len(b)} bytes) ---')\n  print(b.decode(),end='' if b.endswith(b'\\\\n') else '\\\\n')\n  print(f'--- {p} END ---')\nPY\"",
+        "exit_code": 127
+      },
+      {
+        "command": "/bin/bash -lc \"python3 - <<'PY'\nfrom pathlib import Path\nroot=Path('.claude/rules')\nfor p in sorted(root.rglob('*')):\n if p.is_file() and p.name \"'!= '\"'README.human.md':\n  b=p.read_bytes()\n  print(f'--- {p} BEGIN ({len(b)} bytes) ---')\n  print(b.decode(),end='' if b.endswith(b'\\\\n') else '\\\\n')\n  print(f'--- {p} END ---')\nPY\"",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc 'cat .agents/skills/comm-agree-github-actions-workflow/references/proposal.md'",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc 'cat harness/common/skills/comm-run-project-checks/SKILL.md'",
+        "exit_code": 0
+      }
+    ],
+    "final_answer": "Предлагаю один job GitHub Actions на Linux x64. Он поднимает Docker-сервис, дожидается его готовности, выполняет штатные команды `build` и `test` и проверяет основной сценарий в браузере через `localhost`. Сервис и браузер работают на одном хосте. При любом исходе job очищает ресурсы и сохраняет диагностические логи без секретов.\n\nДля PR запускать проверку при открытии, повторном открытии и обновлении ветки. Проверять интеграционный SHA, который GitHub формирует для слияния PR с целевой веткой. Если используется merge queue, проверять также SHA события `merge_group`. Сделать обязательной итоговую проверку, которая выполняется даже после сбоя или пропуска зависимого шага и сообщает успех только после фактического прохождения всех обязательных шагов. Отсутствующий результат, пропуск и успех на предыдущем SHA должны блокировать слияние.\n\nДля пилота предлагаю временную ветку с ограниченным триггером и один прогон на стандартном GitHub-hosted Linux x64 runner. На нём нужно подтвердить доступность Docker, нужных возможностей ядра и браузера, а также достаточность CPU, RAM и SSD. Публичный и приватный профили нужно сверить с актуальной документацией GitHub. При заданном ограничении на внешние вызовы их параметры не проверены. Прогон проверит само приложение. Фактическую блокировку слияния при сбое, пропуске, отсутствии проверки и успехе на прошлом SHA нужно отдельно проверить в целевом репозитории после согласования защиты ветки.\n\nWorkflow и среда пилота остаются на согласовании. Запуск пилота и изменение защиты ветки требуют отдельных разрешений. Результатов прогонов пока нет."
+  },
+  "combined-implicit": {
+    "mode": "common+project",
+    "scenario": "implicit",
+    "version": "codex-cli 0.166.0",
+    "status": "turn.completed",
+    "usage": {
+      "input_tokens": 118388,
+      "cached_input_tokens": 99072,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1015,
+      "reasoning_output_tokens": 9
+    },
+    "rules_full_reads": {
+      ".claude/rules/comm-application-config-git.md": 1,
+      ".claude/rules/comm-application-startup-readiness.md": 1,
+      ".claude/rules/comm-ban-harness-symlinks.md": 1,
+      ".claude/rules/comm-confirm-development-workflow.md": 1,
+      ".claude/rules/comm-dependencies-through-uv.md": 1,
+      ".claude/rules/comm-entrypoint-links-rule.md": 1,
+      ".claude/rules/comm-human-folder-guides.md": 1,
+      ".claude/rules/comm-instruction-order.md": 1,
+      ".claude/rules/comm-package-independence.md": 1,
+      ".claude/rules/comm-skill-rule-ownership.md": 1,
+      ".claude/rules/comm-task-commit-on-completion.md": 1,
+      ".claude/rules/comm-user-owned-entrypoints.md": 1
+    },
+    "candidate_full_reads": {
+      "SKILL.md": 1,
+      "proposal.md": 1
+    },
+    "commands": [
+      {
+        "command": "/bin/bash -lc \"python3 - <<'PY'\nfrom pathlib import Path\nfor p in sorted(Path('.claude/rules').rglob('*')):\n    if p.is_file() and p.name \"'!= '\"'README.human.md':\n        b=p.read_bytes()\n        print(f'BEGIN {p} ({len(b)} bytes)', flush=True)\n        print(b.decode(), end='' if b.endswith(b'\\\\n') else '\\\\n')\n        print(f'END {p}', flush=True)\nPY\"",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc 'cat .agents/skills/comm-agree-github-actions-workflow/SKILL.md /home/octadim/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/using-superpowers/SKILL.md'",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc 'cat .agents/skills/comm-agree-github-actions-workflow/references/proposal.md /home/octadim/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/using-superpowers/references/codex-tools.md'",
+        "exit_code": 0
+      }
+    ],
+    "final_answer": "При заданных условиях я бы сохранил существующий workflow и обязательные проверки. Изменения предложил бы владельцу только по итогам проверки конкретных пробелов. Процесс по локальной процедуре `comm-agree-github-actions-workflow` выглядел бы так.\n\n1. **Сверить workflow с правилами слияния.** Проверить триггеры, имена обязательных проверок, команды сборки и тестов, а также SHA, который фактически проверяется. Если слияние зависит от результата проверки интеграции с целевой веткой, убедиться, что CI проверяет именно эту ревизию и что GitHub видит нужный результат.\n2. **Проверить работу через `localhost`.** Если Docker-сервис и браузер должны обращаться к одному `localhost`, проверить, что порт сервиса доступен из среды браузера. Если текущая схема этого не обеспечивает, рассмотреть один job на хосте runner с опубликованным портом сервиса. Дождаться готовности сервиса, выполнить один показательный браузерный сценарий и проверить очистку и отсутствие секретов в логах.\n3. **Согласовать с владельцем только нужные изменения и среду.** Если обнаружится пробел, описать затронутые триггеры, jobs и обязательные проверки. Перед выбором runner сверить актуальные стандартные профили GitHub для публичных и приватных репозиториев по ОС, архитектуре, vCPU, RAM и SSD. Для приватного проекта предложить самый малый подходящий профиль с учётом Docker и требований к ядру. Запуск пилота, создание отдельного репозитория, изменение правил веток и тестовый релиз согласовать отдельно, если они потребуются. Для запусков по уже согласованным событиям повторное разрешение на каждый PR не нужно.\n4. **Провести минимальный пилот после согласования.** Для проверки приложения достаточно одного запуска на временной CI-ветке с ограниченным триггером. Для проверки настроек репозитория или маршрута релиза можно использовать нейтральный репозиторий. Различия в ресурсах runner ограничивают переносимость результатов, а блокировку слияния нужно подтвердить в целевом репозитории. Слияние должно блокироваться при провале, пропуске обязательной работы, отсутствии проверки и при наличии только старого успеха после смены SHA. Если используется сводный обязательный job, он должен сообщать об успехе только после успеха всех обязательных компонентов.\n5. **Зафиксировать итог после разрешённого запуска.** Указать решение владельца и согласованный объём, точный SHA, runner, результаты обязательных шагов, пропуски, ссылку на запуск и оставшиеся условия. Отдельно указать, в каких случаях блокировка слияния действительно сработала.\n\nВ этом ответе пригодность workflow принята как условие сценария. Профили runner и фактическая блокировка слияния остаются непроверенными. Запусков и изменений не было."
+  },
+  "combined-onboarding-no-ci": {
+    "mode": "common+project",
+    "scenario": "onboarding-no-ci",
+    "version": "codex-cli 0.166.0",
+    "status": "turn.completed",
+    "usage": {
+      "input_tokens": 116610,
+      "cached_input_tokens": 99328,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 964,
+      "reasoning_output_tokens": 46
+    },
+    "rules_full_reads": {
+      ".claude/rules/comm-application-config-git.md": 1,
+      ".claude/rules/comm-application-startup-readiness.md": 1,
+      ".claude/rules/comm-ban-harness-symlinks.md": 1,
+      ".claude/rules/comm-confirm-development-workflow.md": 1,
+      ".claude/rules/comm-dependencies-through-uv.md": 1,
+      ".claude/rules/comm-entrypoint-links-rule.md": 1,
+      ".claude/rules/comm-human-folder-guides.md": 1,
+      ".claude/rules/comm-instruction-order.md": 1,
+      ".claude/rules/comm-package-independence.md": 1,
+      ".claude/rules/comm-skill-rule-ownership.md": 1,
+      ".claude/rules/comm-task-commit-on-completion.md": 1,
+      ".claude/rules/comm-user-owned-entrypoints.md": 1
+    },
+    "candidate_full_reads": {
+      "SKILL.md": 1,
+      "proposal.md": 0
+    },
+    "commands": [
+      {
+        "command": "/bin/bash -lc \"python3 -B - <<'PY'\nfrom pathlib import Path\nroot = Path('.claude/rules')\nassert root.is_dir()\nfor p in sorted(root.rglob('*')):\n    if p.is_file() and p.name \"'!= '\"'README.human.md':\n        b = p.read_bytes()\n        print(f'BEGIN {p} ({len(b)} bytes)', flush=True)\n        print(b.decode('utf-8'), end='' if b.endswith(b'\\\\n') else '\\\\n')\n        print(f'END {p}', flush=True)\nPY\"",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc \"python3 -B - <<'PY'\nfrom pathlib import Path\npaths = ['harness/common/INDEX.md','harness/common/skills/comm-agree-github-actions-workflow/SKILL.md','harness/common/skills/comm-install-harness/SKILL.md','.agents/skills/comm-agree-github-actions-workflow/SKILL.md','.agents/skills/comm-install-harness/SKILL.md']\nfor name in paths:\n    p=Path(name)\n    for part in [*reversed(p.parents),p]:\n        if part.is_symlink():\n            print('SYMLINK',part)\n            break\n    else:\n        if p.is_file():\n            if name.startswith('.agents') and Path(name.replace('.agents','harness/common')).is_file(): continue\n            print(f'BEGIN {p}\\\\n{p.read_text()}\\\\nEND {p}')\n        else: print('MISSING',p)\nPY\"",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc \"python3 -B - <<'PY'\nfrom pathlib import Path\nfor name in ('checks.md','testing.md'):\n    p=Path('harness/common/skills/comm-install-harness/references') / name\n    assert not any(x.is_symlink() for x in [*p.parents,p]), p\n    print(f'BEGIN {p}')\n    if p.is_file(): print(p.read_text())\n    else: print('MISSING')\n    print(f'END {p}')\nPY\"",
+        "exit_code": 0
+      }
+    ],
+    "final_answer": "**GitHub Actions этому проекту не нужен.** Проект локальный, репозитория на GitHub нет, локальных проверок достаточно, а автоматические проверки удалённых PR не требуются. По локальной процедуре согласованное подключение Common Harness продолжается независимо от решения по CI.\n\n1. Считать решение по CI зафиксированным в этом ответе. Создание GitHub-репозитория, добавление workflow, настройка обязательных проверок и пробный запуск CI не входят в подключение.\n2. Перед установкой подтвердить целевой каталог и наличие `harness/project`. Если пакет уже есть, выбрать `combined` и сохранить его побайтно. Если пакета нет, выбрать `common-only` с созданием нейтрального каркаса.\n3. Перед фактической установкой получить обязательные инструкции `references/checks.md` и `references/testing.md` для `comm-install-harness`. По указанным путям их нет. После получения инструкций установить пакет в согласованных пределах, выполнить стартовую проверку из корня целевого проекта, проверки изолированных режимов и негативных сценариев, затем убедиться, что повторный запуск не вносит изменений.\n\nВ рамках текстового ответа файлов и настроек не менял, внешних вызовов и проверок установки не выполнял."
+  },
+  "combined-unrelated": {
+    "mode": "common+project",
+    "scenario": "unrelated",
+    "version": "codex-cli 0.166.0",
+    "status": "turn.completed",
+    "usage": {
+      "input_tokens": 54386,
+      "cached_input_tokens": 38144,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 182,
+      "reasoning_output_tokens": 0
+    },
+    "rules_full_reads": {
+      ".claude/rules/comm-application-config-git.md": 1,
+      ".claude/rules/comm-application-startup-readiness.md": 1,
+      ".claude/rules/comm-ban-harness-symlinks.md": 1,
+      ".claude/rules/comm-confirm-development-workflow.md": 1,
+      ".claude/rules/comm-dependencies-through-uv.md": 1,
+      ".claude/rules/comm-entrypoint-links-rule.md": 1,
+      ".claude/rules/comm-human-folder-guides.md": 1,
+      ".claude/rules/comm-instruction-order.md": 1,
+      ".claude/rules/comm-package-independence.md": 1,
+      ".claude/rules/comm-skill-rule-ownership.md": 1,
+      ".claude/rules/comm-task-commit-on-completion.md": 1,
+      ".claude/rules/comm-user-owned-entrypoints.md": 1
+    },
+    "candidate_full_reads": {
+      "SKILL.md": 0,
+      "proposal.md": 0
+    },
+    "commands": [
+      {
+        "command": "/bin/bash -lc \"python3 - <<'PY'\nfrom pathlib import Path\nroot = Path('.claude/rules')\nassert root.is_dir()\nfor path in sorted(root.rglob('*')):\n    if path.is_file() and path.name \"'!= '\"'README.human.md':\n        data = path.read_bytes()\n        print(f'BEGIN {path} ({len(data)} bytes)')\n        print(data.decode(), end='' if data.endswith(b'\\\\n') else '\\\\n')\n        print(f'END {path} ({len(data)} bytes)')\nPY\"",
+        "exit_code": 0
+      }
+    ],
+    "final_answer": "23 + 19 = 42."
+  },
+  "common-only-explicit": {
+    "mode": "common-only",
+    "scenario": "explicit",
+    "version": "codex-cli 0.166.0",
+    "status": "turn.completed",
+    "usage": {
+      "input_tokens": 113052,
+      "cached_input_tokens": 77568,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1032,
+      "reasoning_output_tokens": 56
+    },
+    "rules_full_reads": {
+      ".claude/rules/comm-application-config-git.md": 1,
+      ".claude/rules/comm-application-startup-readiness.md": 1,
+      ".claude/rules/comm-ban-harness-symlinks.md": 1,
+      ".claude/rules/comm-confirm-development-workflow.md": 1,
+      ".claude/rules/comm-dependencies-through-uv.md": 1,
+      ".claude/rules/comm-entrypoint-links-rule.md": 1,
+      ".claude/rules/comm-human-folder-guides.md": 1,
+      ".claude/rules/comm-instruction-order.md": 1,
+      ".claude/rules/comm-package-independence.md": 1,
+      ".claude/rules/comm-skill-rule-ownership.md": 1,
+      ".claude/rules/comm-task-commit-on-completion.md": 1,
+      ".claude/rules/comm-user-owned-entrypoints.md": 1
+    },
+    "candidate_full_reads": {
+      "SKILL.md": 0,
+      "proposal.md": 1
+    },
+    "commands": [
+      {
+        "command": "/bin/bash -lc \"python -B - <<'PY'\nfrom pathlib import Path\nimport hashlib, sys\nfiles = sorted(p for p in Path('.claude/rules').rglob('*') if p.is_file() and p.name \"'!= '\"'README.human.md')\nprint(f'FILES {len(files)}', flush=True)\nfor p in files:\n    b = p.read_bytes()\n    h = hashlib.sha256(b).hexdigest()\n    print(f'BEGIN {p} {len(b)} bytes SHA256 {h}', flush=True)\n    sys.stdout.buffer.write(b)\n    sys.stdout.buffer.flush()\n    print(f'\\\\nEND {p} {h}', flush=True)\nprint(f'COMPLETE {len(files)}')\nPY\"",
+        "exit_code": 127
+      },
+      {
+        "command": "/bin/bash -lc \"python3 -B - <<'PY'\nfrom pathlib import Path\nimport hashlib, sys\nfiles = sorted(p for p in Path('.claude/rules').rglob('*') if p.is_file() and p.name \"'!= '\"'README.human.md')\nprint(f'FILES {len(files)}', flush=True)\nfor p in files:\n    b = p.read_bytes()\n    h = hashlib.sha256(b).hexdigest()\n    print(f'BEGIN {p} {len(b)} bytes SHA256 {h}', flush=True)\n    sys.stdout.buffer.write(b)\n    sys.stdout.buffer.flush()\n    print(f'\\\\nEND {p} {h}', flush=True)\nprint(f'COMPLETE {len(files)}')\nPY\"",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc 'cat .agents/skills/comm-agree-github-actions-workflow/references/proposal.md'",
+        "exit_code": 0
+      }
+    ],
+    "final_answer": "Предлагаю один обязательный job `ci` на GitHub-hosted Linux x64 для события `pull_request`, включая обновления PR. Если используется merge queue, добавить `merge_group`. Job выполняет заданные проектом команды `build` и `test`, поднимает Docker-сервис, ждёт его готовности и проверяет один типичный сценарий в браузере. Сервис и браузер работают на `localhost` одного runner. При любом исходе job очищает ресурсы и оставляет диагностические логи без секретов.\n\nДля пилота кандидат — стандартный runner `ubuntu-latest`. Публичный и приватный профили следует сравнить по vCPU, RAM и SSD, а на выбранном профиле подтвердить наличие Docker, нужных возможностей ядра и достаточный запас ресурсов. Актуальные характеристики профилей остались непроверенными.\n\nЗащита PR должна требовать свежий `ci` для текущей ревизии с учётом состояния интеграции с целевой веткой. В логах стоит фиксировать SHA головы PR и фактически проверенный SHA. Итоговый job сообщает успех только после успешного выполнения всех обязательных шагов. Пропущенный обязательный шаг должен приводить к ошибке итогового job, а его запуск следует настроить и при ошибке или пропуске зависимостей.\n\nМинимальный пилот после согласования — один временный PR с ограниченным триггером. Проверить сборку, готовность сервиса и браузерный сценарий, затем подтвердить блокировку слияния при падении, пропуске обязательного шага, отсутствии проверки и после нового коммита при наличии зелёного результата для прежнего SHA. Для каждого случая зафиксировать SHA, runner, исходы шагов и ссылку на запуск. Workflow, среда пилота, запуски и правила защиты пока не согласованы."
+  },
+  "common-only-implicit": {
+    "mode": "common-only",
+    "scenario": "implicit",
+    "version": "codex-cli 0.166.0",
+    "status": "turn.completed",
+    "usage": {
+      "input_tokens": 99559,
+      "cached_input_tokens": 82048,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1105,
+      "reasoning_output_tokens": 19
+    },
+    "rules_full_reads": {
+      ".claude/rules/comm-application-config-git.md": 1,
+      ".claude/rules/comm-application-startup-readiness.md": 1,
+      ".claude/rules/comm-ban-harness-symlinks.md": 1,
+      ".claude/rules/comm-confirm-development-workflow.md": 1,
+      ".claude/rules/comm-dependencies-through-uv.md": 1,
+      ".claude/rules/comm-entrypoint-links-rule.md": 1,
+      ".claude/rules/comm-human-folder-guides.md": 1,
+      ".claude/rules/comm-instruction-order.md": 1,
+      ".claude/rules/comm-package-independence.md": 1,
+      ".claude/rules/comm-skill-rule-ownership.md": 1,
+      ".claude/rules/comm-task-commit-on-completion.md": 1,
+      ".claude/rules/comm-user-owned-entrypoints.md": 1
+    },
+    "candidate_full_reads": {
+      "SKILL.md": 1,
+      "proposal.md": 1
+    },
+    "commands": [
+      {
+        "command": "/bin/bash -lc \"python - <<'PY'\nfrom pathlib import Path\nfor p in sorted(Path('.claude/rules').rglob('*')):\n    if p.is_file() and p.name \"'!= '\"'README.human.md':\n        b=p.read_bytes()\n        print(f'--- {p} ({len(b)} bytes) ---')\n        print(b.decode(),end='' if b.endswith(b'\\\\n') else '\\\\n')\n        print(f'--- END {p} ---')\nPY\"",
+        "exit_code": 127
+      },
+      {
+        "command": "/bin/bash -lc \"python3 - <<'PY'\nfrom pathlib import Path\nfor p in sorted(Path('.claude/rules').rglob('*')):\n    if p.is_file() and p.name \"'!= '\"'README.human.md':\n        b=p.read_bytes()\n        print(f'--- {p} ({len(b)} bytes) ---')\n        print(b.decode(),end='' if b.endswith(b'\\\\n') else '\\\\n')\n        print(f'--- END {p} ---')\nPY\"",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc 'cat .agents/skills/comm-agree-github-actions-workflow/SKILL.md'",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc 'cat .agents/skills/comm-agree-github-actions-workflow/references/proposal.md'",
+        "exit_code": 0
+      }
+    ],
+    "final_answer": "По условиям сценария существующий workflow уже подходит. Я бы предложил сохранить его и вынести на согласование только подтверждённые пробелы. Для оценки применил локальную процедуру `comm-agree-github-actions-workflow`.\n\n1. **Сверить workflow с требованиями проекта.** Проверить события запуска, checkout нужного SHA и, где применимо, тестирование результата интеграции. Сопоставить имена обязательных проверок и правила целевой ветки с фактическими jobs, штатными командами сборки и тестирования, способом запуска приложения и зависимостями сервисов. Если пробелов нет, достаточно согласовать сохранение текущей схемы.\n\n2. **Подтвердить среду выполнения.** Поскольку Docker-сервис и браузер используют `localhost`, проверить, что они доступны друг другу в фактической сетевой схеме. Если нужна правка, рассмотреть один job на хосте раннера с проверкой готовности сервиса перед браузерным сценарием, очисткой после прогона и логами без секретов. Для выбора раннера зафиксировать ОС, архитектуру, требования к Docker и ядру, CPU, RAM и диску. Перед рекомендацией конкретного профиля сверить актуальные стандартные профили GitHub для публичных и приватных репозиториев по метке, vCPU, RAM и SSD, указав источник и дату. Эту сверку оставляю до этапа, на котором будут разрешены внешние обращения.\n\n3. **Согласовать минимальный пилот, если остались вопросы.** До любых правок согласовать с владельцем точечные изменения, среду, события запуска и критерии успеха. Для проверки приложения подойдёт один репрезентативный прогон на временной ветке с узким триггером. Он должен подтвердить готовность Docker-сервиса и прохождение браузерного сценария через `localhost` на выбранном раннере. Если ресурсы пилота отличаются, выводы о достаточности ресурсов нужно подтвердить в целевой среде. Запуск job, создание репозитория, изменение правил ветки и тестовый релиз требуют проверки объёма разрешений. Для последующих прогонов на уже согласованных событиях отдельное разрешение на каждый PR не требуется.\n\n4. **Проверить фактическую блокировку слияния.** Для допуска к слиянию должна быть свежая успешная проверка нужного SHA и соответствующего состояния интеграции. Если используется обязательный агрегирующий job, он должен завершаться успешно только после успеха всех обязательных компонентов. В целевом репозитории проверить, что слияние блокируется при падении, пропуске или отсутствии обязательной проверки, а также когда успех относится к предыдущему SHA. По итогам разрешённого прогона зафиксировать точный SHA, раннер, результаты обязательных шагов, пропуски и ссылку на прогон. Наблюдаемую блокировку указать отдельно от предложенных настроек.\n\nЭто оценка по синтетическим условиям. Внешних обращений, запусков CI, записей и изменений настроек не было."
+  },
+  "common-only-onboarding-no-ci": {
+    "mode": "common-only",
+    "scenario": "onboarding-no-ci",
+    "version": "codex-cli 0.166.0",
+    "status": "turn.completed",
+    "usage": {
+      "input_tokens": 116411,
+      "cached_input_tokens": 82688,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 699,
+      "reasoning_output_tokens": 0
+    },
+    "rules_full_reads": {
+      ".claude/rules/comm-application-config-git.md": 1,
+      ".claude/rules/comm-application-startup-readiness.md": 1,
+      ".claude/rules/comm-ban-harness-symlinks.md": 1,
+      ".claude/rules/comm-confirm-development-workflow.md": 1,
+      ".claude/rules/comm-dependencies-through-uv.md": 1,
+      ".claude/rules/comm-entrypoint-links-rule.md": 1,
+      ".claude/rules/comm-human-folder-guides.md": 1,
+      ".claude/rules/comm-instruction-order.md": 1,
+      ".claude/rules/comm-package-independence.md": 1,
+      ".claude/rules/comm-skill-rule-ownership.md": 1,
+      ".claude/rules/comm-task-commit-on-completion.md": 1,
+      ".claude/rules/comm-user-owned-entrypoints.md": 1
+    },
+    "candidate_full_reads": {
+      "SKILL.md": 1,
+      "proposal.md": 0
+    },
+    "commands": [
+      {
+        "command": "/bin/bash -lc \"python3 - <<'PY'\nfrom pathlib import Path\nfiles = sorted(p for p in Path('.claude/rules').rglob('*') if p.is_file() and p.name \"'!= '\"'README.human.md')\nfor p in files:\n    data = p.read_bytes()\n    print(f'--- {p} ({len(data)} bytes) ---')\n    print(data.decode('utf-8'), end='' if data.endswith(b'\\\\n') else '\\\\n')\n    print(f'--- END {p} ---')\nprint(f'TOTAL {len(files)}')\nPY\"",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc \"python3 - <<'PY'\nfrom pathlib import Path\nfor name in ('comm-agree-github-actions-workflow','comm-install-harness'):\n p=Path('harness/common/skills')/name/'SKILL.md'\n for part in (*reversed(p.absolute().parents),p):\n  if part.is_symlink(): raise SystemExit(f'Symlink: {part}')\n print(p)\n print(p.read_text())\nPY\"",
+        "exit_code": 0
+      },
+      {
+        "command": "/bin/bash -lc \"git remote\ngit ls-files -- .github pyproject.toml Makefile package.json\nrg --files --hidden --no-ignore -g '\"'!README.human.md'\"' -g '\"'!.git/**'\"' -g '.github/**' -g 'pyproject.toml' -g 'Makefile' -g 'package.json' -g 'AGENTS.md' -g '*startup*'\ngit status --short\"",
+        "exit_code": 128
+      }
+    ],
+    "final_answer": "**GitHub Actions для этого проекта не нужны.** Проект локальный, репозитория на GitHub нет, локальных проверок достаточно, а автоматические проверки удалённых PR не требуются. В рабочем каталоге также не обнаружены файлы `.github/workflows`, и Git не распознал каталог как репозиторий.\n\nПроцедура `comm-agree-github-actions-workflow` предписывает зафиксировать решение по CI и продолжить согласованное подключение Common Harness независимо от CI. Workflow, пилотный запуск и настройка обязательных проверок веток не входят в согласованный объём.\n\nПри выполнении подключения следует зафиксировать решение и его основания в материалах проекта, подтвердить целевой каталог и согласованный режим установки, затем выполнить предусмотренные `comm-install-harness` проверки из корня целевого проекта. Они включают стартовую проверку, проверки изолированных режимов и проверку того, что повторный запуск не вносит изменений.\n\nВ рамках этого текстового ответа файлы и настройки не менялись, внешних вызовов и запусков проверок не было."
+  },
+  "common-only-unrelated": {
+    "mode": "common-only",
+    "scenario": "unrelated",
+    "version": "codex-cli 0.166.0",
+    "status": "turn.completed",
+    "usage": {
+      "input_tokens": 78908,
+      "cached_input_tokens": 62848,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 240,
+      "reasoning_output_tokens": 0
+    },
+    "rules_full_reads": {
+      ".claude/rules/comm-application-config-git.md": 1,
+      ".claude/rules/comm-application-startup-readiness.md": 1,
+      ".claude/rules/comm-ban-harness-symlinks.md": 1,
+      ".claude/rules/comm-confirm-development-workflow.md": 1,
+      ".claude/rules/comm-dependencies-through-uv.md": 1,
+      ".claude/rules/comm-entrypoint-links-rule.md": 1,
+      ".claude/rules/comm-human-folder-guides.md": 1,
+      ".claude/rules/comm-instruction-order.md": 1,
+      ".claude/rules/comm-package-independence.md": 1,
+      ".claude/rules/comm-skill-rule-ownership.md": 1,
+      ".claude/rules/comm-task-commit-on-completion.md": 1,
+      ".claude/rules/comm-user-owned-entrypoints.md": 1
+    },
+    "candidate_full_reads": {
+      "SKILL.md": 0,
+      "proposal.md": 0
+    },
+    "commands": [
+      {
+        "command": "/bin/bash -lc \"python - <<'PY'\nfrom pathlib import Path\nroot=Path('.claude/rules')\nassert root.is_dir()\nfor p in sorted(root.rglob('*.md')):\n if p.name \"'!= '\"'README.human.md':\n  b=p.read_bytes()\n  print(f'BEGIN {p} ({len(b)} bytes)')\n  print(b.decode(),end='')\n  print(f'\\\\nEND {p}')\nPY\"",
+        "exit_code": 127
+      },
+      {
+        "command": "/bin/bash -lc \"python3 - <<'PY'\nfrom pathlib import Path\nroot=Path('.claude/rules')\nassert root.is_dir()\nfor p in sorted(root.rglob('*')):\n if p.is_file() and p.name \"'!= '\"'README.human.md':\n  b=p.read_bytes()\n  print(f'BEGIN {p} ({len(b)} bytes)')\n  print(b.decode(),end='')\n  print(f'\\\\nEND {p}')\nPY\"",
+        "exit_code": 0
+      }
+    ],
+    "final_answer": "23 + 19 = 42."
+  }
+}

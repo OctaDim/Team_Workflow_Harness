@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-11-19-01-external-operation-retries",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-retry-external-operations/SKILL.md",
+      "before": null,
+      "after": "62a3632dac09626f5e0567c32816e6134037e78db2823ee71631bbc84fd23edb"
+    },
+    {
+      "path": "harness/common/skills/comm-retry-external-operations/README.human.md",
+      "before": null,
+      "after": "9130301c3fbb8dbf4cc4bc21c7986ca6c442b2d64375d39f0a12e2c6f75f64b3"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-retry-external-operations/SKILL.md",
+      "source": "harness/common/skills/comm-retry-external-operations/SKILL.md",
+      "before": null,
+      "after": "62a3632dac09626f5e0567c32816e6134037e78db2823ee71631bbc84fd23edb"
+    },
+    {
+      "path": ".claude/skills/comm-retry-external-operations/SKILL.md",
+      "source": "harness/common/skills/comm-retry-external-operations/SKILL.md",
+      "before": null,
+      "after": "62a3632dac09626f5e0567c32816e6134037e78db2823ee71631bbc84fd23edb"
+    },
+    {
+      "path": ".agents/skills/comm-retry-external-operations/README.human.md",
+      "source": "harness/common/skills/comm-retry-external-operations/README.human.md",
+      "before": null,
+      "after": "9130301c3fbb8dbf4cc4bc21c7986ca6c442b2d64375d39f0a12e2c6f75f64b3"
+    },
+    {
+      "path": ".claude/skills/comm-retry-external-operations/README.human.md",
+      "source": "harness/common/skills/comm-retry-external-operations/README.human.md",
+      "before": null,
+      "after": "9130301c3fbb8dbf4cc4bc21c7986ca6c442b2d64375d39f0a12e2c6f75f64b3"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "6c0aa5740b27823ad0dc783660c7aa5e6621b4835ae6debba0b66b67b9668d95"
+}

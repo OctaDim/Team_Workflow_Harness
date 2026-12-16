@@ -1,19 +1,27 @@
 ---
 name: comm-create-lazy-claude-codex-skills
-description: Use when creating, updating, migrating or publishing Codex and Claude skills or rules, or converting reusable experience into working instructions.
+description: Use when designing, creating or substantially editing working Codex and Claude skills or rules.
 ---
 
-# Create and publish Claude-Codex skills and rules
+# Author one instruction
 
-For reusable experience first read from the project root
-`harness/common/skills/comm-process-harness-inbox/references/experience-routing.md`: choose future behavior and an existing owner before creating a new artifact.
+Use superpowers:using-superpowers before authoring. Establish task, useful result, intended
+harness and destination; cwd is not proof. Перед проектированием или существенной правкой прочитай файл `harness/common/skills/comm-create-lazy-claude-codex-skills/references/content-contract.md`.
 
-Keep discovery in name/description; load resources for the selected task.
-Read named machine files explicitly; exclude README.human.md before reading.
+1. Inspect existing owners/rules/resources/checks. Covered → reuse; a small gap
+   → amend its owner. Select by independent result, not theme or old name.
+2. Compare rule-only, lazy-skill-only and rule+skill before choosing. Record why
+   each form fits or fails, then select the minimum sufficient form; default
+   contextual procedures to lazy skills. A rule needs a concrete pre-selection
+   failure that lazy metadata cannot prevent.
+3. Produce inputs → actions → result → observable completion, with limits,
+   approvals/stops/missing data and exact tested conditions for resource reading.
+4. Перед записью по согласованной INBOX-заявке прочитай файл `harness/common/skills/comm-process-harness-inbox/SKILL.md`. Keep a full dated
+   candidate and permanent rationale/evidence outside working instructions.
 
-1. Use superpowers:using-superpowers before authoring. Establish outcome, target environment and destination; a local chat cwd does not identify the project's harness. Read [content](references/content-contract.md) when writing or reviewing either format: applicability, required behavior and observable compliance; headings are optional.
-2. Read [validation](references/validation-and-publication.md) for tools, behavioral checks and publication; [placement](references/placement-contract.md) when saving or installing. Load only task-relevant resources. Preserve the full behavioral contract.
-3. Without explicit canonical placement keep context, required result and the full candidate in a separate dated inbox. Repeat final validation before publication; missing/failed checks require explicit permission for this **unverified** version. A transfer request is not permission; exceptions retain the status.
-4. After the gate save the canonical source and full ordinary native copies; verify resources, equality, Git visibility and each agent's native behavior.
-
-Never use symlinks, edit protected entrypoints or let personal guidance skip canonical requirements. Stop dependent publication until permission arrives.
+Done: justified form and compact complete candidate preserving every contract
+and both-mode dependencies. Design alone is not validation or publication.
+Если запрошена проверка, прочитай файл `harness/common/skills/comm-validate-harness-instructions/SKILL.md`;
+перед публикацией прочитай файл `harness/common/skills/comm-publish-harness-instructions/SKILL.md`.
+Do not load these stages for an unrelated request. Protected entrypoints and
+canonical priority remain mandatory.

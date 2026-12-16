@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-16-migration-acceptance-pydantic-and-inbox-anonymization",
+  "canonical": [
+    {
+      "path": "harness/common/rules/comm-migration-acceptance.md",
+      "before": null,
+      "after": "c5922cbba3a481e325814f122680c0c2bc3c8962b429a955841a31149886b1b2"
+    },
+    {
+      "path": "harness/common/skills/comm-process-harness-inbox/references/workflow.md",
+      "before": "bb0a96e3c112634c361756ad0a3e37ea6f48116a425e33a1645eede9428ecdcd",
+      "after": "f5ab3e40f05a9b815f3436735a91715ad1f44ec2bebf93f79f9161e6fc36b6bc"
+    },
+    {
+      "path": "harness/common/skills/comm-test-project-behavior/SKILL.md",
+      "before": "88ee3646a2309403d7c30281264e92f5edce5846a47b4aa11ec0364653d07d17",
+      "after": "81e077c6cbd84cfae0ccda6f92145980478775017d64106c9053d9334a8e1383"
+    },
+    {
+      "path": "harness/common/skills/comm-validate-data-boundaries/SKILL.md",
+      "before": "0bfbf3a42417109c8123df0e600576e28c9e7ecae3cd84f835b9e2a587140866",
+      "after": "64a7b23b416cbe771bb67cbd8afe4211d7319bafa52dc310e2ec08a757b56101"
+    }
+  ],
+  "working": [
+    {
+      "path": ".claude/rules/comm-migration-acceptance.md",
+      "source": "harness/common/rules/comm-migration-acceptance.md",
+      "before": null,
+      "after": "c5922cbba3a481e325814f122680c0c2bc3c8962b429a955841a31149886b1b2"
+    },
+    {
+      "path": ".agents/skills/comm-process-harness-inbox/references/workflow.md",
+      "source": "harness/common/skills/comm-process-harness-inbox/references/workflow.md",
+      "before": "bb0a96e3c112634c361756ad0a3e37ea6f48116a425e33a1645eede9428ecdcd",
+      "after": "f5ab3e40f05a9b815f3436735a91715ad1f44ec2bebf93f79f9161e6fc36b6bc"
+    },
+    {
+      "path": ".claude/skills/comm-process-harness-inbox/references/workflow.md",
+      "source": "harness/common/skills/comm-process-harness-inbox/references/workflow.md",
+      "before": "bb0a96e3c112634c361756ad0a3e37ea6f48116a425e33a1645eede9428ecdcd",
+      "after": "f5ab3e40f05a9b815f3436735a91715ad1f44ec2bebf93f79f9161e6fc36b6bc"
+    },
+    {
+      "path": ".agents/skills/comm-test-project-behavior/SKILL.md",
+      "source": "harness/common/skills/comm-test-project-behavior/SKILL.md",
+      "before": "88ee3646a2309403d7c30281264e92f5edce5846a47b4aa11ec0364653d07d17",
+      "after": "81e077c6cbd84cfae0ccda6f92145980478775017d64106c9053d9334a8e1383"
+    },
+    {
+      "path": ".claude/skills/comm-test-project-behavior/SKILL.md",
+      "source": "harness/common/skills/comm-test-project-behavior/SKILL.md",
+      "before": "88ee3646a2309403d7c30281264e92f5edce5846a47b4aa11ec0364653d07d17",
+      "after": "81e077c6cbd84cfae0ccda6f92145980478775017d64106c9053d9334a8e1383"
+    },
+    {
+      "path": ".agents/skills/comm-validate-data-boundaries/SKILL.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/SKILL.md",
+      "before": "0bfbf3a42417109c8123df0e600576e28c9e7ecae3cd84f835b9e2a587140866",
+      "after": "64a7b23b416cbe771bb67cbd8afe4211d7319bafa52dc310e2ec08a757b56101"
+    },
+    {
+      "path": ".claude/skills/comm-validate-data-boundaries/SKILL.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/SKILL.md",
+      "before": "0bfbf3a42417109c8123df0e600576e28c9e7ecae3cd84f835b9e2a587140866",
+      "after": "64a7b23b416cbe771bb67cbd8afe4211d7319bafa52dc310e2ec08a757b56101"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "f1885fb16e80c3f9e6de834e62af04569a61dada9414e8a2be6644c0f9364d4c"
+}

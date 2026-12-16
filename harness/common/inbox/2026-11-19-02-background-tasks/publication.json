@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-11-19-02-background-tasks",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-design-background-tasks/SKILL.md",
+      "before": null,
+      "after": "33bd4ddd56bc87bd692aca9458470448882a40ffa67a8ceacc42c9ab8be8a402"
+    },
+    {
+      "path": "harness/common/skills/comm-design-background-tasks/README.human.md",
+      "before": null,
+      "after": "2de671c77d39432f3ff47999aa8876cf3ba48a8530d8a77852913b6e5323c038"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-design-background-tasks/SKILL.md",
+      "source": "harness/common/skills/comm-design-background-tasks/SKILL.md",
+      "before": null,
+      "after": "33bd4ddd56bc87bd692aca9458470448882a40ffa67a8ceacc42c9ab8be8a402"
+    },
+    {
+      "path": ".claude/skills/comm-design-background-tasks/SKILL.md",
+      "source": "harness/common/skills/comm-design-background-tasks/SKILL.md",
+      "before": null,
+      "after": "33bd4ddd56bc87bd692aca9458470448882a40ffa67a8ceacc42c9ab8be8a402"
+    },
+    {
+      "path": ".agents/skills/comm-design-background-tasks/README.human.md",
+      "source": "harness/common/skills/comm-design-background-tasks/README.human.md",
+      "before": null,
+      "after": "2de671c77d39432f3ff47999aa8876cf3ba48a8530d8a77852913b6e5323c038"
+    },
+    {
+      "path": ".claude/skills/comm-design-background-tasks/README.human.md",
+      "source": "harness/common/skills/comm-design-background-tasks/README.human.md",
+      "before": null,
+      "after": "2de671c77d39432f3ff47999aa8876cf3ba48a8530d8a77852913b6e5323c038"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "111a4012c386cea33666227615d8d55c3bffcb8e797999f62b26f3704e57e47b"
+}

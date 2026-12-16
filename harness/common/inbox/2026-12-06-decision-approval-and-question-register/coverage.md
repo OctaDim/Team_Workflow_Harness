@@ -1,0 +1,9 @@
+# Соответствие действующей редакции
+
+| Пункт | Инструкция | Что проверяется |
+|---|---|---|
+| 1. Штатные документы | [route-documents.md](candidate/harness/common/skills/comm-agree-decisions/references/route-documents.md) | В CE восстановление идёт по Product Contract и плану. В Superpowers читаются спецификация, план и журнал. В OpenSpec определяются документы выбранного изменения и следующий пункт задач. |
+| 2. Явный ответ | [comm-user-owned-entrypoints.md](candidate/harness/common/rules/comm-user-owned-entrypoints.md), [SKILL.md](candidate/harness/common/skills/comm-agree-decisions/SKILL.md) | Утверждённый ответ переиспользован по точному источнику. Устаревшая отметка исправлена. Предложенный вариант и общее одобрение плана оставляют вопрос открытым. |
+| 3. Ближайшие вопросы | [SKILL.md](candidate/harness/common/skills/comm-agree-decisions/SKILL.md) | Показана краткая повестка. Допустимая группа вопросов рассмотрена вместе, ответы записаны отдельно. Оставшийся блокирующий вопрос задан отдельно, будущий отложен. Начало этапа зависит от разрешения и условий маршрута. |
+| 4. Временный реестр | [temporary-register.md](candidate/harness/common/skills/comm-agree-decisions/references/temporary-register.md) | Запись создаётся для пробела. Ссылка ведёт в штатный документ. После переноса и явно разрешённого удаления реестра ответ и основание сохраняются в основном документе. |
+| 5. Расхождение и пересмотр | [SKILL.md](candidate/harness/common/skills/comm-agree-decisions/SKILL.md), [route-documents.md](candidate/harness/common/skills/comm-agree-decisions/references/route-documents.md) | Однозначный источник исправляет устаревшее. Конфликтующие утверждённые пункты показаны пользователю до зависимого шага. При пересмотре связаны решения, обновлены затронутые требования, план и проверки. |

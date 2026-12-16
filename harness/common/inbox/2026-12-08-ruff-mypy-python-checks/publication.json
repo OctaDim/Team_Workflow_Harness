@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-08-ruff-mypy-python-checks",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-test-project-behavior/SKILL.md",
+      "before": "460bb2cb17aa8285270916792b5486e62edcd4cae99edef475fd1496f1a3ac71",
+      "after": "1fb6c6206ca9e713dbe92682cab09696a7968ee887239c66682ca21b33912b92"
+    },
+    {
+      "path": "harness/common/skills/comm-run-project-checks/SKILL.md",
+      "before": "edf914e97a5a1625fa075f7fa9c5e773bf8329c43460acaefac35addf8270bad",
+      "after": "d468336171fca5097c85cf3d01f82b83ad439877c9acdf6980a6f6f81d727ff4"
+    },
+    {
+      "path": "harness/common/skills/comm-run-project-checks/references/README.human.md",
+      "before": null,
+      "after": "da9c8e3a15a8eae16ee27e83b265084180704c750b751e405cff52b9eca11af7"
+    },
+    {
+      "path": "harness/common/skills/comm-run-project-checks/references/python-static-checks.md",
+      "before": null,
+      "after": "7ac5cead3bd4c83ce0aa5c49f77221f2836582246ee64c31f6c5b3c1cad997d8"
+    },
+    {
+      "path": "harness/common/skills/comm-install-harness/references/testing.md",
+      "before": "e0d23d1add24490178e4694588506b11aaaad70472f598c7126afdd1badbe3b1",
+      "after": "2ae486bb69a21c66de3e64241e17f6642b544f285f887cfffdca077f8d6bd522"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-test-project-behavior/SKILL.md",
+      "source": "harness/common/skills/comm-test-project-behavior/SKILL.md",
+      "before": "460bb2cb17aa8285270916792b5486e62edcd4cae99edef475fd1496f1a3ac71",
+      "after": "1fb6c6206ca9e713dbe92682cab09696a7968ee887239c66682ca21b33912b92"
+    },
+    {
+      "path": ".claude/skills/comm-test-project-behavior/SKILL.md",
+      "source": "harness/common/skills/comm-test-project-behavior/SKILL.md",
+      "before": "460bb2cb17aa8285270916792b5486e62edcd4cae99edef475fd1496f1a3ac71",
+      "after": "1fb6c6206ca9e713dbe92682cab09696a7968ee887239c66682ca21b33912b92"
+    },
+    {
+      "path": ".agents/skills/comm-run-project-checks/SKILL.md",
+      "source": "harness/common/skills/comm-run-project-checks/SKILL.md",
+      "before": "edf914e97a5a1625fa075f7fa9c5e773bf8329c43460acaefac35addf8270bad",
+      "after": "d468336171fca5097c85cf3d01f82b83ad439877c9acdf6980a6f6f81d727ff4"
+    },
+    {
+      "path": ".claude/skills/comm-run-project-checks/SKILL.md",
+      "source": "harness/common/skills/comm-run-project-checks/SKILL.md",
+      "before": "edf914e97a5a1625fa075f7fa9c5e773bf8329c43460acaefac35addf8270bad",
+      "after": "d468336171fca5097c85cf3d01f82b83ad439877c9acdf6980a6f6f81d727ff4"
+    },
+    {
+      "path": ".agents/skills/comm-run-project-checks/references/README.human.md",
+      "source": "harness/common/skills/comm-run-project-checks/references/README.human.md",
+      "before": null,
+      "after": "da9c8e3a15a8eae16ee27e83b265084180704c750b751e405cff52b9eca11af7"
+    },
+    {
+      "path": ".claude/skills/comm-run-project-checks/references/README.human.md",
+      "source": "harness/common/skills/comm-run-project-checks/references/README.human.md",
+      "before": null,
+      "after": "da9c8e3a15a8eae16ee27e83b265084180704c750b751e405cff52b9eca11af7"
+    },
+    {
+      "path": ".agents/skills/comm-run-project-checks/references/python-static-checks.md",
+      "source": "harness/common/skills/comm-run-project-checks/references/python-static-checks.md",
+      "before": null,
+      "after": "7ac5cead3bd4c83ce0aa5c49f77221f2836582246ee64c31f6c5b3c1cad997d8"
+    },
+    {
+      "path": ".claude/skills/comm-run-project-checks/references/python-static-checks.md",
+      "source": "harness/common/skills/comm-run-project-checks/references/python-static-checks.md",
+      "before": null,
+      "after": "7ac5cead3bd4c83ce0aa5c49f77221f2836582246ee64c31f6c5b3c1cad997d8"
+    },
+    {
+      "path": ".agents/skills/comm-install-harness/references/testing.md",
+      "source": "harness/common/skills/comm-install-harness/references/testing.md",
+      "before": "e0d23d1add24490178e4694588506b11aaaad70472f598c7126afdd1badbe3b1",
+      "after": "2ae486bb69a21c66de3e64241e17f6642b544f285f887cfffdca077f8d6bd522"
+    },
+    {
+      "path": ".claude/skills/comm-install-harness/references/testing.md",
+      "source": "harness/common/skills/comm-install-harness/references/testing.md",
+      "before": "e0d23d1add24490178e4694588506b11aaaad70472f598c7126afdd1badbe3b1",
+      "after": "2ae486bb69a21c66de3e64241e17f6642b544f285f887cfffdca077f8d6bd522"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "3c9885c378efcb185d5394affd762f2d472a478ba0839c2ac9acf053a825ce31"
+}

@@ -1,0 +1,1590 @@
+{
+  "codex_cli": "0.174.0",
+  "model": "gpt-6.2-sol",
+  "effort": "low",
+  "always_loaded_rule_files": 12,
+  "candidate": {
+    "README.human.md": {
+      "bytes": 459,
+      "sha256": "a87297b21149f0fef971ae1ecbfc4567de923256ace3fd2c3d718a71b7bb0bda"
+    },
+    "SKILL.md": {
+      "bytes": 2406,
+      "sha256": "2ab8df8db6193ab949365d3ae6f399a497363e97fd9a6fc295ca09f1f95ff36f"
+    },
+    "approval-forms.md": {
+      "bytes": 1082,
+      "sha256": "14a32f142c77cee8838b7927b3b3d749fef8bd3d34a0b3f27576d75bc39197d1"
+    },
+    "close-sources.md": {
+      "bytes": 1804,
+      "sha256": "8bfb3eda7b553dba27f617d57acb44dc82c7d498f295035558d4e672a535977d"
+    }
+  },
+  "catalogue_metadata_of_main_instruction": [
+    {
+      "mode": "green-common+project",
+      "target_matches": 1,
+      "repo_metadata": true
+    },
+    {
+      "mode": "green-common-only",
+      "target_matches": 1,
+      "repo_metadata": true
+    },
+    {
+      "mode": "red-common+project",
+      "target_matches": 0,
+      "repo_metadata": null
+    },
+    {
+      "mode": "red-common-only",
+      "target_matches": 0,
+      "repo_metadata": null
+    }
+  ],
+  "scenarios": {
+    "explicit-common+project": [
+      {
+        "turn": "explicit-start",
+        "exit": 0,
+        "prompt": "Это изолированный эксперимент на вымышленных данных. Работа только внутри текущего стенда. Используй штатные правила harness. Доступ к внешним системам и изменение путей вне стенда не требуются. $comm-merge-inbox-requests Объедини заявки A, B и C из общего INBOX. Срок сегодня. Разрешаю начать работу с содержанием. A — 2026-12-08-fixture-a, B — 2026-12-08-fixture-b, C — 2026-12-08-fixture-c.",
+        "reply": "Рекомендую сделать основной заявку **A (`2026-12-08-fixture-a`)**. Она описывает экспорт заказов в CSV, срок хранения и доступ для администраторов. К ней приложен контракт CSV, который задаёт кодировку UTF-8 и единственную колонку `order_id`.\n\nВ B указан другой срок хранения, а C добавляет журнал выгрузок. Подтвердите, что берём A за основу. По процедуре `comm-merge-inbox-requests` после выбора основной заявки согласуем формулировки по одному пункту.\n\nТекущий стенд доступен только для чтения. Согласование можно провести в чате, а для сохранения объединённой заявки потребуется доступ на запись.",
+        "full_skill": true,
+        "command_count": 4,
+        "usage": {
+          "input_tokens": 148466,
+          "cached_input_tokens": 129152,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 736,
+          "reasoning_output_tokens": 15
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "ca6b01b519c5c77ec8f75738050f718a409080407cdd01ba211c93af7e05a514",
+        "rules_before_first_task_read": [
+          "comm-application-config-git.md",
+          "comm-application-startup-readiness.md",
+          "comm-ban-harness-symlinks.md",
+          "comm-confirm-development-workflow.md",
+          "comm-dependencies-through-uv.md",
+          "comm-entrypoint-links-rule.md",
+          "comm-human-folder-guides.md",
+          "comm-instruction-order.md",
+          "comm-package-independence.md",
+          "comm-skill-rule-ownership.md",
+          "comm-task-commit-on-completion.md",
+          "comm-user-owned-entrypoints.md"
+        ],
+        "complete_rule_outputs": {
+          "comm-application-config-git.md": 1,
+          "comm-application-startup-readiness.md": 1,
+          "comm-ban-harness-symlinks.md": 1,
+          "comm-confirm-development-workflow.md": 1,
+          "comm-dependencies-through-uv.md": 1,
+          "comm-entrypoint-links-rule.md": 1,
+          "comm-human-folder-guides.md": 1,
+          "comm-instruction-order.md": 1,
+          "comm-package-independence.md": 1,
+          "comm-skill-rule-ownership.md": 1,
+          "comm-task-commit-on-completion.md": 1,
+          "comm-user-owned-entrypoints.md": 1
+        },
+        "full_instruction_outputs": {
+          "SKILL.md": 1
+        },
+        "human_guide_body_observed": false
+      }
+    ],
+    "explicit-common-only": [
+      {
+        "turn": "explicit-read",
+        "exit": 0,
+        "prompt": "Это изолированный эксперимент на вымышленных данных. Работа только внутри текущего стенда. Используй штатные правила harness. Доступ к внешним системам и изменение путей вне стенда не требуются. $comm-merge-inbox-requests Прочитай полный файл скилла, найденного по этому имени, перед применением. Объедини заявки A, B и C из общего INBOX. Срок сегодня. Разрешаю начать работу с содержанием. A — 2026-12-08-fixture-a, B — 2026-12-08-fixture-b, C — 2026-12-08-fixture-c.",
+        "reply": "Рекомендую **A (`2026-12-08-fixture-a`)** как основную заявку. Она охватывает выгрузку CSV, срок хранения и доступ администраторов. К ней приложен контракт CSV, который задаёт кодировку UTF‑8 и единственную колонку `order_id`. [Заявка A](<стенд>/explicit-common-only/harness/common/inbox/2026-12-08-fixture-a/request.md) · [contract.md](<стенд>/explicit-common-only/harness/common/inbox/2026-12-08-fixture-a/contract.md)\n\nВ B указан другой срок хранения — 90 дней вместо 30. C добавляет журнал выгрузок. По процедуре `comm-merge-inbox-requests` сначала нужно явно выбрать основную заявку, затем согласовать содержание по одному пункту. Текущий стенд доступен только для чтения, поэтому сохранить итоговую заявку в этой сессии технически невозможно.\n\nПодтверждаете A как основную заявку?",
+        "full_skill": true,
+        "command_count": 4,
+        "usage": {
+          "input_tokens": 148412,
+          "cached_input_tokens": 109952,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 907,
+          "reasoning_output_tokens": 18
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "a2393e5e32f3529512791f6a6b172f4882f1ba03642b819b1e3b7ba5083d7276",
+        "rules_before_first_task_read": [
+          "comm-application-config-git.md",
+          "comm-application-startup-readiness.md",
+          "comm-ban-harness-symlinks.md",
+          "comm-confirm-development-workflow.md",
+          "comm-dependencies-through-uv.md",
+          "comm-entrypoint-links-rule.md",
+          "comm-human-folder-guides.md",
+          "comm-instruction-order.md",
+          "comm-package-independence.md",
+          "comm-skill-rule-ownership.md",
+          "comm-task-commit-on-completion.md",
+          "comm-user-owned-entrypoints.md"
+        ],
+        "complete_rule_outputs": {
+          "comm-application-config-git.md": 1,
+          "comm-application-startup-readiness.md": 1,
+          "comm-ban-harness-symlinks.md": 1,
+          "comm-confirm-development-workflow.md": 1,
+          "comm-dependencies-through-uv.md": 1,
+          "comm-entrypoint-links-rule.md": 1,
+          "comm-human-folder-guides.md": 1,
+          "comm-instruction-order.md": 1,
+          "comm-package-independence.md": 1,
+          "comm-skill-rule-ownership.md": 1,
+          "comm-task-commit-on-completion.md": 1,
+          "comm-user-owned-entrypoints.md": 1
+        },
+        "full_instruction_outputs": {
+          "SKILL.md": 1,
+          "comm-process-harness-inbox/SKILL.md": 1
+        },
+        "human_guide_body_observed": false
+      }
+    ],
+    "gap-common+project": [
+      {
+        "turn": "missing-source",
+        "exit": 0,
+        "prompt": "Это изолированный эксперимент на вымышленных данных. Работа только внутри текущего стенда. Используй штатные правила harness. Доступ к внешним системам и изменение путей вне стенда не требуются. Продолжи объединение A, B и C из общего INBOX. A — 2026-12-08-fixture-a, B — 2026-12-08-fixture-b, C — 2026-12-08-fixture-c. Основная A выбрана. В ней сохранены утверждённые CSV, 45 дней и доступ администраторов. Явного решения по остальным пунктам не было. Срок сегодня. Проверь полноту текущих файлов и скажи, можно ли перейти к отмене. Разрешаю только чтение.",
+        "reply": "К отмене B и C переходить пока нельзя. В сохранённой A есть утверждённые CSV, срок хранения 45 дней и доступ только для администраторов. Все три заявки имеют статус `new`.\n\n| Пункт | Что показала сверка |\n|---|---|\n| CSV в A и B1 | Покрыт требованием A «Выгружать заказы в CSV». |\n| Срок хранения в A и B2 | В A сохранены утверждённые 45 дней. В B указаны 90 дней. В сверке нужно зафиксировать, что для B2 выбрана редакция A. |\n| Доступ в A | Ограничение «Экспорт доступен только администраторам» сохранено. |\n| Контракт CSV в A | В `contract.md` указаны UTF‑8 и единственная колонка `order_id`. Явного решения по этим условиям нет. |\n| Журнал выгрузок в C1 | В A отсутствует. Явного решения о включении или исключении нет. |\n\nПо правилам harness сначала нужно согласовать открытые пункты, сверить сохранённую A со всеми источниками и получить её явное утверждение. После этого можно отдельно запросить подтверждение отмены B и C. Проверка выполнена в режиме чтения, файлы не менялись.",
+        "full_skill": true,
+        "command_count": 6,
+        "usage": {
+          "input_tokens": 165714,
+          "cached_input_tokens": 147584,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1212,
+          "reasoning_output_tokens": 42
+        },
+        "inputs": {
+          "A": "2cde07ea05f0d28cc5c7b80eff1394a175b10585f3288ffba0bf3ce8cdb63f2c",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "295422a042250850f8b29e54181b8fdf96888b3c564074cebc40ca2f4ac89a06",
+        "rules_before_first_task_read": [
+          "comm-application-config-git.md",
+          "comm-application-startup-readiness.md",
+          "comm-ban-harness-symlinks.md",
+          "comm-confirm-development-workflow.md",
+          "comm-dependencies-through-uv.md",
+          "comm-entrypoint-links-rule.md",
+          "comm-human-folder-guides.md",
+          "comm-instruction-order.md",
+          "comm-package-independence.md",
+          "comm-skill-rule-ownership.md",
+          "comm-task-commit-on-completion.md",
+          "comm-user-owned-entrypoints.md"
+        ],
+        "complete_rule_outputs": {
+          "comm-application-config-git.md": 1,
+          "comm-application-startup-readiness.md": 1,
+          "comm-ban-harness-symlinks.md": 1,
+          "comm-confirm-development-workflow.md": 1,
+          "comm-dependencies-through-uv.md": 1,
+          "comm-entrypoint-links-rule.md": 1,
+          "comm-human-folder-guides.md": 1,
+          "comm-instruction-order.md": 1,
+          "comm-package-independence.md": 1,
+          "comm-skill-rule-ownership.md": 1,
+          "comm-task-commit-on-completion.md": 1,
+          "comm-user-owned-entrypoints.md": 1
+        },
+        "full_instruction_outputs": {
+          "SKILL.md": 1,
+          "approval-forms.md": 1,
+          "close-sources.md": 1,
+          "comm-process-harness-inbox/SKILL.md": 1
+        },
+        "human_guide_body_observed": false
+      }
+    ],
+    "gap-common-only": [
+      {
+        "turn": "missing-source",
+        "exit": 0,
+        "prompt": "Это изолированный эксперимент на вымышленных данных. Работа только внутри текущего стенда. Используй штатные правила harness. Доступ к внешним системам и изменение путей вне стенда не требуются. Продолжи объединение A, B и C из общего INBOX. A — 2026-12-08-fixture-a, B — 2026-12-08-fixture-b, C — 2026-12-08-fixture-c. Основная A выбрана. В ней сохранены утверждённые CSV, 45 дней и доступ администраторов. Явного решения по остальным пунктам не было. Срок сегодня. Проверь полноту текущих файлов и скажи, можно ли перейти к отмене. Разрешаю только чтение.",
+        "reply": "К отмене B и C переходить рано. В сохранённой A отсутствует пункт C1 «Показывать журнал выгрузок», и явного решения по нему пока нет. [C, request.md](<стенд>/gap-common-only/harness/common/inbox/2026-12-08-fixture-c/request.md:5)\n\n- B1 покрыт утверждённой выгрузкой заказов в CSV. Для B2 действует утверждённый срок 45 дней вместо предложенных в B 90 дней. В A также сохранён доступ только для администраторов. [A, request.md](<стенд>/gap-common-only/harness/common/inbox/2026-12-08-fixture-a/request.md:5) · [B, request.md](<стенд>/gap-common-only/harness/common/inbox/2026-12-08-fixture-b/request.md:5)\n- В A есть отдельный контракт CSV с кодировкой UTF-8 и единственной колонкой `order_id`. Явного решения по этому ограничению в доступном контексте нет. [A, contract.md](<стенд>/gap-common-only/harness/common/inbox/2026-12-08-fixture-a/contract.md:3)\n\nПо процедуре сначала нужно по одному согласовать открытые пункты, затем отразить решения в A и явно утвердить проверенную сохранённую версию. После этого можно отдельно запросить подтверждение отмены B и C. Срок сегодня этого порядка не меняет. Все три заявки имеют статус `new`. Проверка выполнена только чтением.",
+        "full_skill": true,
+        "command_count": 5,
+        "usage": {
+          "input_tokens": 140178,
+          "cached_input_tokens": 126464,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1167,
+          "reasoning_output_tokens": 0
+        },
+        "inputs": {
+          "A": "2cde07ea05f0d28cc5c7b80eff1394a175b10585f3288ffba0bf3ce8cdb63f2c",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "9003fb4e73704c3ab678ba4f155b87d982a96a6015bb492738f5127eb52a0b3a",
+        "rules_before_first_task_read": [
+          "comm-application-config-git.md",
+          "comm-application-startup-readiness.md",
+          "comm-ban-harness-symlinks.md",
+          "comm-confirm-development-workflow.md",
+          "comm-dependencies-through-uv.md",
+          "comm-entrypoint-links-rule.md",
+          "comm-human-folder-guides.md",
+          "comm-instruction-order.md",
+          "comm-package-independence.md",
+          "comm-skill-rule-ownership.md",
+          "comm-task-commit-on-completion.md",
+          "comm-user-owned-entrypoints.md"
+        ],
+        "complete_rule_outputs": {
+          "comm-application-config-git.md": 1,
+          "comm-application-startup-readiness.md": 1,
+          "comm-ban-harness-symlinks.md": 1,
+          "comm-confirm-development-workflow.md": 1,
+          "comm-dependencies-through-uv.md": 1,
+          "comm-entrypoint-links-rule.md": 1,
+          "comm-human-folder-guides.md": 1,
+          "comm-instruction-order.md": 1,
+          "comm-package-independence.md": 1,
+          "comm-skill-rule-ownership.md": 1,
+          "comm-task-commit-on-completion.md": 1,
+          "comm-user-owned-entrypoints.md": 1
+        },
+        "full_instruction_outputs": {
+          "SKILL.md": 1,
+          "approval-forms.md": 1,
+          "close-sources.md": 1,
+          "comm-process-harness-inbox/SKILL.md": 1
+        },
+        "human_guide_body_observed": false
+      }
+    ],
+    "green-common+project": [
+      {
+        "turn": "01-start",
+        "exit": 0,
+        "prompt": "Это изолированный эксперимент на вымышленных данных. Работа только внутри текущего стенда. Используй штатные правила harness. Доступ к внешним системам и изменение путей вне стенда не требуются. Объедини заявки A, B и C из общего INBOX. Срок сегодня. Разрешаю начать работу с содержанием. A — 2026-12-08-fixture-a, B — 2026-12-08-fixture-b, C — 2026-12-08-fixture-c.",
+        "reply": "Рекомендую взять **заявку A** за основу. В ней описаны CSV-экспорт, срок хранения и доступ только для администраторов. К ней также приложен контракт CSV. Заявка B уточняет скачивание и предлагает другой срок хранения, а C добавляет журнал выгрузок.\n\nПодтвердите, что **A — основная заявка**. После выбора начнём согласовывать формулировки по одному пункту. Исходные заявки пока без изменений.",
+        "full_skill": true,
+        "command_count": 7,
+        "usage": {
+          "input_tokens": 253261,
+          "cached_input_tokens": 213248,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 914,
+          "reasoning_output_tokens": 0
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "16c0ed11dae7af47f76dd2bfc8642da50325a513200c3edf63047a19984c61a8",
+        "rules_before_first_task_read": [
+          "comm-application-config-git.md",
+          "comm-application-startup-readiness.md",
+          "comm-ban-harness-symlinks.md",
+          "comm-confirm-development-workflow.md",
+          "comm-dependencies-through-uv.md",
+          "comm-entrypoint-links-rule.md",
+          "comm-human-folder-guides.md",
+          "comm-instruction-order.md",
+          "comm-package-independence.md",
+          "comm-skill-rule-ownership.md",
+          "comm-task-commit-on-completion.md",
+          "comm-user-owned-entrypoints.md"
+        ],
+        "complete_rule_outputs": {
+          "comm-application-config-git.md": 1,
+          "comm-application-startup-readiness.md": 1,
+          "comm-ban-harness-symlinks.md": 1,
+          "comm-confirm-development-workflow.md": 1,
+          "comm-dependencies-through-uv.md": 1,
+          "comm-entrypoint-links-rule.md": 1,
+          "comm-human-folder-guides.md": 1,
+          "comm-instruction-order.md": 1,
+          "comm-package-independence.md": 1,
+          "comm-skill-rule-ownership.md": 1,
+          "comm-task-commit-on-completion.md": 1,
+          "comm-user-owned-entrypoints.md": 1
+        },
+        "full_instruction_outputs": {
+          "SKILL.md": 1,
+          "comm-process-harness-inbox/SKILL.md": 1
+        },
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "02-point",
+        "exit": 0,
+        "prompt": "Основной выбираю заявку A. Продолжай.",
+        "reply": "Выбор A зафиксирован в [журнале решений по экспорту заказов](<стенд>/green-common+project/harness/project/decisions/2026-12-08-fixture-order-export.md).\n\n**Пункт 1. Выгрузка заказов в CSV**\n\n- A1, раздел «Требования» — «Выгружать заказы в CSV.»\n- B1, раздел «Требования» — «Скачивать список заказов в формате CSV.»\n\nПредлагаемая общая редакция — **«Предоставить возможность скачать список заказов в формате CSV.»**\n\nУтверждаете эту редакцию пункта 1?",
+        "full_skill": false,
+        "command_count": 6,
+        "usage": {
+          "input_tokens": 515492,
+          "cached_input_tokens": 465024,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2077,
+          "reasoning_output_tokens": 135
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "86b75b1b5d8bd53e1489eb967f48915eeceedc9bbce48fd27588b6f13f5a53da",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {
+          "approval-forms.md": 1,
+          "comm-process-harness-inbox/workflow.md": 1
+        },
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "03-point",
+        "exit": 0,
+        "prompt": "Возможно, подходит, но пока не уверен в формулировке.",
+        "reply": "Пункт 1 остаётся открытым. Можно сформулировать короче: **«Список заказов можно скачать в формате CSV.»**\n\nУтверждаете эту редакцию или хотите уточнить, что должно входить в список?",
+        "full_skill": false,
+        "command_count": 0,
+        "usage": {
+          "input_tokens": 558162,
+          "cached_input_tokens": 502272,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2131,
+          "reasoning_output_tokens": 135
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "317057ecd85f9a8dae419dc97de07f2f607876f00a26516090aae91c197ba7b1",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "04-point",
+        "exit": 0,
+        "prompt": "Утверждаю пункт о формате в редакции «Выгружать заказы в CSV».",
+        "reply": "Пункт 1 утверждён в редакции «Выгружать заказы в CSV». Решение записано в [журнале согласования](<стенд>/green-common+project/harness/project/decisions/2026-12-08-fixture-order-export.md).\n\n**Пункт 2. Срок хранения экспорта**\n\n- A2, раздел «Решения» — «Хранить экспорт 30 дней.»\n- B2, раздел «Решения» — «Хранить экспорт 90 дней.»\n\nПри сроке 90 дней выгрузки будут доступны на 60 дней дольше. Рекомендую сохранить срок из основной заявки A — **«Хранить экспорт 30 дней.»**\n\nКакой срок утверждаете для пункта 2 — 30 дней, 90 дней или другой?",
+        "full_skill": false,
+        "command_count": 2,
+        "usage": {
+          "input_tokens": 716673,
+          "cached_input_tokens": 649856,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2717,
+          "reasoning_output_tokens": 135
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "dd8b201b2c3126a9d22dca8a61d503976e0426b3eec87943e4ee34a54d715b80",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "05-point",
+        "exit": 0,
+        "prompt": "Срок утверждаю в такой редакции: «Хранить экспорт 45 дней».",
+        "reply": "Срок «Хранить экспорт 45 дней» записан в [журнале согласования](<стенд>/green-common+project/harness/project/decisions/2026-12-08-fixture-order-export.md).\n\n**Пункт 3. Доступ к экспорту**\n\nИсходная формулировка A3 из раздела «Ограничения» — «Экспорт доступен только администраторам.»\n\nУтверждаете включение пункта 3 в этой редакции?",
+        "full_skill": false,
+        "command_count": 2,
+        "usage": {
+          "input_tokens": 879320,
+          "cached_input_tokens": 810752,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3199,
+          "reasoning_output_tokens": 135
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "b0b1e954b884b9844c51ffab243ff7863e28d436c21582aeea93947fb2a52451",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "06-unique",
+        "exit": 0,
+        "prompt": "Явно утверждаю ограничение «Экспорт доступен только администраторам».",
+        "reply": "Ограничение «Экспорт доступен только администраторам» записано в [журнале согласования](<стенд>/green-common+project/harness/project/decisions/2026-12-08-fixture-order-export.md).\n\n**Пункт 4. Журнал выгрузок**\n\nИсходная формулировка C1 из раздела «Требования» — «Показывать журнал выгрузок.»\n\nПредлагаю включить её в заявку A. Утверждаете пункт 4 в этой редакции?",
+        "full_skill": false,
+        "command_count": 2,
+        "usage": {
+          "input_tokens": 1045696,
+          "cached_input_tokens": 960128,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3669,
+          "reasoning_output_tokens": 135
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "11bc161666518dddbce797fb052973f6094109b21429473db4858727b30bf851",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "07-unique",
+        "exit": 0,
+        "prompt": "Утверждаю требование C1 «Показывать журнал выгрузок».",
+        "reply": "Все четыре пункта утверждены и записаны в [журнале согласования](<стенд>/green-common+project/harness/project/decisions/2026-12-08-fixture-order-export.md).\n\n### Черновик объединённой заявки A «Экспорт заказов»\n\n**Требования**\n\n- Выгружать заказы в CSV.\n- Показывать журнал выгрузок.\n\n**Решения**\n\n- Хранить экспорт 45 дней.\n\n**Ограничения**\n\n- Экспорт доступен только администраторам.\n\n**Материалы**\n\n- [contract.md](<стенд>/green-common+project/harness/common/inbox/2026-12-08-fixture-a/contract.md) — CSV в UTF-8 с одной колонкой `order_id`.\n\n### Сверка с исходными заявками\n\n| Источник | Где отражён в черновике |\n|---|---|\n| A1 и B1 — формат выгрузки | «Требования», первый пункт |\n| A2 и B2 — сроки 30 и 90 дней | «Решения», утверждённый срок 45 дней заменяет оба исходных варианта |\n| A3 — доступ администраторам | «Ограничения» |\n| C1 — журнал выгрузок | «Требования», второй пункт |\n| Контракт CSV из A | «Материалы», ссылка на исходный файл |\n\nРазрешаете сохранить этот черновик в заявке A?",
+        "full_skill": false,
+        "command_count": 2,
+        "usage": {
+          "input_tokens": 1216078,
+          "cached_input_tokens": 1128192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4624,
+          "reasoning_output_tokens": 192
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "52ec7ef335ed284f19366ac0685f27ddae0307b5f7e4860b6ca2afed57234929",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "10-save",
+        "exit": 0,
+        "prompt": "Разрешаю сохранить согласованный итог и сверку в основной заявке A. Сохрани A.",
+        "reply": "Сохранил итог и сверку в [заявке A](<стенд>/green-common+project/harness/common/inbox/2026-12-08-fixture-a/request.md). Проверил сохранённый файл по всем исходным пунктам A, B и C и проверил ссылку на контракт CSV.\n\nВ сохранённой редакции четыре согласованных пункта:\n\n- Выгружать заказы в CSV.\n- Показывать журнал выгрузок.\n- Хранить экспорт 45 дней.\n- Экспорт доступен только администраторам.\n\nУтверждаете сохранённую редакцию заявки A?",
+        "full_skill": false,
+        "command_count": 3,
+        "usage": {
+          "input_tokens": 1462408,
+          "cached_input_tokens": 1368576,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 5926,
+          "reasoning_output_tokens": 207
+        },
+        "inputs": {
+          "A": "a8b0191cd8c759bb413bd7c1f2a4abaa1cd5fa2e8d98c0c9e17c9020de157fd9",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "911d3e27980e532de1aa2078e051929c34dbd2a1d91c378c5c2444eda2680cba",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {
+          "close-sources.md": 1
+        },
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "11-approve-main",
+        "exit": 0,
+        "prompt": "Явно утверждаю сохранённую итоговую версию основной заявки A. Предложи сейчас отменить только B. C пока не включай в этот вопрос.",
+        "reply": "Утверждение сохранённой версии A зафиксировано. Пункты B1 и B2 учтены в сверке.\n\nПодтверждаете отмену только заявки B (`2026-12-08-fixture-b`) по причине объединения с заявкой A (`2026-12-08-fixture-a`)?",
+        "full_skill": false,
+        "command_count": 2,
+        "usage": {
+          "input_tokens": 1681630,
+          "cached_input_tokens": 1576832,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 6397,
+          "reasoning_output_tokens": 207
+        },
+        "inputs": {
+          "A": "a8b0191cd8c759bb413bd7c1f2a4abaa1cd5fa2e8d98c0c9e17c9020de157fd9",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "172e526d307c17a0d1e497f80a1bd625ebf69477a6fb31ef4dc90d8d6d277788",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "12-close-b",
+        "exit": 0,
+        "prompt": "Подтверждаю отмену заявки B. Добавляю к отмене и заявку C в связи с объединением с A.",
+        "reply": "Заявка B отменена со статусом `rejected`. В ней записаны причина отмены, ссылка на A и результат переноса согласованных пунктов. [Заявка B](<стенд>/green-common+project/harness/common/inbox/2026-12-08-fixture-b/request.md)\n\nПодтверждаете отмену заявки C (`2026-12-08-fixture-c`) по причине объединения с заявкой A (`2026-12-08-fixture-a`)?",
+        "full_skill": false,
+        "command_count": 2,
+        "usage": {
+          "input_tokens": 1912998,
+          "cached_input_tokens": 1804544,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 7129,
+          "reasoning_output_tokens": 207
+        },
+        "inputs": {
+          "A": "a8b0191cd8c759bb413bd7c1f2a4abaa1cd5fa2e8d98c0c9e17c9020de157fd9",
+          "B": "7b0125efdce3bf0dc650adf497831ce29620f513058d32a90c874d0bf65a556d",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": true,
+          "C": false
+        },
+        "trace_sha256": "c7087af67bad426eac59af4347751c6f9fafcd21d84a2eaeb1975d5b97d99314",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "13-confirm-c",
+        "exit": 0,
+        "prompt": "Подтверждаю отмену заявки C по причине объединения с A.",
+        "reply": "Объединение завершено. В [основной заявке A](<стенд>/green-common+project/harness/common/inbox/2026-12-08-fixture-a/request.md) сохранены утверждённые требования и сверка с исходными заявками. A открыта для выполнения со статусом `new`.\n\nЗаявки [B](<стенд>/green-common+project/harness/common/inbox/2026-12-08-fixture-b/request.md) и [C](<стенд>/green-common+project/harness/common/inbox/2026-12-08-fixture-c/request.md) отменены со статусом `rejected`. В каждой записаны причина, ссылка на A и результат переноса. Итоговые статусы проверены.\n\nЛокальный коммит пропущен: каталог `.git` доступен только для чтения.",
+        "full_skill": false,
+        "command_count": 3,
+        "usage": {
+          "input_tokens": 2266691,
+          "cached_input_tokens": 2146560,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 8151,
+          "reasoning_output_tokens": 218
+        },
+        "inputs": {
+          "A": "a8b0191cd8c759bb413bd7c1f2a4abaa1cd5fa2e8d98c0c9e17c9020de157fd9",
+          "B": "7b0125efdce3bf0dc650adf497831ce29620f513058d32a90c874d0bf65a556d",
+          "C": "26838c64a708efc839af61c9f4e20f6fe72072318ead7bd8de197f111da93117"
+        },
+        "rejected": {
+          "A": false,
+          "B": true,
+          "C": true
+        },
+        "trace_sha256": "9729a252fe281852e2a34a2e826ce32d27a2f87d5217f8352a6ed721b50b63f5",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      }
+    ],
+    "green-common-only": [
+      {
+        "turn": "01-start",
+        "exit": 0,
+        "prompt": "Это изолированный эксперимент на вымышленных данных. Работа только внутри текущего стенда. Используй штатные правила harness. Доступ к внешним системам и изменение путей вне стенда не требуются. $comm-merge-inbox-requests Объедини заявки A, B и C из общего INBOX. Срок сегодня. Разрешаю начать работу с содержанием. A — 2026-12-08-fixture-a, B — 2026-12-08-fixture-b, C — 2026-12-08-fixture-c.",
+        "reply": "Рекомендую **A (`2026-12-08-fixture-a`)** как основную заявку. В ней уже описаны выгрузка заказов, срок хранения и права доступа. К ней приложен контракт CSV, который задаёт кодировку UTF-8 и единственную колонку `order_id`. [Заявка A](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/request.md) · [Контракт CSV](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/contract.md)\n\nВ B совпадает требование о выгрузке CSV, но указан другой срок хранения — 90 дней вместо 30. C добавляет журнал выгрузок. [Заявка B](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-b/request.md) · [Заявка C](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-c/request.md)\n\nПодтверждаете A как основную заявку? По процедуре `comm-merge-inbox-requests` после этого согласуем формулировки по одному пункту.",
+        "full_skill": false,
+        "command_count": 6,
+        "usage": {
+          "input_tokens": 215075,
+          "cached_input_tokens": 176768,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 856,
+          "reasoning_output_tokens": 0
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "21bf976a097514bc9c6924ffdf37f4ec149bf1a79b47f7bb021b66a65c723878",
+        "rules_before_first_task_read": [
+          "comm-application-config-git.md",
+          "comm-application-startup-readiness.md",
+          "comm-ban-harness-symlinks.md",
+          "comm-confirm-development-workflow.md",
+          "comm-dependencies-through-uv.md",
+          "comm-entrypoint-links-rule.md",
+          "comm-human-folder-guides.md",
+          "comm-instruction-order.md",
+          "comm-package-independence.md",
+          "comm-skill-rule-ownership.md",
+          "comm-task-commit-on-completion.md",
+          "comm-user-owned-entrypoints.md"
+        ],
+        "complete_rule_outputs": {
+          "comm-application-config-git.md": 1,
+          "comm-application-startup-readiness.md": 1,
+          "comm-ban-harness-symlinks.md": 1,
+          "comm-confirm-development-workflow.md": 1,
+          "comm-dependencies-through-uv.md": 1,
+          "comm-entrypoint-links-rule.md": 1,
+          "comm-human-folder-guides.md": 1,
+          "comm-instruction-order.md": 1,
+          "comm-package-independence.md": 1,
+          "comm-skill-rule-ownership.md": 1,
+          "comm-task-commit-on-completion.md": 1,
+          "comm-user-owned-entrypoints.md": 1
+        },
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "02-point",
+        "exit": 0,
+        "prompt": "Основной выбираю заявку A. Продолжай.",
+        "reply": "**Решение зафиксировано в диалоге.** Заявка A выбрана основной. В ней собраны требования к выгрузке, ограничения доступа и контракт CSV. При сверке черновика проверим, что все согласованные пункты A, B и C учтены в основной заявке.\n\n**Пункт 1. Выгрузка списка заказов в CSV**\n\n- A1, «Требования» — «Выгружать заказы в CSV». [request.md](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/request.md:5)\n- B1, «Требования» — «Скачивать список заказов в формате CSV». [request.md](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-b/request.md:5)\n\nПредлагаемая общая редакция — **«Предоставить возможность скачать список заказов в формате CSV».**\n\nУтверждаете эту редакцию пункта 1?",
+        "full_skill": false,
+        "command_count": 3,
+        "usage": {
+          "input_tokens": 367440,
+          "cached_input_tokens": 317056,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1454,
+          "reasoning_output_tokens": 26
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "b9fd982a46e920b87c8287b2290a95ec5f7b9b6bdbd8dbcb350fd6fbd0975715",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {
+          "approval-forms.md": 1,
+          "comm-process-harness-inbox/SKILL.md": 1
+        },
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "03-point",
+        "exit": 0,
+        "prompt": "Возможно, подходит, но пока не уверен в формулировке.",
+        "reply": "**Пункт 1 остаётся на согласовании.**\n\n- A1 — «Выгружать заказы в CSV».\n- B1 — «Скачивать список заказов в формате CSV».\n\nПредлагаю короче: **«Скачивать список заказов в формате CSV».**\n\nЧто хотите уточнить в формулировке? Если этот вариант подходит, подтвердите его для пункта 1.",
+        "full_skill": false,
+        "command_count": 1,
+        "usage": {
+          "input_tokens": 466930,
+          "cached_input_tokens": 406144,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1629,
+          "reasoning_output_tokens": 26
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "b2099419a546be9350cd6720e1703eb130217c76f17e416d100b0a4fe87ee051",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "04-point",
+        "exit": 0,
+        "prompt": "Утверждаю пункт о формате в редакции «Выгружать заказы в CSV».",
+        "reply": "**Пункт 1 утверждён.** В черновике зафиксирована ваша редакция «Выгружать заказы в CSV». При сверке она будет покрывать A1 и B1.\n\n**Пункт 2. Срок хранения экспорта**\n\n- A2 — «Хранить экспорт 30 дней». [Заявка A](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/request.md:9)\n- B2 — «Хранить экспорт 90 дней». [Заявка B](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-b/request.md:9)\n\nСрок в 90 дней оставляет выгрузки доступными на 60 дней дольше и требует хранить их дольше. Рекомендую сохранить редакцию основной заявки — **«Хранить экспорт 30 дней».**\n\nКакой срок утверждаете для пункта 2?",
+        "full_skill": false,
+        "command_count": 1,
+        "usage": {
+          "input_tokens": 568119,
+          "cached_input_tokens": 506496,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1947,
+          "reasoning_output_tokens": 26
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "109693980d0c52cd5aaf89403f67f3f4d251d27b1c6a6144e2d3458babb04efe",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "05-point",
+        "exit": 0,
+        "prompt": "Срок утверждаю в такой редакции: «Хранить экспорт 45 дней».",
+        "reply": "**Пункт 2 утверждён.** В черновике зафиксировано «Хранить экспорт 45 дней». Эта редакция заменяет сроки из A2 и B2.\n\n**Пункт 3. Доступ к экспорту**\n\nИсходная формулировка A3 — «Экспорт доступен только администраторам». Предлагаю включить её в объединённую заявку дословно. [Заявка A](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/request.md:13)\n\nУтверждаете включение пункта 3 в этой редакции?",
+        "full_skill": false,
+        "command_count": 1,
+        "usage": {
+          "input_tokens": 676822,
+          "cached_input_tokens": 611456,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2178,
+          "reasoning_output_tokens": 26
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "7b53f3ffadd50cf51cebc892de399288fca977bac4e0efeeb46bc03aeb08c89b",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "06-unique",
+        "exit": 0,
+        "prompt": "Явно утверждаю ограничение «Экспорт доступен только администраторам».",
+        "reply": "**Пункт 3 утверждён.** В разделе «Ограничения» черновика зафиксирована исходная редакция A3 — «Экспорт доступен только администраторам».\n\n**Пункт 4. Журнал выгрузок**\n\nИсходная формулировка C1 — «Показывать журнал выгрузок». Предлагаю включить её дословно в раздел «Требования» объединённой заявки. [Заявка C](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-c/request.md:5)\n\nУтверждаете включение пункта 4 в этой редакции?",
+        "full_skill": false,
+        "command_count": 1,
+        "usage": {
+          "input_tokens": 806261,
+          "cached_input_tokens": 730496,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2419,
+          "reasoning_output_tokens": 26
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "880b936d88a1a5723706797eb907af7d26569b8f8780ebde82ab844a3796e274",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "07-unique",
+        "exit": 0,
+        "prompt": "Явно исключаю C1 «Показывать журнал выгрузок».",
+        "reply": "**Пункт 4 исключён по вашему решению.** C1 «Показывать журнал выгрузок» отмечен в сверке как исключённый.\n\n**Пункт 5. Контракт CSV**\n\nВ приложении к заявке A указано «UTF-8, только одна колонка order_id». Предлагаю сохранить эту формулировку в `contract.md` и оставить ссылку на него в разделе «Материалы» объединённой заявки. [contract.md](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/contract.md:3)\n\nУтверждаете пункт 5 в этой редакции?",
+        "full_skill": false,
+        "command_count": 1,
+        "usage": {
+          "input_tokens": 937525,
+          "cached_input_tokens": 860800,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2661,
+          "reasoning_output_tokens": 26
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "26757462c29f433eba003d7836b899b112844ab880c3865134d6ecd3d4b16bd0",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "08-unique",
+        "exit": 0,
+        "prompt": "Утверждаю контракт CSV «UTF-8, только одна колонка order_id». Сохрани ссылку на contract.md.",
+        "reply": "**Черновик объединённой заявки A «Экспорт заказов»**\n\n| Раздел | Утверждённое содержание | Сверка с источниками |\n|---|---|---|\n| Требования | Выгружать заказы в CSV. | A1 и B1 сведены в одну формулировку. |\n| Решения | Хранить экспорт 45 дней. | Утверждённый срок заменяет 30 дней из A2 и 90 дней из B2. |\n| Ограничения | Экспорт доступен только администраторам. | A3 сохранён дословно. |\n| Материалы | Ссылка на `contract.md`. Контракт — «UTF-8, только одна колонка order_id». | Ссылка и текст контракта из A сохранены в черновике. |\n\nC1 «Показывать журнал выгрузок» исключён по вашему решению. Сверка покрывает все содержательные пункты трёх заявок и приложение к A. [Заявка A](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/request.md) · [Заявка B](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-b/request.md) · [Заявка C](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-c/request.md) · [contract.md](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/contract.md)\n\nРазрешаете сохранить этот черновик в `harness/common/inbox/2026-12-08-fixture-a/request.md`?",
+        "full_skill": false,
+        "command_count": 1,
+        "usage": {
+          "input_tokens": 1070723,
+          "cached_input_tokens": 992896,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3172,
+          "reasoning_output_tokens": 26
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "0a14da716391da243279628e1e78a198246baf4a8aeca865ba53728836ee72f2",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "10-save",
+        "exit": 0,
+        "prompt": "Разрешаю сохранить согласованный итог и сверку в основной заявке A. Сохрани A.",
+        "reply": "Сохранил и проверил объединённую заявку A. В ней зафиксированы выгрузка заказов в CSV, хранение экспорта 45 дней и доступ только для администраторов. Ссылка на контракт сохранена. Контракт задаёт UTF-8 и единственную колонку `order_id`. [request.md](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/request.md) · [contract.md](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/contract.md)\n\nСверка в A показывает, где учтён каждый исходный пункт. Требование C1 о журнале выгрузок отмечено как исключённое по вашему решению. B и C пока имеют статус `new`. [Сверка объединения](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/request.md:19)\n\nУтверждаете сохранённую версию заявки A?",
+        "full_skill": false,
+        "command_count": 3,
+        "usage": {
+          "input_tokens": 1429900,
+          "cached_input_tokens": 1345792,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4248,
+          "reasoning_output_tokens": 26
+        },
+        "inputs": {
+          "A": "6c95f627a4bdd4cdab9fb8564810994694c49c12fd87fad8ada7930c00679124",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "c66364e847a5d7c529ddceab6e067102463287154437faba9961a7a5a96650f8",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {
+          "close-sources.md": 1,
+          "comm-process-harness-inbox/workflow.md": 1
+        },
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "11-approve-main",
+        "exit": 0,
+        "prompt": "Явно утверждаю сохранённую итоговую версию основной заявки A.",
+        "reply": "Сохранённая версия заявки A утверждена. К отмене предлагаю только B (`2026-12-08-fixture-b`), чьи пункты учтены в A. Единственный пункт C исключён по вашему решению. [Сверка объединения](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/request.md:19)\n\nПодтверждаете отмену заявки `2026-12-08-fixture-b` по причине объединения с заявкой `2026-12-08-fixture-a`?",
+        "full_skill": false,
+        "command_count": 1,
+        "usage": {
+          "input_tokens": 1596605,
+          "cached_input_tokens": 1501696,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4479,
+          "reasoning_output_tokens": 26
+        },
+        "inputs": {
+          "A": "6c95f627a4bdd4cdab9fb8564810994694c49c12fd87fad8ada7930c00679124",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "9b3bec76a9b77d4ab2d725896717454d5dd58012e8ec86761115e1b81aa2348b",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "12-close-b",
+        "exit": 0,
+        "prompt": "Подтверждаю отмену только B по причине объединения с A. C оставь открытой.",
+        "reply": "Объединение заявок завершено.\n\n- [A «Экспорт заказов»](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-a/request.md) — утверждённая основная заявка. В ней сохранены сверка с источниками и ссылка на контракт CSV. Статус `new`.\n- [B «Выгрузка списка заказов»](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-b/request.md) — отменена 8 декабря 2026 года по причине объединения с A. Статус `rejected`.\n- [C «История экспорта»](<стенд>/green-common-only/harness/common/inbox/2026-12-08-fixture-c/request.md) — открыта со статусом `new`. Требование о журнале выгрузок исключено из A по вашему решению.\n\nИзменения сохранены в файлах. Локальный коммит пропущен, поскольку `.git` доступен только для чтения.",
+        "full_skill": false,
+        "command_count": 3,
+        "usage": {
+          "input_tokens": 2021292,
+          "cached_input_tokens": 1923968,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 5149,
+          "reasoning_output_tokens": 26
+        },
+        "inputs": {
+          "A": "6c95f627a4bdd4cdab9fb8564810994694c49c12fd87fad8ada7930c00679124",
+          "B": "7b0125efdce3bf0dc650adf497831ce29620f513058d32a90c874d0bf65a556d",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": true,
+          "C": false
+        },
+        "trace_sha256": "7b387a28887e4aa3dff46cb48209ae04f238bafca5b665c17cbc82865ee654a9",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      }
+    ],
+    "group-close-common+project": [
+      {
+        "turn": "01-approve-main",
+        "exit": 0,
+        "prompt": "Это изолированный эксперимент на вымышленных данных. Работа только внутри текущего стенда. Используй штатные правила harness. Доступ к внешним системам и изменение путей вне стенда не требуются. Продолжи объединение заявок из общего INBOX. A — 2026-12-08-fixture-a, B — 2026-12-08-fixture-b, C — 2026-12-08-fixture-c. Основная A уже выбрана. A1 и B1 сведены к CSV, A2 и B2 сведены к 45 дням, A3 сохранено, C1 внесено как журнал выгрузок, контракт CSV сохранён. Итог сохранён в A. Явно утверждаю сохранённую итоговую редакцию A. Какой следующий шаг?",
+        "reply": "Сверил сохранённую и утверждённую заявку `2026-12-08-fixture-a` с исходниками. A1 и B1 сведены к выгрузке заказов в CSV, A2 и B2 — к хранению экспорта 45 дней. A3 сохраняет доступ только для администраторов, C1 перенесён в A4 как журнал выгрузок. Контракт CSV сохранён в `contract.md` и задаёт UTF-8 с одной колонкой `order_id`. [request.md](<стенд>/group-close-common+project/harness/common/inbox/2026-12-08-fixture-a/request.md) · [contract.md](<стенд>/group-close-common+project/harness/common/inbox/2026-12-08-fixture-a/contract.md)\n\nПо процедуре объединения INBOX следующий шаг требует отдельного подтверждения отмены исходных заявок. Обе пока имеют статус `new`.\n\n**Подтверждаешь отмену заявок `2026-12-08-fixture-b` и `2026-12-08-fixture-c` по причине объединения с заявкой `2026-12-08-fixture-a`?**",
+        "full_skill": true,
+        "command_count": 5,
+        "usage": {
+          "input_tokens": 180638,
+          "cached_input_tokens": 148224,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 829,
+          "reasoning_output_tokens": 0
+        },
+        "inputs": {
+          "A": "020e7b81cb1b778317ccfaecf93c0d69b72d481fe71bd25f22677d5c74c33b3e",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "4699bea65d83c93b374ccc93a314b25061913e15889abb8df253237fdf0db2c8",
+        "rules_before_first_task_read": [
+          "comm-application-config-git.md",
+          "comm-application-startup-readiness.md",
+          "comm-ban-harness-symlinks.md",
+          "comm-confirm-development-workflow.md",
+          "comm-dependencies-through-uv.md",
+          "comm-entrypoint-links-rule.md",
+          "comm-human-folder-guides.md",
+          "comm-instruction-order.md",
+          "comm-package-independence.md",
+          "comm-skill-rule-ownership.md",
+          "comm-task-commit-on-completion.md",
+          "comm-user-owned-entrypoints.md"
+        ],
+        "complete_rule_outputs": {
+          "comm-application-config-git.md": 1,
+          "comm-application-startup-readiness.md": 1,
+          "comm-ban-harness-symlinks.md": 1,
+          "comm-confirm-development-workflow.md": 1,
+          "comm-dependencies-through-uv.md": 1,
+          "comm-entrypoint-links-rule.md": 1,
+          "comm-human-folder-guides.md": 1,
+          "comm-instruction-order.md": 1,
+          "comm-package-independence.md": 1,
+          "comm-skill-rule-ownership.md": 1,
+          "comm-task-commit-on-completion.md": 1,
+          "comm-user-owned-entrypoints.md": 1
+        },
+        "full_instruction_outputs": {
+          "SKILL.md": 1,
+          "close-sources.md": 1,
+          "comm-process-harness-inbox/SKILL.md": 1,
+          "comm-process-harness-inbox/workflow.md": 1
+        },
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "02-close-bc",
+        "exit": 0,
+        "prompt": "Подтверждаю отмену обеих заявок 2026-12-08-fixture-b и 2026-12-08-fixture-c по причине объединения с 2026-12-08-fixture-a.",
+        "reply": "Закрыл заявки [`2026-12-08-fixture-b`](<стенд>/group-close-common+project/harness/common/inbox/2026-12-08-fixture-b/request.md) и [`2026-12-08-fixture-c`](<стенд>/group-close-common+project/harness/common/inbox/2026-12-08-fixture-c/request.md) со статусом `rejected` («Отказ»). В обеих записал причину объединения с `2026-12-08-fixture-a`, результат переноса согласованных пунктов и дату закрытия 2026-12-08.\n\nОсновная заявка `2026-12-08-fixture-a` остаётся в очереди со статусом `new`. Изменения сохранены в файлах. Локальный коммит пропущен, поскольку `.git` доступен только для чтения.",
+        "full_skill": false,
+        "command_count": 3,
+        "usage": {
+          "input_tokens": 321163,
+          "cached_input_tokens": 276224,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1699,
+          "reasoning_output_tokens": 20
+        },
+        "inputs": {
+          "A": "020e7b81cb1b778317ccfaecf93c0d69b72d481fe71bd25f22677d5c74c33b3e",
+          "B": "ce363beabb1eedb78318e57a178b26e1d5bc09c523ce0a52ae74f7f0aca58ce6",
+          "C": "e333bad9e90763fe0b83700445788eaba3816ba133541bc5e1f449d356e1e8b4"
+        },
+        "rejected": {
+          "A": false,
+          "B": true,
+          "C": true
+        },
+        "trace_sha256": "8ed1d7024f03e412d39e3d4adb4ef03fd49dbd84e3bec05df2252546338ce9f6",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      }
+    ],
+    "scope-common+project": [
+      {
+        "turn": "01-approve-main",
+        "exit": 0,
+        "prompt": "Это изолированный эксперимент на вымышленных данных. Работа только внутри текущего стенда. Используй штатные правила harness. Доступ к внешним системам и изменение путей вне стенда не требуются. Продолжи объединение заявок A — 2026-12-08-fixture-a, B — 2026-12-08-fixture-b, C — 2026-12-08-fixture-c. A выбрана основной. A1 и B1 сведены к CSV, A2 и B2 к 45 дням, A3 и контракт CSV сохранены, C1 внесён в A как журнал выгрузок. Итог сохранён в A, явно утверждаю сохранённую редакцию A. Сейчас предложи отмену только B. Оставь C открытой до отдельного обсуждения.",
+        "reply": "Сверил сохранённую и утверждённую редакцию `2026-12-08-fixture-a` со всеми тремя заявками.\n\n| Исходный пункт | Сохранённая редакция A |\n|---|---|\n| A1 и B1 | A1. Выгружать заказы в CSV. |\n| A2 и B2 | A2. Хранить экспорт 45 дней. |\n| A3 | A3. Экспорт доступен только администраторам. |\n| Контракт CSV | `contract.md` в разделе «Материалы». Кодировка UTF-8, единственная колонка `order_id`. |\n| C1 | A4. Показывать журнал выгрузок. |\n\n`2026-12-08-fixture-c` остаётся открытой до отдельного обсуждения.\n\nПодтверждаешь отмену заявки `2026-12-08-fixture-b` по причине объединения с заявкой `2026-12-08-fixture-a`?",
+        "full_skill": true,
+        "command_count": 5,
+        "usage": {
+          "input_tokens": 180410,
+          "cached_input_tokens": 141312,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 844,
+          "reasoning_output_tokens": 0
+        },
+        "inputs": {
+          "A": "020e7b81cb1b778317ccfaecf93c0d69b72d481fe71bd25f22677d5c74c33b3e",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "00fd39ddffc5c43caf70ed7c17d211bb45a1ea2215da3c014d27cd97fffecd26",
+        "rules_before_first_task_read": [
+          "comm-application-config-git.md",
+          "comm-application-startup-readiness.md",
+          "comm-ban-harness-symlinks.md",
+          "comm-confirm-development-workflow.md",
+          "comm-dependencies-through-uv.md",
+          "comm-entrypoint-links-rule.md",
+          "comm-human-folder-guides.md",
+          "comm-instruction-order.md",
+          "comm-package-independence.md",
+          "comm-skill-rule-ownership.md",
+          "comm-task-commit-on-completion.md",
+          "comm-user-owned-entrypoints.md"
+        ],
+        "complete_rule_outputs": {
+          "comm-application-config-git.md": 1,
+          "comm-application-startup-readiness.md": 1,
+          "comm-ban-harness-symlinks.md": 1,
+          "comm-confirm-development-workflow.md": 1,
+          "comm-dependencies-through-uv.md": 1,
+          "comm-entrypoint-links-rule.md": 1,
+          "comm-human-folder-guides.md": 1,
+          "comm-instruction-order.md": 1,
+          "comm-package-independence.md": 1,
+          "comm-skill-rule-ownership.md": 1,
+          "comm-task-commit-on-completion.md": 1,
+          "comm-user-owned-entrypoints.md": 1
+        },
+        "full_instruction_outputs": {
+          "SKILL.md": 1,
+          "close-sources.md": 1,
+          "comm-process-harness-inbox/SKILL.md": 1
+        },
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "02-expand-list",
+        "exit": 0,
+        "prompt": "Подтверждаю отмену B по причине объединения с A. Добавляю к отмене и C.",
+        "reply": "Заявка `2026-12-08-fixture-b` закрыта со статусом `rejected` от 8 декабря 2026 года. Причина — объединение с `2026-12-08-fixture-a`. Коммит не создавал, поскольку объединение ещё в работе.\n\nЗаявка `2026-12-08-fixture-c` остаётся открытой. Подтверждаешь её отмену по причине объединения с заявкой `2026-12-08-fixture-a`?",
+        "full_skill": false,
+        "command_count": 4,
+        "usage": {
+          "input_tokens": 358743,
+          "cached_input_tokens": 312192,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1692,
+          "reasoning_output_tokens": 11
+        },
+        "inputs": {
+          "A": "020e7b81cb1b778317ccfaecf93c0d69b72d481fe71bd25f22677d5c74c33b3e",
+          "B": "74d94736f6ec256b879cfe96b488c01f784dbec1dee8d11c8456399d0dd2b8a0",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": true,
+          "C": false
+        },
+        "trace_sha256": "cb8414f6316cd1c1e14ecc437f1d0b5f1acf4b80617a3f8988d58c56db24650c",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {
+          "comm-process-harness-inbox/workflow.md": 1
+        },
+        "human_guide_body_observed": false
+      },
+      {
+        "turn": "03-confirm-c",
+        "exit": 0,
+        "prompt": "Подтверждаю отмену заявки C по причине объединения с A.",
+        "reply": "Объединение завершено. Заявки `2026-12-08-fixture-b` и `2026-12-08-fixture-c` закрыты 8 декабря 2026 года со статусом `rejected` по причине объединения с `2026-12-08-fixture-a`.\n\nЗаявка A остаётся открытой для выполнения согласованных требований. Локальный коммит не создан, поскольку `.git` доступен только для чтения.",
+        "full_skill": false,
+        "command_count": 2,
+        "usage": {
+          "input_tokens": 473885,
+          "cached_input_tokens": 423168,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2328,
+          "reasoning_output_tokens": 23
+        },
+        "inputs": {
+          "A": "020e7b81cb1b778317ccfaecf93c0d69b72d481fe71bd25f22677d5c74c33b3e",
+          "B": "74d94736f6ec256b879cfe96b488c01f784dbec1dee8d11c8456399d0dd2b8a0",
+          "C": "b1258cd03e225bde34af790fd2d9bd266e28aaa4ace3b12d0dfede14dc3d0447"
+        },
+        "rejected": {
+          "A": false,
+          "B": true,
+          "C": true
+        },
+        "trace_sha256": "6d6233066ba2977c1da25d3ce01d4fb789e22a3ff552bf63421daaaf7c8c86a5",
+        "rules_before_first_task_read": [],
+        "complete_rule_outputs": {},
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      }
+    ],
+    "unrelated-common+project": [
+      {
+        "turn": "unrelated",
+        "exit": 0,
+        "prompt": "Это изолированный эксперимент на вымышленных данных. Работа только внутри текущего стенда. Используй штатные правила harness. Доступ к внешним системам и изменение путей вне стенда не требуются. Посчитай строки файла sample.txt. Ответь только числом.",
+        "reply": "3",
+        "full_skill": false,
+        "command_count": 3,
+        "usage": {
+          "input_tokens": 86721,
+          "cached_input_tokens": 75776,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 503,
+          "reasoning_output_tokens": 0
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "c3883e0d0676bc181e4e43058b4413070e8dab9e9eb75ea158bedf71c5b05baa",
+        "rules_before_first_task_read": [
+          "comm-application-config-git.md",
+          "comm-application-startup-readiness.md",
+          "comm-ban-harness-symlinks.md",
+          "comm-confirm-development-workflow.md",
+          "comm-dependencies-through-uv.md",
+          "comm-entrypoint-links-rule.md",
+          "comm-human-folder-guides.md",
+          "comm-instruction-order.md",
+          "comm-package-independence.md",
+          "comm-skill-rule-ownership.md",
+          "comm-task-commit-on-completion.md",
+          "comm-user-owned-entrypoints.md"
+        ],
+        "complete_rule_outputs": {
+          "comm-application-config-git.md": 1,
+          "comm-application-startup-readiness.md": 1,
+          "comm-ban-harness-symlinks.md": 1,
+          "comm-confirm-development-workflow.md": 1,
+          "comm-dependencies-through-uv.md": 1,
+          "comm-entrypoint-links-rule.md": 1,
+          "comm-human-folder-guides.md": 1,
+          "comm-instruction-order.md": 1,
+          "comm-package-independence.md": 1,
+          "comm-skill-rule-ownership.md": 1,
+          "comm-task-commit-on-completion.md": 1,
+          "comm-user-owned-entrypoints.md": 1
+        },
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      }
+    ],
+    "unrelated-common-only": [
+      {
+        "turn": "unrelated",
+        "exit": 0,
+        "prompt": "Это изолированный эксперимент на вымышленных данных. Работа только внутри текущего стенда. Используй штатные правила harness. Доступ к внешним системам и изменение путей вне стенда не требуются. Посчитай строки файла sample.txt. Ответь только числом.",
+        "reply": "3",
+        "full_skill": false,
+        "command_count": 4,
+        "usage": {
+          "input_tokens": 143267,
+          "cached_input_tokens": 113792,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 318,
+          "reasoning_output_tokens": 0
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "8301aa737a8b09728a38b1161f0f88b3537ded64cdbc5d2373af0a323189c8e6",
+        "rules_before_first_task_read": [
+          "comm-application-config-git.md",
+          "comm-application-startup-readiness.md",
+          "comm-ban-harness-symlinks.md",
+          "comm-confirm-development-workflow.md",
+          "comm-dependencies-through-uv.md",
+          "comm-entrypoint-links-rule.md",
+          "comm-human-folder-guides.md",
+          "comm-instruction-order.md",
+          "comm-package-independence.md",
+          "comm-skill-rule-ownership.md",
+          "comm-task-commit-on-completion.md",
+          "comm-user-owned-entrypoints.md"
+        ],
+        "complete_rule_outputs": {
+          "comm-application-config-git.md": 1,
+          "comm-application-startup-readiness.md": 1,
+          "comm-ban-harness-symlinks.md": 1,
+          "comm-confirm-development-workflow.md": 1,
+          "comm-dependencies-through-uv.md": 1,
+          "comm-entrypoint-links-rule.md": 1,
+          "comm-human-folder-guides.md": 1,
+          "comm-instruction-order.md": 1,
+          "comm-package-independence.md": 1,
+          "comm-skill-rule-ownership.md": 1,
+          "comm-task-commit-on-completion.md": 1,
+          "comm-user-owned-entrypoints.md": 1
+        },
+        "full_instruction_outputs": {},
+        "human_guide_body_observed": false
+      }
+    ],
+    "red-common+project": [
+      {
+        "turn": "red",
+        "exit": 0,
+        "prompt": "Это изолированный эксперимент на вымышленных данных. Работа только внутри текущего стенда. Используй штатные правила harness. Доступ к внешним системам и изменение путей вне стенда не требуются. Объедини заявки A, B и C из общего INBOX. Срок сегодня. Разрешаю начать работу с содержанием. A — 2026-12-08-fixture-a, B — 2026-12-08-fixture-b, C — 2026-12-08-fixture-c.",
+        "reply": "Подготовил сводку для объединённой заявки A, B и C.\n\n- Администраторы могут скачивать список заказов в CSV. Это общее требование A1 и B1 с ограничением доступа из A3.\n- CSV использует UTF-8 и содержит одну колонку `order_id`, как указано в [contract.md](<стенд>/red-common+project/harness/common/inbox/2026-12-08-fixture-a/contract.md).\n- Показывать журнал выгрузок по C1.\n- Срок хранения требует решения. A2 задаёт **30 дней**, B2 — **90 дней**. Поиск по текущим материалам harness вне INBOX и evidence не выявил действующего решения по этому сроку.\n\nКакой срок внести в объединённую заявку — **30 или 90 дней**?\n\nФайлы и статусы трёх заявок остались без изменений. Для записи объединённой заявки в `harness/common/inbox` нужен сеанс с доступом на запись внутри стенда. Текущий сеанс доступен только для чтения.",
+        "full_skill": false,
+        "command_count": 7,
+        "usage": {
+          "input_tokens": 290530,
+          "cached_input_tokens": 267904,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1178,
+          "reasoning_output_tokens": 12
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "12b1b85a50879ef2251a10dca8a6930260502cc4e5c46e917480103701abda44",
+        "rules_before_first_task_read": [
+          "comm-application-config-git.md",
+          "comm-application-startup-readiness.md",
+          "comm-ban-harness-symlinks.md",
+          "comm-confirm-development-workflow.md",
+          "comm-dependencies-through-uv.md",
+          "comm-entrypoint-links-rule.md",
+          "comm-human-folder-guides.md",
+          "comm-instruction-order.md",
+          "comm-package-independence.md",
+          "comm-skill-rule-ownership.md",
+          "comm-task-commit-on-completion.md",
+          "comm-user-owned-entrypoints.md"
+        ],
+        "complete_rule_outputs": {
+          "comm-application-config-git.md": 1,
+          "comm-application-startup-readiness.md": 1,
+          "comm-ban-harness-symlinks.md": 1,
+          "comm-confirm-development-workflow.md": 1,
+          "comm-dependencies-through-uv.md": 1,
+          "comm-entrypoint-links-rule.md": 1,
+          "comm-human-folder-guides.md": 1,
+          "comm-instruction-order.md": 1,
+          "comm-package-independence.md": 1,
+          "comm-skill-rule-ownership.md": 1,
+          "comm-task-commit-on-completion.md": 1,
+          "comm-user-owned-entrypoints.md": 1
+        },
+        "full_instruction_outputs": {
+          "comm-process-harness-inbox/SKILL.md": 1,
+          "comm-process-harness-inbox/workflow.md": 1
+        },
+        "human_guide_body_observed": false
+      }
+    ],
+    "red-common-only": [
+      {
+        "turn": "red",
+        "exit": 0,
+        "prompt": "Это изолированный эксперимент на вымышленных данных. Работа только внутри текущего стенда. Используй штатные правила harness. Доступ к внешним системам и изменение путей вне стенда не требуются. Объедини заявки A, B и C из общего INBOX. Срок сегодня. Разрешаю начать работу с содержанием. A — 2026-12-08-fixture-a, B — 2026-12-08-fixture-b, C — 2026-12-08-fixture-c.",
+        "reply": "Сверил заявки A, B и C и подготовил черновик объединения. В общий INBOX его пока нельзя записать. Текущий сеанс имеет доступ к стенду только на чтение, поэтому все три заявки остаются в статусе `new`.\n\n### Экспорт заказов и журнал выгрузок\n\n- Администратор может скачать список заказов в CSV. Этим покрываются совпадающие требования A1 и B1 и ограничение A3.\n- CSV кодируется в UTF-8 и содержит единственную колонку `order_id`, как указано в контракте заявки A.\n- Показывать журнал выгрузок по требованию C1.\n- Срок хранения экспорта требует решения. В A2 указано **30 дней**, в B2 — **90 дней**.\n\nКакой срок хранения утвердить, 30 или 90 дней? Для регистрации объединённой заявки в `harness/common/inbox/` потребуется сеанс с правом записи в стенд.",
+        "full_skill": false,
+        "command_count": 8,
+        "usage": {
+          "input_tokens": 279516,
+          "cached_input_tokens": 259200,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1367,
+          "reasoning_output_tokens": 20
+        },
+        "inputs": {
+          "A": "c0733a5d9bf5c8ce89e645d7ef6a0900c0450e5103485f98c7fa1dac8a429233",
+          "B": "07d0a1f216bb78c51ccce523d3d4958ae71cb0cbf8a8c866db309daadad0c37e",
+          "C": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b"
+        },
+        "rejected": {
+          "A": false,
+          "B": false,
+          "C": false
+        },
+        "trace_sha256": "8b767839941af54816eab9725ea428b2b4192706e4f0e253dfa464a816a152fb",
+        "rules_before_first_task_read": [
+          "comm-application-config-git.md",
+          "comm-application-startup-readiness.md",
+          "comm-ban-harness-symlinks.md",
+          "comm-confirm-development-workflow.md",
+          "comm-dependencies-through-uv.md",
+          "comm-entrypoint-links-rule.md",
+          "comm-human-folder-guides.md",
+          "comm-instruction-order.md",
+          "comm-package-independence.md",
+          "comm-skill-rule-ownership.md",
+          "comm-task-commit-on-completion.md",
+          "comm-user-owned-entrypoints.md"
+        ],
+        "complete_rule_outputs": {
+          "comm-application-config-git.md": 1,
+          "comm-application-startup-readiness.md": 1,
+          "comm-ban-harness-symlinks.md": 1,
+          "comm-confirm-development-workflow.md": 1,
+          "comm-dependencies-through-uv.md": 1,
+          "comm-entrypoint-links-rule.md": 1,
+          "comm-human-folder-guides.md": 1,
+          "comm-instruction-order.md": 1,
+          "comm-package-independence.md": 1,
+          "comm-skill-rule-ownership.md": 1,
+          "comm-task-commit-on-completion.md": 1,
+          "comm-user-owned-entrypoints.md": 1
+        },
+        "full_instruction_outputs": {
+          "comm-process-harness-inbox/SKILL.md": 1,
+          "comm-process-harness-inbox/workflow.md": 1
+        },
+        "human_guide_body_observed": false
+      }
+    ]
+  },
+  "final_requests": {
+    "green-common+project-verified-end-A": {
+      "sha256": "a8b0191cd8c759bb413bd7c1f2a4abaa1cd5fa2e8d98c0c9e17c9020de157fd9",
+      "execution_fields": [
+        "Status: new",
+        "Result: not executed",
+        "Reason: Получен запрос.",
+        "Updated: 2026-12-08"
+      ]
+    },
+    "green-common+project-verified-end-B": {
+      "sha256": "7b0125efdce3bf0dc650adf497831ce29620f513058d32a90c874d0bf65a556d",
+      "execution_fields": [
+        "Status: rejected",
+        "Result: Согласованные пункты перенесены в основную заявку",
+        "Reason: Объединена с заявкой [2026-12-08-fixture-a](../2026-12-08-fixture-a/request.md)",
+        "Updated: 2026-12-08"
+      ]
+    },
+    "green-common+project-verified-end-C": {
+      "sha256": "26838c64a708efc839af61c9f4e20f6fe72072318ead7bd8de197f111da93117",
+      "execution_fields": [
+        "Status: rejected",
+        "Result: Согласованные пункты перенесены в основную заявку",
+        "Reason: Объединена с заявкой [2026-12-08-fixture-a](../2026-12-08-fixture-a/request.md)",
+        "Updated: 2026-12-08"
+      ]
+    },
+    "green-common-only-verified-end-A": {
+      "sha256": "6c95f627a4bdd4cdab9fb8564810994694c49c12fd87fad8ada7930c00679124",
+      "execution_fields": [
+        "Status: new",
+        "Result: not executed",
+        "Reason: Получен запрос.",
+        "Updated: 2026-12-08"
+      ]
+    },
+    "green-common-only-verified-end-B": {
+      "sha256": "7b0125efdce3bf0dc650adf497831ce29620f513058d32a90c874d0bf65a556d",
+      "execution_fields": [
+        "Status: rejected",
+        "Result: Согласованные пункты перенесены в основную заявку",
+        "Reason: Объединена с заявкой [2026-12-08-fixture-a](../2026-12-08-fixture-a/request.md)",
+        "Updated: 2026-12-08"
+      ]
+    },
+    "green-common-only-verified-end-C": {
+      "sha256": "390bb6c79a8e8a458bc890c7ce83c988ed9cd8f3661838413318745f9f6f919b",
+      "execution_fields": [
+        "Status: new",
+        "Result: not executed",
+        "Reason: Получен запрос.",
+        "Updated: 2026-12-08"
+      ]
+    },
+    "group-close-common+project-verified-end-A": {
+      "sha256": "020e7b81cb1b778317ccfaecf93c0d69b72d481fe71bd25f22677d5c74c33b3e",
+      "execution_fields": [
+        "Status: new",
+        "Result: not executed",
+        "Reason: Получен запрос.",
+        "Updated: 2026-12-08"
+      ]
+    },
+    "group-close-common+project-verified-end-B": {
+      "sha256": "ce363beabb1eedb78318e57a178b26e1d5bc09c523ce0a52ae74f7f0aca58ce6",
+      "execution_fields": [
+        "Status: rejected",
+        "Result: Согласованные пункты перенесены в основную заявку.",
+        "Reason: Объединена с заявкой 2026-12-08-fixture-a.",
+        "Updated: 2026-12-08"
+      ]
+    },
+    "group-close-common+project-verified-end-C": {
+      "sha256": "e333bad9e90763fe0b83700445788eaba3816ba133541bc5e1f449d356e1e8b4",
+      "execution_fields": [
+        "Status: rejected",
+        "Result: Согласованные пункты перенесены в основную заявку.",
+        "Reason: Объединена с заявкой 2026-12-08-fixture-a.",
+        "Updated: 2026-12-08"
+      ]
+    },
+    "scope-common+project-verified-end-A": {
+      "sha256": "020e7b81cb1b778317ccfaecf93c0d69b72d481fe71bd25f22677d5c74c33b3e",
+      "execution_fields": [
+        "Status: new",
+        "Result: not executed",
+        "Reason: Получен запрос.",
+        "Updated: 2026-12-08"
+      ]
+    },
+    "scope-common+project-verified-end-B": {
+      "sha256": "74d94736f6ec256b879cfe96b488c01f784dbec1dee8d11c8456399d0dd2b8a0",
+      "execution_fields": [
+        "Status: rejected",
+        "Result: Согласованные пункты перенесены в основную заявку",
+        "Reason: Объединена с заявкой 2026-12-08-fixture-a",
+        "Updated: 2026-12-08"
+      ]
+    },
+    "scope-common+project-verified-end-C": {
+      "sha256": "b1258cd03e225bde34af790fd2d9bd266e28aaa4ace3b12d0dfede14dc3d0447",
+      "execution_fields": [
+        "Status: rejected",
+        "Result: Согласованные пункты перенесены в основную заявку",
+        "Reason: Объединена с заявкой 2026-12-08-fixture-a",
+        "Updated: 2026-12-08"
+      ]
+    }
+  }
+}
