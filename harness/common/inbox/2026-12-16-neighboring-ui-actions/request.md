@@ -58,3 +58,13 @@
 - Status: not executed
 - Result: заявка зарегистрирована.
 - Reason: ожидается отдельное разрешение на выполнение.
+
+- Date: 2026-12-16
+- Status: in progress
+- Result: подготовлена полная папка изменяемого скилла. [SKILL.md](candidate/comm-preserve-visual-design/SKILL.md)
+- Reason: выполняется проверка кандидата.
+
+- Date: 2026-12-16
+- Status: in progress
+- Result: кандидат подготовлен. Проверка Codex — пройдена. [{name}](2026-12-16-validation.md)
+- Reason: заявка ожидает отдельного решения о публикации.
