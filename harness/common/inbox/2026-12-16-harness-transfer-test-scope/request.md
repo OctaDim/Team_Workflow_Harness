@@ -26,9 +26,9 @@ Team_Workflow_Harness старая инструкция предлагает п�
 
 | Назначение | Кандидат | SHA-256 базы | SHA-256 кандидата |
 | --- | --- | --- | --- |
-| `SKILL.md` | [SKILL.md](candidate/comm-install-harness/SKILL.md) | `4c42d35cc51ad066c63b94745f6ce4c1918892056146ba9151067f60af27b3c1` | `30d5178756feef4da508583db71909fade49bb8d920cfde7b87348333d5c280c` |
-| `references/testing.md` | [testing.md](candidate/comm-install-harness/references/testing.md) | `2ae486bb69a21c66de3e64241e17f6642b544f285f887cfffdca077f8d6bd522` | `835632706daa2dc9e8903b7e6d1a59d135f1197786a60afd4f328ab154784653` |
-| `references/checks.md` | [checks.md](candidate/comm-install-harness/references/checks.md) | `7e32831eb4a67ffb5ef44b4025320fbc96a4cbc5a9bb13414591d11ee691d6ba` | `7e32831eb4a67ffb5ef44b4025320fbc96a4cbc5a9bb13414591d11ee691d6ba` |
+| `SKILL.md` | [SKILL.md](candidate/harness/common/skills/comm-install-harness/SKILL.md) | `4c42d35cc51ad066c63b94745f6ce4c1918892056146ba9151067f60af27b3c1` | `30d5178756feef4da508583db71909fade49bb8d920cfde7b87348333d5c280c` |
+| `references/testing.md` | [testing.md](candidate/harness/common/skills/comm-install-harness/references/testing.md) | `2ae486bb69a21c66de3e64241e17f6642b544f285f887cfffdca077f8d6bd522` | `69c3fc8a2db37494746487b9a5e2048444ebcb1dd855f3f29ec05f835d8873d5` |
+| `references/checks.md` | [checks.md](candidate/harness/common/skills/comm-install-harness/references/checks.md) | `7e32831eb4a67ffb5ef44b4025320fbc96a4cbc5a9bb13414591d11ee691d6ba` | `7e32831eb4a67ffb5ef44b4025320fbc96a4cbc5a9bb13414591d11ee691d6ba` |
 
 `checks.md` включён как зависимость скилла с теми же байтами.
 
@@ -37,7 +37,7 @@ Team_Workflow_Harness старая инструкция предлагает п�
 1. В фиктивном принимающем репозитории разместить тесты в
    `harness/common/testing/tests`, тесты приложения и тесты в существующем
    `harness/project`. Выполнить команду переноса из
-   [testing.md](candidate/comm-install-harness/references/testing.md) один раз
+   [testing.md](candidate/harness/common/skills/comm-install-harness/references/testing.md) один раз
    с `--collect-only -q` и один раз для исполнения. Сверить ID собранных тестов
    с ожидаемым набором harness и подтвердить, что выполнен именно этот набор.
 2. Проверить чистую установку common, установку common с существующим
@@ -64,3 +64,21 @@ Team_Workflow_Harness старая инструкция предлагает п�
   проектом и обоих повторных запусков. Причина — разрешена регистрация.
 - Claude Code: «не проверено» для чистой установки, установки с существующим
   проектом и обоих повторных запусков. Причина — разрешена регистрация.
+- 2026-12-16. Статус: в работе. Получено разрешение на выполнение заявки и
+  проверки. Перед выполнением сверены канонические файлы с базой регистрации,
+  состав кандидата и SHA-256 файлов.
+- 2026-12-16. Первая редакция ресурса `testing.md` из коммита регистрации
+  превысила статический лимит отложенной загрузки (1534 при максимуме 1200).
+  Убраны дублирующие пояснения. Для новой редакции проверки начаты заново.
+- 2026-12-16. Проверена текущая редакция. В фиктивном репозитории собран и
+  выполнен один тест harness. Проверки установки — 130 пройдено. Codex
+  прошёл оба режима и повторный запуск. Claude Code — «не проверено» в обоих
+  режимах. Общий статус — «не проверено». Подготовлены
+  [publication-report.md](publication-report.md) и [publication.json](publication.json).
+  Статус заявки: ожидает решения о публикации.
+- 2026-12-16. Пользователь утвердил публикацию точного набора из
+  [publication.json](publication.json) при указанных пропусках, решение
+  зафиксировано в [publication-approval.json](publication-approval.json).
+  Опубликованы канон и рабочие копии. Сверка и свежий запуск прошли.
+  Статус заявки: выполнена. Общий статус проверки — «не проверено».
+  Постоянный результат — [2026-12-16-harness-transfer-test-scope.md](../../testing/evidence/2026-12-16-harness-transfer-test-scope.md).

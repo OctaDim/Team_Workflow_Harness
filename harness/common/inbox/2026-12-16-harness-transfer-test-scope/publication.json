@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-16-harness-transfer-test-scope",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-install-harness/SKILL.md",
+      "before": "4c42d35cc51ad066c63b94745f6ce4c1918892056146ba9151067f60af27b3c1",
+      "after": "30d5178756feef4da508583db71909fade49bb8d920cfde7b87348333d5c280c"
+    },
+    {
+      "path": "harness/common/skills/comm-install-harness/references/testing.md",
+      "before": "2ae486bb69a21c66de3e64241e17f6642b544f285f887cfffdca077f8d6bd522",
+      "after": "69c3fc8a2db37494746487b9a5e2048444ebcb1dd855f3f29ec05f835d8873d5"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-install-harness/SKILL.md",
+      "source": "harness/common/skills/comm-install-harness/SKILL.md",
+      "before": "4c42d35cc51ad066c63b94745f6ce4c1918892056146ba9151067f60af27b3c1",
+      "after": "30d5178756feef4da508583db71909fade49bb8d920cfde7b87348333d5c280c"
+    },
+    {
+      "path": ".claude/skills/comm-install-harness/SKILL.md",
+      "source": "harness/common/skills/comm-install-harness/SKILL.md",
+      "before": "4c42d35cc51ad066c63b94745f6ce4c1918892056146ba9151067f60af27b3c1",
+      "after": "30d5178756feef4da508583db71909fade49bb8d920cfde7b87348333d5c280c"
+    },
+    {
+      "path": ".agents/skills/comm-install-harness/references/testing.md",
+      "source": "harness/common/skills/comm-install-harness/references/testing.md",
+      "before": "2ae486bb69a21c66de3e64241e17f6642b544f285f887cfffdca077f8d6bd522",
+      "after": "69c3fc8a2db37494746487b9a5e2048444ebcb1dd855f3f29ec05f835d8873d5"
+    },
+    {
+      "path": ".claude/skills/comm-install-harness/references/testing.md",
+      "source": "harness/common/skills/comm-install-harness/references/testing.md",
+      "before": "2ae486bb69a21c66de3e64241e17f6642b544f285f887cfffdca077f8d6bd522",
+      "after": "69c3fc8a2db37494746487b9a5e2048444ebcb1dd855f3f29ec05f835d8873d5"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "0eae2aab334a524f645a7f849ce88a44f8a889664e66933f2cc634753e57ee7d"
+}
