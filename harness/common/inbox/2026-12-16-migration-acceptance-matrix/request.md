@@ -67,3 +67,8 @@
 - Status: in progress
 - Result: кандидат подготовлен. Проверка Codex — пройдена. [{name}](2026-12-16-validation.md)
 - Reason: заявка ожидает отдельного решения о публикации.
+
+- Date: 2026-12-16
+- Status: completed
+- Result: утверждённая версия опубликована в каноне и синхронизирована в обе рабочие копии. Codex — проверка пройдена. Claude Code и итоговый статус — непроверенный.
+- Reason: назначение и контрольные суммы совпали, свежая проверка запуска завершена. [2026-12-16-migration-acceptance-matrix-publication.md](../../testing/evidence/2026-12-16-migration-acceptance-matrix-publication.md)

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-16-constrained-runtime-package",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-manage-production-rollout/SKILL.md",
+      "before": "2c05983a3fc1f13a743bce9d3cdf62d8fcd9f20d9cfa58a4b59d6ae82c9d5f1f",
+      "after": "bc65168e890f386c71b21ef69c1b9da5c3b74c788abd3f3c3f9618cf343dafa5"
+    },
+    {
+      "path": "harness/common/skills/comm-manage-production-rollout/references/artifact-contents.md",
+      "before": "bdd4d742e0e1c712e048fae701576feb3ab63ef71a7648daa476bc94c6308682",
+      "after": "1152868ea362417788d81f328a5c78da52b3b363974cca1dae3b5dcc0c753b3c"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-manage-production-rollout/SKILL.md",
+      "source": "harness/common/skills/comm-manage-production-rollout/SKILL.md",
+      "before": "2c05983a3fc1f13a743bce9d3cdf62d8fcd9f20d9cfa58a4b59d6ae82c9d5f1f",
+      "after": "bc65168e890f386c71b21ef69c1b9da5c3b74c788abd3f3c3f9618cf343dafa5"
+    },
+    {
+      "path": ".claude/skills/comm-manage-production-rollout/SKILL.md",
+      "source": "harness/common/skills/comm-manage-production-rollout/SKILL.md",
+      "before": "2c05983a3fc1f13a743bce9d3cdf62d8fcd9f20d9cfa58a4b59d6ae82c9d5f1f",
+      "after": "bc65168e890f386c71b21ef69c1b9da5c3b74c788abd3f3c3f9618cf343dafa5"
+    },
+    {
+      "path": ".agents/skills/comm-manage-production-rollout/references/artifact-contents.md",
+      "source": "harness/common/skills/comm-manage-production-rollout/references/artifact-contents.md",
+      "before": "bdd4d742e0e1c712e048fae701576feb3ab63ef71a7648daa476bc94c6308682",
+      "after": "1152868ea362417788d81f328a5c78da52b3b363974cca1dae3b5dcc0c753b3c"
+    },
+    {
+      "path": ".claude/skills/comm-manage-production-rollout/references/artifact-contents.md",
+      "source": "harness/common/skills/comm-manage-production-rollout/references/artifact-contents.md",
+      "before": "bdd4d742e0e1c712e048fae701576feb3ab63ef71a7648daa476bc94c6308682",
+      "after": "1152868ea362417788d81f328a5c78da52b3b363974cca1dae3b5dcc0c753b3c"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "ce886534c9d7d6f812caa508d8dcf4f6582aec1ccd60041e6c885508b3e4465a"
+}

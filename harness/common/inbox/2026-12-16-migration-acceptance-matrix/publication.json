@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-16-migration-acceptance-matrix",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-test-project-behavior/SKILL.md",
+      "before": "1fb6c6206ca9e713dbe92682cab09696a7968ee887239c66682ca21b33912b92",
+      "after": "88ee3646a2309403d7c30281264e92f5edce5846a47b4aa11ec0364653d07d17"
+    },
+    {
+      "path": "harness/common/skills/comm-test-project-behavior/references/README.human.md",
+      "before": null,
+      "after": "eb3aae63ffab427a8506d98c09becc814a424707acf53d4f428c702634999150"
+    },
+    {
+      "path": "harness/common/skills/comm-test-project-behavior/references/migration-acceptance.md",
+      "before": null,
+      "after": "d9201da16eb9bb931ce830513ef210732160ba5c182e62b80054e6da36f0ec78"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-test-project-behavior/SKILL.md",
+      "source": "harness/common/skills/comm-test-project-behavior/SKILL.md",
+      "before": "1fb6c6206ca9e713dbe92682cab09696a7968ee887239c66682ca21b33912b92",
+      "after": "88ee3646a2309403d7c30281264e92f5edce5846a47b4aa11ec0364653d07d17"
+    },
+    {
+      "path": ".claude/skills/comm-test-project-behavior/SKILL.md",
+      "source": "harness/common/skills/comm-test-project-behavior/SKILL.md",
+      "before": "1fb6c6206ca9e713dbe92682cab09696a7968ee887239c66682ca21b33912b92",
+      "after": "88ee3646a2309403d7c30281264e92f5edce5846a47b4aa11ec0364653d07d17"
+    },
+    {
+      "path": ".agents/skills/comm-test-project-behavior/references/README.human.md",
+      "source": "harness/common/skills/comm-test-project-behavior/references/README.human.md",
+      "before": null,
+      "after": "eb3aae63ffab427a8506d98c09becc814a424707acf53d4f428c702634999150"
+    },
+    {
+      "path": ".claude/skills/comm-test-project-behavior/references/README.human.md",
+      "source": "harness/common/skills/comm-test-project-behavior/references/README.human.md",
+      "before": null,
+      "after": "eb3aae63ffab427a8506d98c09becc814a424707acf53d4f428c702634999150"
+    },
+    {
+      "path": ".agents/skills/comm-test-project-behavior/references/migration-acceptance.md",
+      "source": "harness/common/skills/comm-test-project-behavior/references/migration-acceptance.md",
+      "before": null,
+      "after": "d9201da16eb9bb931ce830513ef210732160ba5c182e62b80054e6da36f0ec78"
+    },
+    {
+      "path": ".claude/skills/comm-test-project-behavior/references/migration-acceptance.md",
+      "source": "harness/common/skills/comm-test-project-behavior/references/migration-acceptance.md",
+      "before": null,
+      "after": "d9201da16eb9bb931ce830513ef210732160ba5c182e62b80054e6da36f0ec78"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "b5334b51cc907d529b3433835d05606d0eb00ef977dbd384e52eb9e32cf2051d"
+}

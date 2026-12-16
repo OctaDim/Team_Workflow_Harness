@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "request": "harness/common/inbox/2026-12-16-platform-constrained-validation",
+  "canonical": [
+    {
+      "path": "harness/common/skills/comm-validate-data-boundaries/SKILL.md",
+      "before": "9c4d1505418243b6d91dd5bcaafb2baf4219fabc7c0d7f148b29cfc04f72c143",
+      "after": "0bfbf3a42417109c8123df0e600576e28c9e7ecae3cd84f835b9e2a587140866"
+    },
+    {
+      "path": "harness/common/skills/comm-validate-data-boundaries/references/platform-validator.md",
+      "before": null,
+      "after": "82d4ef31c0fbc1625a04ad0a95ca8dd162eb00fd94a03c566ad65ca300cd1b9a"
+    }
+  ],
+  "working": [
+    {
+      "path": ".agents/skills/comm-validate-data-boundaries/SKILL.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/SKILL.md",
+      "before": "9c4d1505418243b6d91dd5bcaafb2baf4219fabc7c0d7f148b29cfc04f72c143",
+      "after": "0bfbf3a42417109c8123df0e600576e28c9e7ecae3cd84f835b9e2a587140866"
+    },
+    {
+      "path": ".claude/skills/comm-validate-data-boundaries/SKILL.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/SKILL.md",
+      "before": "9c4d1505418243b6d91dd5bcaafb2baf4219fabc7c0d7f148b29cfc04f72c143",
+      "after": "0bfbf3a42417109c8123df0e600576e28c9e7ecae3cd84f835b9e2a587140866"
+    },
+    {
+      "path": ".agents/skills/comm-validate-data-boundaries/references/platform-validator.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/references/platform-validator.md",
+      "before": null,
+      "after": "82d4ef31c0fbc1625a04ad0a95ca8dd162eb00fd94a03c566ad65ca300cd1b9a"
+    },
+    {
+      "path": ".claude/skills/comm-validate-data-boundaries/references/platform-validator.md",
+      "source": "harness/common/skills/comm-validate-data-boundaries/references/platform-validator.md",
+      "before": null,
+      "after": "82d4ef31c0fbc1625a04ad0a95ca8dd162eb00fd94a03c566ad65ca300cd1b9a"
+    }
+  ],
+  "retire": [],
+  "report_sha256": "6265cf102f3a15fbb7658d9019b28d05362c390bce92acc58ccb24992e44d940"
+}
