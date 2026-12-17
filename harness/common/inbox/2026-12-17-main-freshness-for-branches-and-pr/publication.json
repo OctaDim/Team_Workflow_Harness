@@ -1,0 +1,163 @@
+{
+  "canonical": [
+    {
+      "after": "5c27a6d271296a826fa6bcfc18c3bccf1d12e6f173ad8c37861ee4a1fefd0d75",
+      "before": "44db1c268875a1c789c1266435f0b7009f188fa68bc420c0922c1bce97622ad0",
+      "path": "harness/common/skills/comm-create-git-branch/SKILL.md"
+    },
+    {
+      "after": "8f5120de86fc6fae3bea0be9eb26d1ea8932b369f9947b26c3aac7bfe4b5976f",
+      "before": "48cbc7de420d7e102c822c3d61dc71ce44ffc454045cd90363676c5c75b13258",
+      "path": "harness/common/skills/comm-process-pull-request/SKILL.md"
+    },
+    {
+      "after": "890b30f4d24a5e912788c7f1e11a82eaf2a2ffd2ec81b973e989bd626527826c",
+      "before": "b1c3f696c020db03f17522681cb3265227d7f98e2793c6136eeb61608d5e6670",
+      "path": "harness/common/skills/comm-process-pull-request/references/checked-main.md"
+    },
+    {
+      "after": "749dcdcf2bc4c521390fbeac6ac9a2a4b8663f76c747ad2febf10988c832eafc",
+      "before": "cc418af1edff8e68b00affd33de5f40e608e4128e9b77509ccde260fd5e8a2da",
+      "path": "harness/common/skills/comm-process-pull-request/references/merge.md"
+    },
+    {
+      "after": "5458d87fb25781140a6fe85a4fdc053616613eae87fb28f8bb900f4d1769467b",
+      "before": "cd4ec4e80cac8e38291b13f1d6228d41e5843db2dddd81d76daeb0f495ca2af4",
+      "path": "harness/common/skills/comm-process-pull-request/references/preparation.md"
+    },
+    {
+      "after": "988eb0ebed09814ed61ad06c60b416e8f693713fd58d41df0fdbdc0ec1f257c7",
+      "before": "e2c875eedf76702c39905cc52f539d65102f4f5d5cf66fd321c28337aab87645",
+      "path": "harness/common/skills/comm-publish-checked-work-branches/references/preparation.md"
+    },
+    {
+      "after": "e2706deb5962663808db60b4847e50eff4b6533d76c79f021a92da4882b0e795",
+      "before": "085483c75ad55b747c78c9823854580a74fcda6650d9f899c733ba79adbc443b",
+      "path": "harness/common/skills/comm-update-git-branch/SKILL.md"
+    },
+    {
+      "after": "424e533b993e27d25b39d222d4b95a28891f8be6f74692a9b6b4008d9919729f",
+      "before": "417080c4543c1c9d222c83faf80b2fc046881889c351169e771c30d8072e9ed9",
+      "path": "harness/common/skills/comm-update-git-branch/references/checked-main.md"
+    },
+    {
+      "after": "4f11078369c1e9fafe56488cc8adbaf4446e11a98e348edeeb3a678b0b7cb644",
+      "before": "435ab7f70569afa09329dcc6d1c880612006296645e7efd948dada10640afc0d",
+      "path": "harness/common/skills/comm-verify-project-facts/references/git-base-state.md"
+    }
+  ],
+  "report_sha256": "a5c153cbeafec652f2c70f3c1b4d51f8291cde215ee7edea7fa8f00ced9d47fd",
+  "request": "harness/common/inbox/2026-12-17-main-freshness-for-branches-and-pr",
+  "retire": [],
+  "schema": 1,
+  "working": [
+    {
+      "after": "5c27a6d271296a826fa6bcfc18c3bccf1d12e6f173ad8c37861ee4a1fefd0d75",
+      "before": "44db1c268875a1c789c1266435f0b7009f188fa68bc420c0922c1bce97622ad0",
+      "path": ".agents/skills/comm-create-git-branch/SKILL.md",
+      "source": "harness/common/skills/comm-create-git-branch/SKILL.md"
+    },
+    {
+      "after": "5c27a6d271296a826fa6bcfc18c3bccf1d12e6f173ad8c37861ee4a1fefd0d75",
+      "before": "44db1c268875a1c789c1266435f0b7009f188fa68bc420c0922c1bce97622ad0",
+      "path": ".claude/skills/comm-create-git-branch/SKILL.md",
+      "source": "harness/common/skills/comm-create-git-branch/SKILL.md"
+    },
+    {
+      "after": "8f5120de86fc6fae3bea0be9eb26d1ea8932b369f9947b26c3aac7bfe4b5976f",
+      "before": "48cbc7de420d7e102c822c3d61dc71ce44ffc454045cd90363676c5c75b13258",
+      "path": ".agents/skills/comm-process-pull-request/SKILL.md",
+      "source": "harness/common/skills/comm-process-pull-request/SKILL.md"
+    },
+    {
+      "after": "8f5120de86fc6fae3bea0be9eb26d1ea8932b369f9947b26c3aac7bfe4b5976f",
+      "before": "48cbc7de420d7e102c822c3d61dc71ce44ffc454045cd90363676c5c75b13258",
+      "path": ".claude/skills/comm-process-pull-request/SKILL.md",
+      "source": "harness/common/skills/comm-process-pull-request/SKILL.md"
+    },
+    {
+      "after": "890b30f4d24a5e912788c7f1e11a82eaf2a2ffd2ec81b973e989bd626527826c",
+      "before": "b1c3f696c020db03f17522681cb3265227d7f98e2793c6136eeb61608d5e6670",
+      "path": ".agents/skills/comm-process-pull-request/references/checked-main.md",
+      "source": "harness/common/skills/comm-process-pull-request/references/checked-main.md"
+    },
+    {
+      "after": "890b30f4d24a5e912788c7f1e11a82eaf2a2ffd2ec81b973e989bd626527826c",
+      "before": "b1c3f696c020db03f17522681cb3265227d7f98e2793c6136eeb61608d5e6670",
+      "path": ".claude/skills/comm-process-pull-request/references/checked-main.md",
+      "source": "harness/common/skills/comm-process-pull-request/references/checked-main.md"
+    },
+    {
+      "after": "749dcdcf2bc4c521390fbeac6ac9a2a4b8663f76c747ad2febf10988c832eafc",
+      "before": "cc418af1edff8e68b00affd33de5f40e608e4128e9b77509ccde260fd5e8a2da",
+      "path": ".agents/skills/comm-process-pull-request/references/merge.md",
+      "source": "harness/common/skills/comm-process-pull-request/references/merge.md"
+    },
+    {
+      "after": "749dcdcf2bc4c521390fbeac6ac9a2a4b8663f76c747ad2febf10988c832eafc",
+      "before": "cc418af1edff8e68b00affd33de5f40e608e4128e9b77509ccde260fd5e8a2da",
+      "path": ".claude/skills/comm-process-pull-request/references/merge.md",
+      "source": "harness/common/skills/comm-process-pull-request/references/merge.md"
+    },
+    {
+      "after": "5458d87fb25781140a6fe85a4fdc053616613eae87fb28f8bb900f4d1769467b",
+      "before": "cd4ec4e80cac8e38291b13f1d6228d41e5843db2dddd81d76daeb0f495ca2af4",
+      "path": ".agents/skills/comm-process-pull-request/references/preparation.md",
+      "source": "harness/common/skills/comm-process-pull-request/references/preparation.md"
+    },
+    {
+      "after": "5458d87fb25781140a6fe85a4fdc053616613eae87fb28f8bb900f4d1769467b",
+      "before": "cd4ec4e80cac8e38291b13f1d6228d41e5843db2dddd81d76daeb0f495ca2af4",
+      "path": ".claude/skills/comm-process-pull-request/references/preparation.md",
+      "source": "harness/common/skills/comm-process-pull-request/references/preparation.md"
+    },
+    {
+      "after": "988eb0ebed09814ed61ad06c60b416e8f693713fd58d41df0fdbdc0ec1f257c7",
+      "before": "e2c875eedf76702c39905cc52f539d65102f4f5d5cf66fd321c28337aab87645",
+      "path": ".agents/skills/comm-publish-checked-work-branches/references/preparation.md",
+      "source": "harness/common/skills/comm-publish-checked-work-branches/references/preparation.md"
+    },
+    {
+      "after": "988eb0ebed09814ed61ad06c60b416e8f693713fd58d41df0fdbdc0ec1f257c7",
+      "before": "e2c875eedf76702c39905cc52f539d65102f4f5d5cf66fd321c28337aab87645",
+      "path": ".claude/skills/comm-publish-checked-work-branches/references/preparation.md",
+      "source": "harness/common/skills/comm-publish-checked-work-branches/references/preparation.md"
+    },
+    {
+      "after": "e2706deb5962663808db60b4847e50eff4b6533d76c79f021a92da4882b0e795",
+      "before": "085483c75ad55b747c78c9823854580a74fcda6650d9f899c733ba79adbc443b",
+      "path": ".agents/skills/comm-update-git-branch/SKILL.md",
+      "source": "harness/common/skills/comm-update-git-branch/SKILL.md"
+    },
+    {
+      "after": "e2706deb5962663808db60b4847e50eff4b6533d76c79f021a92da4882b0e795",
+      "before": "085483c75ad55b747c78c9823854580a74fcda6650d9f899c733ba79adbc443b",
+      "path": ".claude/skills/comm-update-git-branch/SKILL.md",
+      "source": "harness/common/skills/comm-update-git-branch/SKILL.md"
+    },
+    {
+      "after": "424e533b993e27d25b39d222d4b95a28891f8be6f74692a9b6b4008d9919729f",
+      "before": "417080c4543c1c9d222c83faf80b2fc046881889c351169e771c30d8072e9ed9",
+      "path": ".agents/skills/comm-update-git-branch/references/checked-main.md",
+      "source": "harness/common/skills/comm-update-git-branch/references/checked-main.md"
+    },
+    {
+      "after": "424e533b993e27d25b39d222d4b95a28891f8be6f74692a9b6b4008d9919729f",
+      "before": "417080c4543c1c9d222c83faf80b2fc046881889c351169e771c30d8072e9ed9",
+      "path": ".claude/skills/comm-update-git-branch/references/checked-main.md",
+      "source": "harness/common/skills/comm-update-git-branch/references/checked-main.md"
+    },
+    {
+      "after": "4f11078369c1e9fafe56488cc8adbaf4446e11a98e348edeeb3a678b0b7cb644",
+      "before": "435ab7f70569afa09329dcc6d1c880612006296645e7efd948dada10640afc0d",
+      "path": ".agents/skills/comm-verify-project-facts/references/git-base-state.md",
+      "source": "harness/common/skills/comm-verify-project-facts/references/git-base-state.md"
+    },
+    {
+      "after": "4f11078369c1e9fafe56488cc8adbaf4446e11a98e348edeeb3a678b0b7cb644",
+      "before": "435ab7f70569afa09329dcc6d1c880612006296645e7efd948dada10640afc0d",
+      "path": ".claude/skills/comm-verify-project-facts/references/git-base-state.md",
+      "source": "harness/common/skills/comm-verify-project-facts/references/git-base-state.md"
+    }
+  ]
+}

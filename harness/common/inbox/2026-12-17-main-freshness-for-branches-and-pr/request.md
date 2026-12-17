@@ -1,7 +1,7 @@
 # Актуальность main при работе с ветками и PR
 
 Дата возникновения и регистрации: 2026-12-17 (Europe/Minsk).
-Status: in progress
+Status: completed
 
 ## Основание
 
@@ -93,4 +93,9 @@ Git SHA исходных инструкций — `b11b66551f08aa0db102f74147029
 в [2026-12-17-validation.md](2026-12-17-validation.md).
 
 Codex — пройдено, 16 сценариев в двух режимах. Claude Code — непроверенный.
-Итоговый статус — непроверенный. Заявка открыта до публикации.
+Итоговый статус проверки — непроверенный.
+
+Опубликовано и закрыто 2026-12-17 по явному разрешению на версию из отчёта.
+Девять канонических файлов и обе рабочие копии сверены с [publication.json](publication.json).
+Решение зафиксировано в [publication-approval.json](publication-approval.json).
+Постоянный отчёт — [2026-12-17-main-freshness-publication.md](../../testing/evidence/2026-12-17-main-freshness-publication.md).
